@@ -1,0 +1,54 @@
+{
+  "features": [
+    "log_population_density",
+    "born_in_state_share",
+    "same_house_share",
+    "interstate_move_share"
+  ],
+  "n_components": 4,
+  "alpha": 0.25,
+  "seed": 42,
+  "model": "GaussianMixture pooled pilot tracts, 1st/99th percentile clipping, standardization, one queen-neighbor smoothing step",
+  "eligible_min_population": 100,
+  "eligible_complete_cases": 5013,
+  "fit_converged": true,
+  "fit_iterations": 11,
+  "mixed_threshold": 0.75,
+  "adjacency_within_pilot": true,
+  "cross_pilot_tract_pairs": 78,
+  "warnings": [
+    "Probabilities are posterior memberships in exploratory statistical profiles, NOT calibrated cultural affiliations.",
+    "Language and foreign-born descriptors not used in the default model.",
+    "Spatial smoothing assumes similar adjacent tracts; 78 cross-pilot tract pairs excluded; no hard county line in model."
+  ],
+  "winsor_lower": [
+    2.2452173558193635,
+    0.1032753514846745,
+    0.519485078088272,
+    0.0
+  ],
+  "winsor_upper": [
+    9.503662165011724,
+    0.9145164270305681,
+    0.9843485010706639,
+    0.1806119761406772
+  ],
+  "scaler_mean": [
+    6.730237272697902,
+    0.5732234101642315,
+    0.8708837090947337,
+    0.024537649854818027
+  ],
+  "scaler_scale": [
+    1.5960811715818808,
+    0.21562574962813502,
+    0.0888308668290315,
+    0.03240553791097759
+  ],
+  "package_versions": {
+    "geopandas": "1.2.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "python": "3.12.16"
+  }
+}

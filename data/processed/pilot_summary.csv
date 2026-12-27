@@ -1,0 +1,5 @@
+pilot,tracts,counties,population_estimate_sum,model_eligible,mixed_profile_tracts,mean_entropy
+buffalo,1363,19,4572176,1350,271,0.31190032315996574
+maryland_pennsylvania,1295,20,5368177,1292,425,0.41456940340288917
+northern_virginia,1421,25,6146856,1411,265,0.29775979328770696
+san_antonio,966,21,4745864,960,328,0.42235771303331743

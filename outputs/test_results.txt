@@ -1,0 +1,9 @@
+test_acs_and_adjacency (test_outputs.OutputTests.test_acs_and_adjacency) ... ok
+test_csv_parity_and_manifest (test_outputs.OutputTests.test_csv_parity_and_manifest) ... ok
+test_ids_geometry_and_coverage (test_outputs.OutputTests.test_ids_geometry_and_coverage) ... ok
+test_probability_contract (test_outputs.OutputTests.test_probability_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.118s
+
+OK

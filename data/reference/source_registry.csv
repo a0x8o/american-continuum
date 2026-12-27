@@ -1,0 +1,15 @@
+source_id,status,vintage,resolution,role,url,limitations
+acs_b01003,acquired,2020-2024,tract,Population and density denominator,https://api.census.gov/data/2024/acs/acs5/groups/B01003.html,Sampling uncertainty retained
+acs_c16001,acquired,2020-2024,tract,Language at home descriptors only,https://api.census.gov/data/2024/acs/acs5/groups/C16001.html,Age 5+; not a dialect or identity survey
+acs_b05002,acquired,2020-2024,tract,Nativity and state/region of birth,https://api.census.gov/data/2024/acs/acs5/groups/B05002.html,State-of-birth is not regional affiliation
+acs_b07003,acquired,2020-2024,tract,Residential mobility,https://api.census.gov/data/2024/acs/acs5/groups/B07003.html,Age 1+; moves not commuting flows
+census_carto,acquired,2024,tract and county,Geometry and land area,https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html,Simplified map geometry; not survey-grade
+lodes_od,prioritized not ingested,2024 v8.5,block OD,Functional work connections and cross-border graph,https://lehd.ces.census.gov/data/,Job coverage and privacy noise; reconcile 2020 block IDs and geographic vintage; not all travel
+migration_flows_county,prioritized not ingested,2016-2020,county OD,Historic residential connections,https://www.census.gov/topics/population/migration/guidance/county-to-county-migration-flows.html,County-to-county series ends in 2020 ACS; not present-day estimates
+migration_flows_state,prioritized not ingested,2018-2022,state-to-county OD,Incoming migration source,https://www.census.gov/data/tables/time-series/demo/geographic-mobility/state-to-county-migration.html,Coarse source geography; confirm latest data at acquisition
+nhgis,prioritized not ingested,historical,variable,Historical settlement and geography,https://www.nhgis.org/,Free registration; review usage and vintage harmonization
+dialect_survey,candidate not ingested,historical,variable,Dialect vocabulary and pronunciation,https://www4.uwm.edu/FLL/linguistics/dialect/maps.html,Historical voluntary survey; verify access and redistribution rights before acquisition
+arc_counties,candidate not ingested,current,county,Appalachian program geography for comparison,https://www.arc.gov/appalachian-counties-served-by-arc/,Administrative definition not measured identity
+nps_national_register,candidate not ingested,variable,point and polygon,Historic institutions and places,https://www.nps.gov/subjects/nationalregister/database-research.htm,Designation and coverage bias
+osm,candidate not ingested,current,point/line/polygon,Transport and amenities with attribution,https://www.openstreetmap.org/,ODbL; unequal volunteer coverage; validate terms and category quality
+self_id_survey,planned,prospective,geocoded aggregate,Direct multi-affiliation validation,not yet available,Consent sampling and privacy required; do not publish respondent-level location
