@@ -17,6 +17,9 @@ const TRACT_MINZOOM = 9;
 
 const basemap = "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json";
 
+let map, summary, currentMode = "entropy", conus = false;
+const profileName = pid => (summary && summary.profiles && summary.profiles[pid]?.name) || `Profile ${pid}`;
+
 const magmaPaint = () => [
   "case", ["!", ["to-boolean", ["get", "elig"]]], INELIG,
   ["interpolate", ["linear"], ["coalesce", ["get", "ent"], 0],
@@ -36,7 +39,7 @@ const MODES = {
     paint: () => ["case", ["!", ["to-boolean", ["get", "elig"]]], INELIG,
       ["match", ["get", "dom"], "P1", PROFILE_COLORS.P1, "P2", PROFILE_COLORS.P2,
         "P3", PROFILE_COLORS.P3, "P4", PROFILE_COLORS.P4, INELIG]],
-    legend: { type: "chips", items: Object.entries(PROFILE_COLORS).map(([k, c]) => [k, c]) },
+    legend: { type: "chips", items: () => Object.entries(PROFILE_COLORS).map(([k, c]) => [`${k} · ${profileName(k)}`, c]) },
   },
   mixed: {
     label: "Mixed-profile flag",
@@ -44,20 +47,18 @@ const MODES = {
       ["case", ["to-boolean", ["get", "mix"]], "#f0a35e", "#eceff3"]],
     legend: { type: "chips", items: [["max membership < 0.75", "#f0a35e"], ["≥ 0.75", "#eceff3"], ["ineligible", INELIG]] },
   },
-  p1: { label: "P1 surface", paint: () => profileSurface("p1", PROFILE_COLORS.P1),
+  p1: { label: () => `${profileName("P1")} surface`, paint: () => profileSurface("p1", PROFILE_COLORS.P1),
         legend: { type: "gradient", colors: ["#f4f4f4", PROFILE_COLORS.P1], min: "0", max: "1" } },
-  p2: { label: "P2 surface", paint: () => profileSurface("p2", PROFILE_COLORS.P2),
+  p2: { label: () => `${profileName("P2")} surface`, paint: () => profileSurface("p2", PROFILE_COLORS.P2),
         legend: { type: "gradient", colors: ["#f4f4f4", PROFILE_COLORS.P2], min: "0", max: "1" } },
-  p3: { label: "P3 surface", paint: () => profileSurface("p3", PROFILE_COLORS.P3),
+  p3: { label: () => `${profileName("P3")} surface`, paint: () => profileSurface("p3", PROFILE_COLORS.P3),
         legend: { type: "gradient", colors: ["#f4f4f4", PROFILE_COLORS.P3], min: "0", max: "1" } },
-  p4: { label: "P4 surface", paint: () => profileSurface("p4", PROFILE_COLORS.P4),
+  p4: { label: () => `${profileName("P4")} surface`, paint: () => profileSurface("p4", PROFILE_COLORS.P4),
         legend: { type: "gradient", colors: ["#f4f4f4", PROFILE_COLORS.P4], min: "0", max: "1" } },
 };
 
-let map, summary, currentMode = "entropy", conus = false;
-
 async function boot() {
-  summary = await (await fetch("data/summary.json")).json();
+  summary = await (await fetch("data/summary.json", { cache: "no-store" })).json();
   conus = !!summary.conus;
   renderStats();
   buildButtons();
@@ -180,7 +181,7 @@ function renderTractCard(p) {
   el.innerHTML = `
     <div class="tc-county">${p.county}, ${p.st} ${pilot}</div>
     <div class="tc-muted">GEOID ${p.geoid} · pop ${p.pop.toLocaleString()} · ${Math.round(p.dens).toLocaleString()}/km²</div>
-    <div class="tc-dom">Dominant <b>${p.dom}</b> · max membership ${(p.maxm*100).toFixed(0)}% · entropy ${p.ent.toFixed(2)}</div>
+    <div class="tc-dom">Dominant <b>${profileName(p.dom)}</b> (${p.dom}) · max membership ${(p.maxm*100).toFixed(0)}% · entropy ${p.ent.toFixed(2)}</div>
     ${memberBars(p)}`;
 }
 
@@ -194,7 +195,7 @@ function renderCountyCard(p) {
   el.innerHTML = `
     <div class="tc-county">${p.county}, ${p.st} <span class="tc-pilot">county rollup</span></div>
     <div class="tc-muted">${p.tracts_n} tracts · pop ${p.pop.toLocaleString()}</div>
-    <div class="tc-dom">Dominant <b>${p.dom}</b> · max membership ${(p.maxm*100).toFixed(0)}% · entropy ${p.ent.toFixed(2)}</div>
+    <div class="tc-dom">Dominant <b>${profileName(p.dom)}</b> (${p.dom}) · max membership ${(p.maxm*100).toFixed(0)}% · entropy ${p.ent.toFixed(2)}</div>
     ${memberBars(p)}`;
 }
 
@@ -214,7 +215,8 @@ function renderLegend(leg) {
       <div class="grad" style="background:linear-gradient(90deg,${leg.colors.join(",")})"></div>
       <span>${leg.max}</span><span class="leg-gray"><i></i>not model-eligible</span>`;
   } else {
-    el.innerHTML = leg.items.map(([t, c]) =>
+    const items = typeof leg.items === "function" ? leg.items() : leg.items;
+    el.innerHTML = items.map(([t, c]) =>
       `<span class="chip"><i style="background:${c}"></i>${t}</span>`).join("");
   }
 }
@@ -223,7 +225,8 @@ function buildButtons() {
   const mb = document.getElementById("mode-buttons");
   Object.entries(MODES).forEach(([k, v]) => {
     const b = document.createElement("button");
-    b.textContent = v.label; b.dataset.mode = k;
+    b.textContent = typeof v.label === "function" ? v.label() : v.label;
+    b.dataset.mode = k;
     if (k === currentMode) b.classList.add("active");
     b.onclick = () => setMode(k);
     mb.appendChild(b);
@@ -267,7 +270,7 @@ function renderStats() {
     document.getElementById("pilots").querySelector(".table-wrap").style.display = "none";
     document.getElementById("pilots").querySelector(".section-note").textContent =
       "Dashed outlines on the map mark the four pilot study windows within the continental run.";
-  } else {
+  } else if (s.pilot_summary) {
     const tot = s.pilot_summary.reduce((a, r) => ({
       tracts: a.tracts + r.tracts, pop: a.pop + r.population_estimate_sum }), { tracts: 0, pop: 0 });
     document.getElementById("hero-stats").innerHTML = [
@@ -283,14 +286,31 @@ function renderStats() {
        <td>${r.mixed_profile_tracts}</td><td>${r.mean_entropy.toFixed(3)}</td></tr>`).join("");
   }
 
+  renderProfileCards();
+
   document.querySelector("#centers-table tbody").innerHTML = s.profile_centers.map(r =>
-    `<tr><td><span class="chip"><i style="background:${PROFILE_COLORS[r.profile_id]}"></i>${r.profile_id}</span></td>
+    `<tr><td><span class="chip"><i style="background:${PROFILE_COLORS[r.profile_id]}"></i>${r.profile_id} · ${profileName(r.profile_id)}</span></td>
      <td>${Math.round(r.density_km2_approx).toLocaleString()}</td>
      <td>${(r.born_in_state_share*100).toFixed(0)}%</td>
      <td>${(r.same_house_share*100).toFixed(0)}%</td>
      <td>${(r.interstate_move_share*100).toFixed(1)}%</td></tr>`).join("");
 
   document.getElementById("warnings").textContent = s.model.warnings.join(" ");
+}
+
+function renderProfileCards() {
+  const el = document.getElementById("profile-cards");
+  if (!summary.profiles) { el.closest("section").style.display = "none"; return; }
+  el.innerHTML = Object.entries(summary.profiles).map(([pid, p]) => {
+    const sig = p.signature.map(s => `<span class="sig">${s}</span>`).join("");
+    const ex = p.exemplars && p.exemplars.length
+      ? `<div class="ex">Most characteristic: ${p.exemplars.map(e => `${e[0]}, ${e[1]}`).join(" · ")}</div>` : "";
+    return `<div class="card profile-card">
+      <h3><i class="dot" style="background:${PROFILE_COLORS[pid]}"></i>${p.name} <span class="pid">${pid}</span></h3>
+      <p>${p.blurb}</p>
+      <div class="pmeta">${Math.round(p.pop_share * 100)}% of eligible population</div>
+      ${sig}${ex}</div>`;
+  }).join("");
 }
 
 boot().catch(e => { console.error(e); document.getElementById("tract-card").textContent = "Failed to load site data."; });
