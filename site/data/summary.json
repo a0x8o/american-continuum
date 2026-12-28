@@ -55,6 +55,99 @@
    "density_km2_approx": 1600.3461
   }
  ],
+ "profiles": {
+  "P1": {
+   "name": "Rural rooted",
+   "blurb": "Open countryside and small towns: the sparsest tracts, where nearly three-quarters of residents were born in their state and most have not moved in years.",
+   "signature": [
+    "lowest density",
+    "highest born-in-state share",
+    "highest same-house share"
+   ],
+   "pop_share": 0.19,
+   "exemplars": [
+    [
+     "Oceana County",
+     "MI"
+    ],
+    [
+     "Trempealeau County",
+     "WI"
+    ],
+    [
+     "Morrow County",
+     "OH"
+    ]
+   ]
+  },
+  "P2": {
+   "name": "Mobile suburbia",
+   "blurb": "Suburbs and growing edge communities that pull newcomers \u2014 the lowest born-in-state share and by far the highest interstate-move rate. America's migration destinations.",
+   "signature": [
+    "lowest born-in-state share",
+    "lowest same-house share",
+    "highest interstate-move share"
+   ],
+   "pop_share": 0.192,
+   "exemplars": [
+    [
+     "Fredericksburg city",
+     "VA"
+    ],
+    [
+     "Nye County",
+     "NV"
+    ],
+    [
+     "Geary County",
+     "KS"
+    ]
+   ]
+  },
+  "P3": {
+   "name": "Urban crossroads",
+   "blurb": "Dense urban fabric with middling roots: more in-state natives than mobile suburbia, but more turnover than the rooted big-city cores.",
+   "signature": [],
+   "pop_share": 0.319,
+   "exemplars": [
+    [
+     "Fairfax city",
+     "VA"
+    ],
+    [
+     "Winchester city",
+     "VA"
+    ],
+    [
+     "Pasco County",
+     "FL"
+    ]
+   ]
+  },
+  "P4": {
+   "name": "Big-city rooted",
+   "blurb": "The densest tracts are also among the most settled \u2014 high born-in-state share and almost no out-of-state inflow. Long-established metropolitan neighborhoods.",
+   "signature": [
+    "highest density",
+    "lowest interstate-move share"
+   ],
+   "pop_share": 0.299,
+   "exemplars": [
+    [
+     "Richmond County",
+     "NY"
+    ],
+    [
+     "Bronx County",
+     "NY"
+    ],
+    [
+     "Nassau County",
+     "NY"
+    ]
+   ]
+  }
+ },
  "conus": {
   "tracts": 83506,
   "eligible": 82873,
