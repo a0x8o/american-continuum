@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>American Continuum — probabilistic cultural geography</title>
+<meta name="description" content="Exploratory research prototype measuring regional affiliation as overlapping, spatially continuous statistical fields rather than hard county lines.">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand-name">American&nbsp;Continuum</span>
+      <span class="brand-tag">v0.1 &middot; research prototype</span>
+    </div>
+    <nav class="site-nav">
+      <a href="#map">Map</a>
+      <a href="#method">Method</a>
+      <a href="#pilots">Pilots</a>
+      <a href="#limits">Limits</a>
+      <a href="#data">Data</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <h1>Regional affiliation as a <em>continuous field</em>, not a county line</h1>
+    <p class="lede">Can regional identity be measured as overlapping, spatially continuous
+    cultural affinities rather than exclusive assignments to administrative counties?
+    This prototype treats Trevor Kapuvari&rsquo;s <em>37&nbsp;Americas</em> map as a set of
+    hypotheses &mdash; not ground truth &mdash; and estimates statistical profile
+    memberships for census tracts across the contiguous United States.</p>
+    <div class="caveat">
+      <strong>Read this first.</strong> Profiles P1&ndash;P4 are posterior memberships in an
+      exploratory Gaussian mixture over four census variables. They are
+      <strong>not</strong> cultural identities, ethnic labels, or inferences about any
+      individual. Entropy measures ambiguity among statistical profiles, not cultural
+      mixture and not estimation uncertainty.
+    </div>
+    <div class="hero-stats" id="hero-stats"></div>
+  </section>
+
+  <section id="map">
+    <h2>Continental profile map</h2>
+    <p class="section-note">Real ACS 2020&ndash;2024 observations, 2024 cartographic tract
+    geometry. One smoothed membership vector per eligible tract. Counties are colored by
+    population-weighted rollup and carry the low-zoom view; tracts appear from zoom 9.
+    County outlines are context only &mdash; they do not constrain memberships.</p>
+
+    <div class="map-shell">
+      <div class="map-controls">
+        <div class="control-group">
+          <span class="control-label">Layer</span>
+          <div class="btn-col" id="mode-buttons"></div>
+        </div>
+        <div class="control-group">
+          <span class="control-label">Region</span>
+          <div class="btn-col" id="pilot-buttons"></div>
+        </div>
+      </div>
+      <div class="map-holder">
+        <div id="map"></div>
+        <div class="tract-card" id="tract-card">
+          <span class="tract-card-hint">Hover or tap a tract</span>
+        </div>
+      </div>
+    </div>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <section id="method">
+    <h2>How it works</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>1 &middot; Sources</h3>
+        <p>ACS 2020&ndash;2024 detailed tables (B01003, B05002, B07003, C16001) and Census
+        1:500,000 tract cartography, downloaded with byte-level SHA-256 provenance.
+        No API key required.</p>
+      </div>
+      <div class="card">
+        <h3>2 &middot; Features</h3>
+        <p id="feature-list">Four variables: log population density, share born in current
+        state, share in the same house a year ago, share moved from another state.
+        Language and foreign-born shares are computed but deliberately excluded.</p>
+      </div>
+      <div class="card">
+        <h3>3 &middot; Model</h3>
+        <p id="model-line">Pooled Gaussian mixture, K&nbsp;=&nbsp;4, full covariance, after
+        1st/99th percentile clipping and standardization. Deterministic seed and profile
+        ordering by density.</p>
+      </div>
+      <div class="card">
+        <h3>4 &middot; Smoothing</h3>
+        <p id="smooth-line">One heuristic blend: 75% own posterior + 25% mean of eligible
+        queen-adjacent tracts within the same pilot window. A convex combination,
+        not a spatial posterior.</p>
+      </div>
+    </div>
+    <p class="section-note" id="warnings"></p>
+  </section>
+
+  <section id="pilots">
+    <h2>Pilot windows</h2>
+    <p class="section-note">County lists define study extent only. Hypotheses are tested
+    against gradients, not assumed.</p>
+    <div class="table-wrap"><table id="pilot-table">
+      <thead><tr><th>Pilot</th><th>Counties</th><th>Tracts</th><th>Eligible</th>
+      <th>Pop. estimate</th><th>Mixed&nbsp;&lt;0.75</th><th>Mean entropy</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+
+    <h2 class="gap">Fitted profile centers</h2>
+    <p class="section-note">Component means in source units. Labels are arbitrary;
+    ordering is by density.</p>
+    <div class="table-wrap"><table id="centers-table">
+      <thead><tr><th>Profile</th><th>&asymp;Density/km&sup2;</th><th>Born in state</th>
+      <th>Same house</th><th>Interstate move</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+
+  <section id="limits">
+    <h2>Known limits</h2>
+    <ul class="limits">
+      <li>Four-feature demographic baseline &mdash; no survey, commuting (LODES), dialect,
+      or historical data yet.</li>
+      <li>ACS sampling error is reported per ratio but not propagated through the mixture.</li>
+      <li>Density dominates some profiles; state-of-birth can imprint state lines.</li>
+      <li>Unweighted tracts; simplified cartographic geometry; 78 cross-pilot tract pairs
+      excluded from smoothing.</li>
+      <li>Planned: hierarchical spatial model, true areal allocation to H3, survey
+      calibration, blocked holdout validation.</li>
+    </ul>
+  </section>
+
+  <section id="data">
+    <h2>Data &amp; reproducibility</h2>
+    <p>Every output recomputes from public sources: <code>python src/pipeline.py
+    --download</code>. Downloads, byte counts and SHA-256 hashes are in
+    <code>data/reference/source_manifest.csv</code>. Processed outputs ship as
+    GeoParquet + CSV; the adjacency graph as Parquet; estimator settings and package
+    versions in <code>model_metadata.json</code>.</p>
+    <p>Source: ACS 2020&ndash;2024 5-year summary files and 2024 cartographic boundaries,
+    U.S. Census Bureau. Reference map concept credited to Trevor Kapuvari; the map
+    itself is not redistributed. No affiliation implied.</p>
+    <p class="repo-line"><a id="repo-link" href="#" rel="noopener">Project repository &rarr;</a></p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>American Continuum v0.1 &middot; an exploratory baseline, not a claim that
+    cultural regions can be objectively determined by demographics.</span>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/pmtiles@4.3.0/dist/pmtiles.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

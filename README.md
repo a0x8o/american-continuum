@@ -36,6 +36,33 @@ python src/pipeline.py --download
 python -m unittest discover -s tests -v
 ```
 
+### Continental (CONUS) build
+
+`--conus` expands coverage to all 48 contiguous states plus DC (~3,230
+county-equivalents, ~83,500 tracts) using the same 2024 cartographic state
+tract files — Census does not publish per-county tract packages in TIGER2024,
+so county-by-county results are delivered as a rollup output instead:
+
+```bash
+python src/pipeline.py --download --conus   # writes data/processed/conus/
+```
+
+Outputs: `tracts.{csv,geoparquet}` (tract-level; gitignored — over GitHub's
+100MB file limit), `counties.csv` (population-weighted memberships per
+county-equivalent — the county-by-county deliverable), `tract_adjacency.parquet`,
+`conus_summary.csv`, `model_metadata.json` and `outputs/conus_profile_entropy.png`.
+
+### Website
+
+```bash
+python src/export_site.py            # pilots → GeoJSON
+python src/export_site.py --conus    # CONUS → PMTiles (requires tippecanoe)
+```
+
+Serve `site/` statically. PMTiles need a server that honors HTTP Range
+requests (GitHub Pages does). The live map layers counties at low zoom
+(population-weighted rollup) and tracts from zoom 9.
+
 ### Repository guide
 
 | Path | Purpose |
@@ -56,6 +83,9 @@ python -m unittest discover -s tests -v
 | docs/data_dictionary.md | Field definitions and uncertainty notes |
 | docs/lakehouse.md | Databricks-ready design, not provisioned |
 | tests/test_outputs.py | Integrity and reproducibility checks |
+| data/processed/conus/counties.csv | CONUS county-equivalent rollup: weighted memberships, entropy, dominance |
+| src/export_site.py | Rebuilds site/data/* web assets (GeoJSON for pilots, PMTiles for CONUS) |
+| site/ | Static website (MapLibre GL + PMTiles); deployed via GitHub Pages |
 | requirements.lock | Pinned resolver output for reproducible installs (uv pip compile) |
 
 ### Reference run

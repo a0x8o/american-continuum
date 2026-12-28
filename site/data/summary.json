@@ -1,0 +1,100 @@
+{
+ "k": 4,
+ "model": {
+  "features": [
+   "log_population_density",
+   "born_in_state_share",
+   "same_house_share",
+   "interstate_move_share"
+  ],
+  "n_components": 4,
+  "alpha": 0.25,
+  "scope": "conus",
+  "eligible_min_population": 100,
+  "eligible_complete_cases": 82873,
+  "mixed_threshold": 0.75,
+  "adjacency_within_pilot": true,
+  "cross_pilot_tract_pairs": 0,
+  "warnings": [
+   "Probabilities are posterior memberships in exploratory statistical profiles, NOT calibrated cultural affiliations.",
+   "Language and foreign-born descriptors not used in the default model.",
+   "Spatial smoothing assumes similar adjacent tracts; 0 cross-pilot tract pairs excluded; no hard county line in model."
+  ]
+ },
+ "profile_centers": [
+  {
+   "profile_id": "P1",
+   "log_population_density": 3.458,
+   "born_in_state_share": 0.7239,
+   "same_house_share": 0.9259,
+   "interstate_move_share": 0.009,
+   "density_km2_approx": 30.7521
+  },
+  {
+   "profile_id": "P2",
+   "log_population_density": 6.0878,
+   "born_in_state_share": 0.486,
+   "same_house_share": 0.7774,
+   "interstate_move_share": 0.0575,
+   "density_km2_approx": 439.4688
+  },
+  {
+   "profile_id": "P3",
+   "log_population_density": 7.0231,
+   "born_in_state_share": 0.5196,
+   "same_house_share": 0.8793,
+   "interstate_move_share": 0.0257,
+   "density_km2_approx": 1121.2798
+  },
+  {
+   "profile_id": "P4",
+   "log_population_density": 7.3786,
+   "born_in_state_share": 0.6146,
+   "same_house_share": 0.9092,
+   "interstate_move_share": 0.0038,
+   "density_km2_approx": 1600.3461
+  }
+ ],
+ "conus": {
+  "tracts": 83506,
+  "eligible": 82873,
+  "counties": 3109,
+  "population_estimate_sum": 332663979,
+  "mixed_profile_tracts": 32224,
+  "mean_entropy": 0.4567
+ },
+ "pilots": {
+  "san_antonio": {
+   "bounds": [
+    -100.667523,
+    27.259371,
+    -97.130517,
+    30.628249
+   ]
+  },
+  "northern_virginia": {
+   "bounds": [
+    -78.544193,
+    37.990688,
+    -76.662514,
+    39.466012
+   ]
+  },
+  "buffalo": {
+   "bounds": [
+    -81.971262,
+    41.069804,
+    -77.371364,
+    43.376505
+   ]
+  },
+  "maryland_pennsylvania": {
+   "bounds": [
+    -79.487651,
+    39.103142,
+    -75.361066,
+    40.659595
+   ]
+  }
+ }
+}

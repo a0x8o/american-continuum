@@ -1,5 +1,8 @@
 .venv/
 data/raw/*
+# CONUS tract-level outputs exceed GitHub's 100MB file limit; regenerate via --conus
+data/processed/conus/tracts.geoparquet
+data/processed/conus/tracts.csv
 !data/raw/.gitkeep
 __pycache__/
 *.pyc

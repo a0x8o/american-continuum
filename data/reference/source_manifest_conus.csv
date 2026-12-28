@@ -1,0 +1,58 @@
+file,url,bytes,sha256,vintage,status
+b01003.dat,https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b01003.dat,18313708,38d1a992bb058d184009b10b9b34987279aee575e4323165cfb5706c69b6ca90,2024,downloaded and used
+c16001.dat,https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-c16001.dat,70921995,dae7f251470e964510ce46eedb520b5609835a8244190a530638e022ecd1a84e,2024,downloaded and used
+b05002.dat,https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b05002.dat,57767821,7c97161f6a299ba213b54acad4fc869bd993f438ca70287a61d5b857d98ba295,2024,downloaded and used
+b07003.dat,https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b07003.dat,43125899,d45340bbb4ec34747cea08f480f1b3bf001b533180a1c9fcf23b4119570b5981,2024,downloaded and used
+tract_01.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_01_tract_500k.zip,1654834,3d38355b409c25b30ca529a5a97dd7a7e4cac5a4b271d59f20163d892cb93f0d,2024,downloaded and used
+tract_04.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_04_tract_500k.zip,1201026,ff708d3f66af25a203125a9b7253de591d29f29cde8448268c157a6685d5c0e0,2024,downloaded and used
+tract_05.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_05_tract_500k.zip,1133171,484e92ffef0e8c269193f4d8593110c979c13e2f69e88f75956f49587ac4db64,2024,downloaded and used
+tract_06.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_06_tract_500k.zip,4283145,0590a3db4d9dce1f93ca9c7c3b80abb5e00a6b7b1091ba8b871435b93758a2d8,2024,downloaded and used
+tract_08.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_08_tract_500k.zip,1110887,09456f6c450085b379918de403b0c96f8e2aef348c02132142b32f10bce9573e,2024,downloaded and used
+tract_09.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_09_tract_500k.zip,374788,a0963366fb512a4f71579d4859f80b5414d4530f707cca1b60db298e89f8c5fb,2024,downloaded and used
+tract_10.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_10_tract_500k.zip,136402,198401b2a58e99adc68e8cc09600cb0401167096111e5a9a5a5f0fd049a01af6,2024,downloaded and used
+tract_11.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_11_tract_500k.zip,46352,4043ba8aff11d67ed3deb0008d77c390f74d31f28a248b36b8787af689478971,2024,downloaded and used
+tract_12.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_12_tract_500k.zip,2184208,af5554d7db9ab2abfdbaae314912af47115516e0b7ea2fca1ea0175e9f9468ed,2024,downloaded and used
+tract_13.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_13_tract_500k.zip,2230211,161630cf87dca52846b671f13cdd29a441aa74c8014a416d03baccdbdc962e7d,2024,downloaded and used
+tract_16.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_16_tract_500k.zip,654457,aaae5e7d656b3047351232b0f83459beadc57be75634de225311ee195c67258d,2024,downloaded and used
+tract_17.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_17_tract_500k.zip,1490835,e1219b62b670e555d003bbfaa95b35f0e1f09e47d6ded1e2e94aa611c41a5129,2024,downloaded and used
+tract_18.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_18_tract_500k.zip,843003,575e03336317f5b0f10d3f5f389b148cf0cf3fec8334c559c962457ef2c6450f,2024,downloaded and used
+tract_19.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_19_tract_500k.zip,601460,acf2e3d436f481ce3ee0817d68b338336d25b4d29914a051ac4f72aa4a4c5a0e,2024,downloaded and used
+tract_20.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_20_tract_500k.zip,436698,bac73fa2c8c8d54a83aa3b6d677c025ba835cc7c8480940ab407a32b74da889c,2024,downloaded and used
+tract_21.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_21_tract_500k.zip,1594643,f7eaccb1def6cdb0e9b7fea36fd210da4278b1e89aab7dfa4c65897ce8b84f58,2024,downloaded and used
+tract_22.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_22_tract_500k.zip,1259809,004842d7ea55c78a681b8ca95c95fc049f6f638a44e9c56919608bcb9e11f115,2024,downloaded and used
+tract_23.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_23_tract_500k.zip,347097,02e9aeeb1b7586e41663d1139974fdd288a3a57e72ab46d617244dec5a84f755,2024,downloaded and used
+tract_24.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_24_tract_500k.zip,808434,335df5cbcad1b4718853e183c71d8db05c4e04f1e0e1fa06d15bb9e557e1fb33,2024,downloaded and used
+tract_25.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_25_tract_500k.zip,644484,ce0ebf71c49a3804a1f16a2a6bfd14a0ee652e980979df5a43ffc1e65666521e,2024,downloaded and used
+tract_26.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_26_tract_500k.zip,1249595,9bd8aaf99a903bffff16efc59bad8f0ebea65dcf086ef315cea89663f4cc3b6e,2024,downloaded and used
+tract_27.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_27_tract_500k.zip,1010156,5976bc6efe1f671337769f671f654a6dde61a4092b0575de5a8f508de0e71264,2024,downloaded and used
+tract_28.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_28_tract_500k.zip,987637,ad13e3f92d96a198e3a8581c2b13dfe1af8209ff3d5936cdec94cfa60e55bdab,2024,downloaded and used
+tract_29.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_29_tract_500k.zip,1396575,7bad81e16ca8ecb08c80cee80adf3fa0340ad74851da3ca96cb46b56c41a5e80,2024,downloaded and used
+tract_30.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_30_tract_500k.zip,867385,a497aaa7281e9ad25bc9cfd11e511a6ee8d12f30ebf0adccbaa2b12a8aa3e055,2024,downloaded and used
+tract_31.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_31_tract_500k.zip,351667,6d75e46d1cd4cba7ad8fb0ccc7837a250ebc691f8cca46a3507bdefaf1f1007c,2024,downloaded and used
+tract_32.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_32_tract_500k.zip,407368,3109d316abb85b5c39ec30461bbef3a8f966239bee20f638dbb19f2a069e97c7,2024,downloaded and used
+tract_33.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_33_tract_500k.zip,188188,428bf5ff928f80e75f6da25eeba284c394096164c4e371521e205671136f4271,2024,downloaded and used
+tract_34.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_34_tract_500k.zip,782565,942b8afe297a21559d6b509128d7779f0f852f5ef577424e4cbf6355c5847115,2024,downloaded and used
+tract_35.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_35_tract_500k.zip,663229,2f28be4c13191365a15935d35a9ecd7f5c04e418d3065639227598cffad92696,2024,downloaded and used
+tract_36.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_36_tract_500k.zip,1925268,ab7f72cb4a66079fd5b3a99302af0a48bdf87d53aec3b49e5ee4d18a7280cd02,2024,downloaded and used
+tract_37.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_37_tract_500k.zip,2364103,2e9fb23dff6036e3e14db4a8201a00841640461104f671428d5b40e3ec7b835b,2024,downloaded and used
+tract_38.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_38_tract_500k.zip,256778,c9dbab68e76b15d62eea2da1c6582a8f44f1f2b19f6249fee8b0f11e630cc9e9,2024,downloaded and used
+tract_39.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_39_tract_500k.zip,1453469,cdf390de574579fa71fcb2c2cd29d99b0f0bb2338c0a0975d690b303283e911a,2024,downloaded and used
+tract_40.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_40_tract_500k.zip,902648,5ebf661a07c6339835b065972e5f257c398610a0180457215c4cee3db9bb97d6,2024,downloaded and used
+tract_41.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_41_tract_500k.zip,1152305,d49aa8b1267e27c09c1e41382a76bc0762243e2825345d22bf16c33c4914c6b3,2024,downloaded and used
+tract_42.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_42_tract_500k.zip,1678131,6e26f41d57897c0fb3fc8e67ee0a297c0a94d28efddbd7e00da82e1e8c49f1ca,2024,downloaded and used
+tract_44.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_44_tract_500k.zip,106448,b5e6566cf13823f929bdbfaf14587b9fa4cefcbacd2c16b3ecb0301cfb49ef11,2024,downloaded and used
+tract_45.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_45_tract_500k.zip,1287035,e9780bc95b092cda9d6498ded75970bbd9b434559ce09b08f4bc68b21715b5d3,2024,downloaded and used
+tract_46.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_46_tract_500k.zip,274705,5edb586fd44445d6c35f383f1e35e57f4eb615a7b36b0dfdfe9addda66e04048,2024,downloaded and used
+tract_47.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_47_tract_500k.zip,1717704,648cb0e57e73269a57a0441aba9127a48eba68380eef225acef7637b2ceef209,2024,downloaded and used
+tract_48.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_48_tract_500k.zip,4468665,aea1ee4d93d7c1ee58d3beee5ddc213a211ea9cfca5ae6a3fa5dc15ed1276257,2024,downloaded and used
+tract_49.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_49_tract_500k.zip,641568,1b2096aaadfa91d08534c795a6ac3106eab4b785f741f1df7b9815128f95e3e6,2024,downloaded and used
+tract_50.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_50_tract_500k.zip,113815,c08f67e526e6d3d938bb3e1f4dfbad3b92df75287015ce8e300b99f5ed8b8ef4,2024,downloaded and used
+tract_51.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_51_tract_500k.zip,1773476,6e3476bfd6380dc12e98544462395909239abf7f236f2a3a9dc0ce14775af247,2024,downloaded and used
+tract_53.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_53_tract_500k.zip,1389153,b1cbe32e7cbd2df88ab982af0499e48403563e69e1238850dc9e143393a02575,2024,downloaded and used
+tract_54.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_54_tract_500k.zip,882663,e179230d8f0bc134712b1bbc010f8f93d07d941dfd41b905c8deccee676961a9,2024,downloaded and used
+tract_55.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_55_tract_500k.zip,1036041,d22f6d4f6bfad672f40c48f5c80ed4a1fda7187260d5e5e28fcaca7fa96217f5,2024,downloaded and used
+tract_56.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_56_tract_500k.zip,338780,93bfb13c6f542f183b89de1c3a5002a17856057787bff7ecc3dab065f06642e0,2024,downloaded and used
+counties.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip,11626066,da4051717caec55c75e3748c3608c2a3dbde8d1ff401bbaf4f952e3c3fb63ef1,2024,downloaded reference
+C16001.json,https://api.census.gov/data/2024/acs/acs5/groups/C16001.json,252754,082f0be108480f5b6a95cf0e645dda6f05dca42766535f6b9c1c2a39c90a15a4,2024,downloaded reference
+B05002.json,https://api.census.gov/data/2024/acs/acs5/groups/B05002.json,234714,40dd1ea2cf5fc534db54bd6a06c4721e8508c1dc657d7f7b2f956c45c72fa607,2024,downloaded reference
+B07003.json,https://api.census.gov/data/2024/acs/acs5/groups/B07003.json,226690,bde03572e60a71b09280f483661f5ad6869841dc760c8fa8b2084c4a1a89bba1,2024,downloaded reference
