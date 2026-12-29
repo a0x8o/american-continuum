@@ -6,7 +6,7 @@
 <title>American Continuum — probabilistic cultural geography</title>
 <meta name="description" content="Exploratory research prototype measuring regional affiliation as overlapping, spatially continuous statistical fields rather than hard county lines.">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 
@@ -63,14 +63,11 @@
           <span class="control-label">Region</span>
           <div class="btn-col" id="pilot-buttons"></div>
         </div>
-        <div class="control-group" id="regions-toggle">
-          <span class="control-label">Overlay</span>
-          <label class="check"><input type="checkbox" id="regions-check" checked>
-            Reference regions <span class="muted">(approx. trace of the
-            &ldquo;37&nbsp;Americas&rdquo; map, snapped to counties)</span></label>
-        </div>
       </div>
       <div class="map-holder">
+        <button id="regions-toggle" class="map-chip" type="button"
+          aria-pressed="true"
+          title="Toggle the approximate traced borders of the &ldquo;37 Americas&rdquo; reference map (county-snapped)">Reference regions</button>
         <div id="map"></div>
         <div class="tract-card" id="tract-card">
           <span class="tract-card-hint">Hover or tap a tract</span>
@@ -181,6 +178,6 @@
 
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script src="https://unpkg.com/pmtiles@4.3.0/dist/pmtiles.js"></script>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>

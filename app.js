@@ -81,11 +81,13 @@ async function boot() {
     if (conus) addConusLayers(firstSymbol); else addPilotLayers(firstSymbol);
     wireHover();
     fitPilot("all");
+    const tb = document.getElementById("regions-toggle");
     try {
       const regions = await (await fetch("data/regions.geojson")).json();
       addRegionLayers(regions, firstSymbol);
     } catch (e) {
-      document.getElementById("regions-toggle").style.display = "none";
+      tb.disabled = true;
+      tb.title = "Reference region data unavailable";
     }
   });
 }
@@ -103,11 +105,14 @@ function addRegionLayers(geojson, firstSymbol) {
       "text-letter-spacing": 0.08, "text-max-width": 7 },
     paint: { "text-color": "#37414f", "text-halo-color": "#ffffff",
       "text-halo-width": 1.4 } }, firstSymbol);
-  const cb = document.getElementById("regions-check");
-  const setVis = on => ["regions-fill", "regions-line", "regions-label"].forEach(
-    l => map.setLayoutProperty(l, "visibility", on ? "visible" : "none"));
-  setVis(cb.checked);
-  cb.onchange = () => setVis(cb.checked);
+  const tb = document.getElementById("regions-toggle");
+  const setVis = on => {
+    tb.setAttribute("aria-pressed", String(on));
+    ["regions-fill", "regions-line", "regions-label"].forEach(
+      l => map.setLayoutProperty(l, "visibility", on ? "visible" : "none"));
+  };
+  setVis(true);
+  tb.onclick = () => setVis(tb.getAttribute("aria-pressed") !== "true");
 }
 
 function addPilotLayers(firstSymbol) {
