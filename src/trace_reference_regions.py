@@ -291,7 +291,7 @@ def main():
     reg["name"] = reg.region
     reg["fill"] = ["#%02x%02x%02x" % tuple(int(v) for v in palette[n])
                    for n in reg.name]
-    reg["border"] = ["#%02x%02x%02x" % tuple(int(v * 0.62) for v in palette[n])
+    reg["border"] = ["#%02x%02x%02x" % tuple(int(v * 0.45) for v in palette[n])
                      for n in reg.name]
     reg = reg[["name", "fill", "border", "geometry"]]
     reg.to_file(OUT, driver="GeoJSON", write_bbox=True)
