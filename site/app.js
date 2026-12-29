@@ -83,8 +83,11 @@ async function boot() {
     fitPilot("all");
     const tb = document.getElementById("regions-toggle");
     try {
-      const regions = await (await fetch("data/regions.geojson")).json();
-      addRegionLayers(regions, firstSymbol);
+      const [regions, labels] = await Promise.all([
+        fetch("data/regions.geojson").then(r => r.json()),
+        fetch("data/regions-labels.geojson").then(r => r.json()),
+      ]);
+      addRegionLayers(regions, labels, firstSymbol);
     } catch (e) {
       tb.disabled = true;
       tb.title = "Reference region data unavailable";
@@ -92,8 +95,9 @@ async function boot() {
   });
 }
 
-function addRegionLayers(geojson, firstSymbol) {
+function addRegionLayers(geojson, labels, firstSymbol) {
   map.addSource("regions", { type: "geojson", data: geojson });
+  map.addSource("regions-labels", { type: "geojson", data: labels });
   map.addLayer({ id: "regions-fill", type: "fill", source: "regions",
     paint: { "fill-color": ["get", "fill"], "fill-opacity": 0.10 } }, firstSymbol);
   map.addLayer({ id: "regions-casing", type: "line", source: "regions",
@@ -102,9 +106,9 @@ function addRegionLayers(geojson, firstSymbol) {
   map.addLayer({ id: "regions-line", type: "line", source: "regions",
     paint: { "line-color": ["get", "border"], "line-width": 2.8,
       "line-opacity": 1.0 } }, firstSymbol);
-  map.addLayer({ id: "regions-label", type: "symbol", source: "regions",
+  map.addLayer({ id: "regions-label", type: "symbol", source: "regions-labels",
     layout: { "text-field": ["get", "name"], "text-size": 10,
-      "text-font": ["Noto Sans Bold"], "text-transform": "uppercase",
+      "text-font": ["Open Sans Bold"], "text-transform": "uppercase",
       "text-letter-spacing": 0.08, "text-max-width": 7 },
     paint: { "text-color": "#37414f", "text-halo-color": "#ffffff",
       "text-halo-width": 1.4 } }, firstSymbol);

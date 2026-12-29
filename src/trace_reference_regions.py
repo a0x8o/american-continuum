@@ -26,6 +26,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 IMG = ROOT / "img/1794267697967.jpeg"
 OUT = ROOT / "site/data/regions.geojson"
+OUT_LBL = ROOT / "site/data/regions-labels.geojson"
 
 # (region_name, seed_pixel_x, seed_pixel_y) — interior points, estimated from the
 # 1024x910 preview scaled to the native 1280x1137 image.
@@ -288,6 +289,13 @@ def main():
         geometry=shapely.set_precision(
             reg.geometry.to_crs(5070).simplify(200, preserve_topology=True).to_crs(4326), 1e-5),
         crs=4326)
+    # geojson-vt classifies rings by winding — force CCW exterior so fills draw
+    def _orient(g):
+        if g.geom_type == "Polygon":
+            return shapely.geometry.polygon.orient(g, sign=1.0)
+        return shapely.geometry.MultiPolygon(
+            [shapely.geometry.polygon.orient(p, sign=1.0) for p in g.geoms])
+    reg["geometry"] = reg.geometry.map(_orient)
     reg["name"] = reg.region
     reg["fill"] = ["#%02x%02x%02x" % tuple(int(v) for v in palette[n])
                    for n in reg.name]
@@ -296,6 +304,13 @@ def main():
     reg = reg[["name", "fill", "border", "geometry"]]
     reg.to_file(OUT, driver="GeoJSON", write_bbox=True)
     print(f"wrote {OUT} ({OUT.stat().st_size/1e6:.2f} MB, {len(reg)} regions)")
+
+    # One label point per region — a symbol layer over the polygons would
+    # scatter a label per polygon part per tile.
+    lab = reg[["name", "geometry"]].copy()
+    lab["geometry"] = reg.geometry.representative_point()
+    lab.to_file(OUT_LBL, driver="GeoJSON")
+    print(f"wrote {OUT_LBL} ({len(lab)} label points)")
 
 
 if __name__ == "__main__":
