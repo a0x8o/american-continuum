@@ -6,7 +6,7 @@
 <title>American Continuum — probabilistic cultural geography</title>
 <meta name="description" content="Exploratory research prototype measuring regional affiliation as overlapping, spatially continuous statistical fields rather than hard county lines.">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 
@@ -62,6 +62,12 @@
         <div class="control-group">
           <span class="control-label">Region</span>
           <div class="btn-col" id="pilot-buttons"></div>
+        </div>
+        <div class="control-group" id="regions-toggle">
+          <span class="control-label">Overlay</span>
+          <label class="check"><input type="checkbox" id="regions-check" checked>
+            Reference regions <span class="muted">(approx. trace of the
+            &ldquo;37&nbsp;Americas&rdquo; map, snapped to counties)</span></label>
         </div>
       </div>
       <div class="map-holder">
@@ -157,6 +163,10 @@
     <p>Source: ACS 2020&ndash;2024 5-year summary files and 2024 cartographic boundaries,
     U.S. Census Bureau. Reference map concept credited to Trevor Kapuvari; the map
     itself is not redistributed. No affiliation implied.</p>
+    <p>The optional "Reference regions" overlay is an <em>approximate visual
+    trace</em> of that map's region fills, georeferenced from its labeled cities
+    and snapped to 2024 county boundaries (<code>src/trace_reference_regions.py</code>).
+    It is a comparison aid, not the original dataset.</p>
     <p class="repo-line"><a id="repo-link" href="#" rel="noopener">Project repository &rarr;</a></p>
   </section>
 
@@ -171,6 +181,6 @@
 
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script src="https://unpkg.com/pmtiles@4.3.0/dist/pmtiles.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

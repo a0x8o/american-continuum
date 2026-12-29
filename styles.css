@@ -58,6 +58,10 @@ h2.gap { margin-top: 34px; }
 }
 .btn-col button:hover { border-color: #b9b2a4; }
 .btn-col button.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+label.check { display: flex; gap: 8px; align-items: flex-start; font-size: .84rem;
+  line-height: 1.35; cursor: pointer; }
+label.check input { margin-top: 2px; }
+label.check .muted { color: var(--muted); font-size: .78rem; }
 .map-holder { position: relative; min-height: 560px; }
 #map { position: absolute; inset: 0; }
 .tract-card {

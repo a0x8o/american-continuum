@@ -76,12 +76,38 @@ async function boot() {
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
   map.addControl(new maplibregl.ScaleControl({ unit: "imperial" }), "bottom-left");
 
-  map.on("load", () => {
+  map.on("load", async () => {
     const firstSymbol = map.getStyle().layers.find(l => l.type === "symbol")?.id;
     if (conus) addConusLayers(firstSymbol); else addPilotLayers(firstSymbol);
     wireHover();
     fitPilot("all");
+    try {
+      const regions = await (await fetch("data/regions.geojson")).json();
+      addRegionLayers(regions, firstSymbol);
+    } catch (e) {
+      document.getElementById("regions-toggle").style.display = "none";
+    }
   });
+}
+
+function addRegionLayers(geojson, firstSymbol) {
+  map.addSource("regions", { type: "geojson", data: geojson });
+  map.addLayer({ id: "regions-fill", type: "fill", source: "regions",
+    paint: { "fill-color": ["get", "fill"], "fill-opacity": 0.14 } }, firstSymbol);
+  map.addLayer({ id: "regions-line", type: "line", source: "regions",
+    paint: { "line-color": ["get", "border"], "line-width": 2.0,
+      "line-opacity": 0.9 } }, firstSymbol);
+  map.addLayer({ id: "regions-label", type: "symbol", source: "regions",
+    layout: { "text-field": ["get", "name"], "text-size": 10,
+      "text-font": ["Noto Sans Bold"], "text-transform": "uppercase",
+      "text-letter-spacing": 0.08, "text-max-width": 7 },
+    paint: { "text-color": "#37414f", "text-halo-color": "#ffffff",
+      "text-halo-width": 1.4 } }, firstSymbol);
+  const cb = document.getElementById("regions-check");
+  const setVis = on => ["regions-fill", "regions-line", "regions-label"].forEach(
+    l => map.setLayoutProperty(l, "visibility", on ? "visible" : "none"));
+  setVis(cb.checked);
+  cb.onchange = () => setVis(cb.checked);
 }
 
 function addPilotLayers(firstSymbol) {
@@ -146,12 +172,18 @@ function onFeature(e) {
   const f = e.features && e.features[0];
   if (!f) return;
   map.getCanvas().style.cursor = "pointer";
+  let region = null;
+  if (map.getLayer("regions-fill")
+      && map.getLayoutProperty("regions-fill", "visibility") === "visible") {
+    const rf = map.queryRenderedFeatures(e.point, { layers: ["regions-fill"] });
+    if (rf.length) region = rf[0].properties.name;
+  }
   if (f.layer.id === "counties-fill") {
     map.setFilter("county-hover", ["==", ["get", "county_fips"], f.properties.county_fips]);
-    renderCountyCard(f.properties);
+    renderCountyCard(f.properties, region);
   } else {
     map.setFilter("tract-hover", ["==", ["get", "geoid"], f.properties.geoid]);
-    renderTractCard(f.properties);
+    renderTractCard(f.properties, region);
   }
 }
 
@@ -170,7 +202,10 @@ function memberBars(p) {
     `<div class="mrow"><span>P${i+1}</span>${bar(p[k], PROFILE_COLORS["P"+(i+1)])}</div>`).join("");
 }
 
-function renderTractCard(p) {
+const regionLine = r => r
+  ? `<div class="tc-muted">Reference region: <b>${r}</b> (approx. trace)</div>` : "";
+
+function renderTractCard(p, region) {
   const el = document.getElementById("tract-card");
   if (!p.elig) {
     el.innerHTML = `<div class="tc-county">${p.county}, ${p.st}</div>
@@ -182,10 +217,10 @@ function renderTractCard(p) {
     <div class="tc-county">${p.county}, ${p.st} ${pilot}</div>
     <div class="tc-muted">GEOID ${p.geoid} · pop ${p.pop.toLocaleString()} · ${Math.round(p.dens).toLocaleString()}/km²</div>
     <div class="tc-dom">Dominant <b>${profileName(p.dom)}</b> (${p.dom}) · max membership ${(p.maxm*100).toFixed(0)}% · entropy ${p.ent.toFixed(2)}</div>
-    ${memberBars(p)}`;
+    ${memberBars(p)}${regionLine(region)}`;
 }
 
-function renderCountyCard(p) {
+function renderCountyCard(p, region) {
   const el = document.getElementById("tract-card");
   if (!p.elig) {
     el.innerHTML = `<div class="tc-county">${p.county}, ${p.st}</div>
@@ -196,7 +231,7 @@ function renderCountyCard(p) {
     <div class="tc-county">${p.county}, ${p.st} <span class="tc-pilot">county rollup</span></div>
     <div class="tc-muted">${p.tracts_n} tracts · pop ${p.pop.toLocaleString()}</div>
     <div class="tc-dom">Dominant <b>${profileName(p.dom)}</b> (${p.dom}) · max membership ${(p.maxm*100).toFixed(0)}% · entropy ${p.ent.toFixed(2)}</div>
-    ${memberBars(p)}`;
+    ${memberBars(p)}${regionLine(region)}`;
 }
 
 function setMode(m) {
