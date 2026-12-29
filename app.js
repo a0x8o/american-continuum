@@ -146,10 +146,10 @@ function addConusLayers(firstSymbol) {
     source: "counties", "source-layer": "counties",
     paint: { "line-color": "#9aa5b1", "line-width": 0.5, "line-opacity": 0.6 } }, firstSymbol);
   map.addLayer({ id: "pilots-casing", type: "line", source: "pilots",
-    paint: { "line-color": "#ffffff", "line-width": 4.4,
+    paint: { "line-color": "#ffffff", "line-width": 5.2,
       "line-opacity": 0.95 } }, firstSymbol);
   map.addLayer({ id: "pilots-line", type: "line", source: "pilots",
-    paint: { "line-color": "#101318", "line-width": 2.2,
+    paint: { "line-color": "#0057ff", "line-width": 2.4,
       "line-dasharray": ["literal", [2.4, 1.8]], "line-opacity": 1.0 } }, firstSymbol);
 
   addTractLayers(firstSymbol);
