@@ -95,10 +95,13 @@ async function boot() {
 function addRegionLayers(geojson, firstSymbol) {
   map.addSource("regions", { type: "geojson", data: geojson });
   map.addLayer({ id: "regions-fill", type: "fill", source: "regions",
-    paint: { "fill-color": ["get", "fill"], "fill-opacity": 0.14 } }, firstSymbol);
-  map.addLayer({ id: "regions-line", type: "line", source: "regions",
-    paint: { "line-color": ["get", "border"], "line-width": 2.0,
+    paint: { "fill-color": ["get", "fill"], "fill-opacity": 0.10 } }, firstSymbol);
+  map.addLayer({ id: "regions-casing", type: "line", source: "regions",
+    paint: { "line-color": "#ffffff", "line-width": 4.8,
       "line-opacity": 0.9 } }, firstSymbol);
+  map.addLayer({ id: "regions-line", type: "line", source: "regions",
+    paint: { "line-color": ["get", "border"], "line-width": 2.8,
+      "line-opacity": 1.0 } }, firstSymbol);
   map.addLayer({ id: "regions-label", type: "symbol", source: "regions",
     layout: { "text-field": ["get", "name"], "text-size": 10,
       "text-font": ["Noto Sans Bold"], "text-transform": "uppercase",
@@ -108,7 +111,7 @@ function addRegionLayers(geojson, firstSymbol) {
   const tb = document.getElementById("regions-toggle");
   const setVis = on => {
     tb.setAttribute("aria-pressed", String(on));
-    ["regions-fill", "regions-line", "regions-label"].forEach(
+    ["regions-fill", "regions-casing", "regions-line", "regions-label"].forEach(
       l => map.setLayoutProperty(l, "visibility", on ? "visible" : "none"));
   };
   setVis(true);
