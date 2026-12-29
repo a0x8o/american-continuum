@@ -1,0 +1,3123 @@
+GEOID,NAMELSAD,region
+01069,Houston County,Deep South
+01023,Choctaw County,Deep South
+01113,Russell County,Deep South
+10005,Sussex County,Chesapeake
+01071,Jackson County,Lower Appalachia
+01089,Madison County,Deep South
+04015,Mohave County,Southwest
+05017,Chicot County,Deep South
+05121,Randolph County,Upland South
+05073,Lafayette County,Deep South
+05057,Hempstead County,Deep South
+06079,San Luis Obispo County,Socal
+06081,San Mateo County,Bay Area
+06091,Sierra County,Norcal
+08067,La Plata County,Rocky Mountains
+12007,Bradford County,Deep South
+10003,New Castle County,Upper Appalachia
+09190,Western Connecticut Planning Region,NYC Metro
+12009,Brevard County,Central Florida
+12131,Walton County,Gulf Coast
+12053,Hernando County,Socal
+12047,Hamilton County,Deep South
+12065,Jefferson County,Deep South
+12031,Duval County,Deep South
+13105,Elbert County,Mid-Atlantic South
+13213,Murray County,Lower Appalachia
+16073,Owyhee County,Columbia Plateau
+16049,Idaho County,Columbia Plateau
+17105,Livingston County,Lower Midwest
+17161,Rock Island County,Lower Midwest
+27087,Mahnomen County,Northwoods
+18089,Lake County,Great Lakes
+04013,Maricopa County,Southwest
+06067,Sacramento County,Central Valley
+19159,Ringgold County,Lower Midwest
+06107,Tulare County,Central Valley
+06069,San Benito County,Bay Area
+19163,Scott County,Lower Midwest
+27053,Hennepin County,Socal
+17125,Mason County,Lower Midwest
+36005,Bronx County,NYC Metro
+20099,Labette County,Lower Midwest
+36119,Westchester County,NYC Metro
+36053,Madison County,Upstate NY
+21235,Whitley County,Lower Appalachia
+44007,Providence County,New England
+36029,Erie County,Socal
+48287,Lee County,Texas Heartland
+36091,Saratoga County,Upstate NY
+01121,Talladega County,Deep South
+21133,Letcher County,Lower Appalachia
+38017,Cass County,Upper Midwest
+39035,Cuyahoga County,Great Lakes
+39061,Hamilton County,Upland South
+22075,Plaquemines Parish,Gulf Coast
+22031,De Soto Parish,Deep South
+22111,Union Parish,Deep South
+22115,Vernon Parish,Deep South
+01087,Macon County,Deep South
+01041,Crenshaw County,Deep South
+24005,Baltimore County,Upper Appalachia
+24019,Dorchester County,Chesapeake
+24017,Charles County,Lower Appalachia
+24015,Cecil County,Upper Appalachia
+25001,Barnstable County,Socal
+25017,Middlesex County,New England
+26103,Marquette County,Northwoods
+26053,Gogebic County,Northwoods
+26115,Monroe County,Great Lakes
+26141,Presque Isle County,Northwoods
+27075,Lake County,Northwoods
+27163,Washington County,Northwoods
+28001,Adams County,Deep South
+28087,Lowndes County,Deep South
+28143,Tunica County,Deep South
+28139,Tippah County,Deep South
+29099,Jefferson County,Lower Midwest
+30001,Beaverhead County,Rocky Mountains
+30105,Valley County,Rocky Mountains
+30005,Blaine County,Rocky Mountains
+30029,Flathead County,Rocky Mountains
+33017,Strafford County,New England
+34001,Atlantic County,Mid-Atlantic
+34009,Cape May County,Mid-Atlantic
+34041,Warren County,Upper Appalachia
+34019,Hunterdon County,Upper Appalachia
+34025,Monmouth County,Mid-Atlantic
+34023,Middlesex County,Mid-Atlantic
+35045,San Juan County,Southwest
+36031,Essex County,Upstate NY
+37047,Columbus County,Mid-Atlantic South
+37039,Cherokee County,Lower Appalachia
+37149,Polk County,Lower Appalachia
+37009,Ashe County,Lower Appalachia
+37055,Dare County,Mid-Atlantic South
+37091,Hertford County,Mid-Atlantic South
+38097,Traill County,Upper Midwest
+38053,McKenzie County,Northern Great Plains
+39167,Washington County,Upper Appalachia
+40095,Marshall County,Southern Great Plains
+41015,Curry County,Cascadia
+41007,Clatsop County,Cascadia
+41035,Klamath County,Columbia Plateau
+41033,Josephine County,Cascadia
+41065,Wasco County,Columbia Plateau
+48037,Bowie County,Deep South
+42071,Lancaster County,Upper Appalachia
+42095,Northampton County,Upper Appalachia
+44009,Washington County,New England
+45013,Beaufort County,Lowcountry
+45051,Horry County,Mid-Atlantic South
+45091,York County,Mid-Atlantic South
+46023,Charles Mix County,Northern Great Plains
+04007,Gila County,Southwest
+47157,Shelby County,Deep South
+47165,Sumner County,Upland South
+47019,Carter County,Lower Appalachia
+47123,Monroe County,Lower Appalachia
+47013,Campbell County,Lower Appalachia
+48273,Kleberg County,Rio Grande
+48229,Hudspeth County,Southwest
+48419,Shelby County,Texas Heartland
+48301,Loving County,Southwest
+49037,San Juan County,Southwest
+49019,Grand County,Rocky Mountains
+49049,Utah County,Great Basin
+49023,Juab County,Great Basin
+51133,Northumberland County,Chesapeake
+51193,Westmoreland County,Mid-Atlantic South
+51073,Gloucester County,Mid-Atlantic South
+51107,Loudoun County,Upper Appalachia
+51143,Pittsylvania County,Lower Appalachia
+51083,Halifax County,Lower Appalachia
+53053,Pierce County,Cascadia
+53067,Thurston County,Cascadia
+53005,Benton County,Columbia Plateau
+54047,McDowell County,Lower Appalachia
+54099,Wayne County,Lower Appalachia
+54037,Jefferson County,Upper Appalachia
+54003,Berkeley County,Upper Appalachia
+55003,Ashland County,Northwoods
+55051,Iron County,Northwoods
+56039,Teton County,Rocky Mountains
+05045,Faulkner County,Deep South
+05011,Bradley County,Deep South
+05085,Lonoke County,Deep South
+05099,Nevada County,Deep South
+05037,Cross County,Deep South
+06007,Butte County,Central Valley
+06047,Merced County,Central Valley
+08059,Jefferson County,Rocky Mountains
+08065,Lake County,Rocky Mountains
+08055,Huerfano County,Southern Great Plains
+12117,Seminole County,Central Florida
+12041,Gilchrist County,Deep South
+12013,Calhoun County,Gulf Coast
+13229,Pierce County,Deep South
+13261,Sumter County,Deep South
+13021,Bibb County,Deep South
+13151,Henry County,Deep South
+13195,Madison County,Deep South
+13265,Taliaferro County,Deep South
+13267,Tattnall County,Deep South
+13237,Putnam County,Deep South
+13219,Oconee County,Deep South
+13205,Mitchell County,Deep South
+13201,Miller County,Deep South
+16085,Valley County,Columbia Plateau
+16005,Bannock County,Rocky Mountains
+16039,Elmore County,Columbia Plateau
+17047,Edwards County,Ohio River Valley
+17027,Clinton County,Socal
+18041,Fayette County,Ohio River Valley
+18069,Huntington County,Ohio River Valley
+19175,Union County,Lower Midwest
+20059,Franklin County,Lower Midwest
+20171,Scott County,Southern Great Plains
+21123,Larue County,Upland South
+21115,Johnson County,Lower Appalachia
+21109,Jackson County,Lower Appalachia
+21175,Morgan County,Lower Appalachia
+21011,Bath County,Lower Appalachia
+21231,Wayne County,Upland South
+21061,Edmonson County,Upland South
+21165,Menifee County,Lower Appalachia
+22001,Acadia Parish,Cajun/Acadiana
+22071,Orleans Parish,Socal
+22103,St. Tammany Parish,Gulf Coast
+22067,Morehouse Parish,Deep South
+22081,Red River Parish,Deep South
+22039,Evangeline Parish,Cajun/Acadiana
+22043,Grant Parish,Deep South
+22083,Richland Parish,Deep South
+26135,Oscoda County,Northwoods
+27015,Brown County,Upper Midwest
+28163,Yazoo County,Deep South
+28089,Madison County,Deep South
+28101,Newton County,Deep South
+29033,Carroll County,Lower Midwest
+29039,Cedar County,The Ozarks
+29197,Schuyler County,Lower Midwest
+30063,Missoula County,Rocky Mountains
+30097,Sweet Grass County,Rocky Mountains
+30047,Lake County,Rocky Mountains
+30069,Petroleum County,Rocky Mountains
+30023,Deer Lodge County,Rocky Mountains
+31115,Loup County,Northern Great Plains
+31005,Arthur County,Northern Great Plains
+32011,Eureka County,Great Basin
+35011,De Baca County,Southern Great Plains
+36113,Warren County,Upstate NY
+36017,Chenango County,Upstate NY
+36051,Livingston County,Great Lakes
+37193,Wilkes County,Mid-Atlantic South
+37159,Rowan County,Mid-Atlantic South
+37089,Henderson County,Lower Appalachia
+37163,Sampson County,Mid-Atlantic South
+37121,Mitchell County,Lower Appalachia
+38069,Pierce County,Northern Great Plains
+39067,Harrison County,Ohio River Valley
+40145,Wagoner County,The Ozarks
+40133,Seminole County,Southern Great Plains
+41017,Deschutes County,Columbia Plateau
+41031,Jefferson County,Columbia Plateau
+41055,Sherman County,Columbia Plateau
+42051,Fayette County,Upper Appalachia
+42129,Westmoreland County,Upper Appalachia
+42023,Cameron County,Upper Appalachia
+45055,Kershaw County,Mid-Atlantic South
+45027,Clarendon County,Mid-Atlantic South
+45017,Calhoun County,Mid-Atlantic South
+46079,Lake County,Upper Midwest
+47001,Anderson County,Lower Appalachia
+47189,Wilson County,Lower Appalachia
+47135,Perry County,Upland South
+47045,Dyer County,Upland South
+47029,Cocke County,Lower Appalachia
+47049,Fentress County,Lower Appalachia
+47085,Humphreys County,Upland South
+47185,White County,Lower Appalachia
+47127,Moore County,Deep South
+48339,Montgomery County,Texas Heartland
+48029,Bexar County,Lower Appalachia
+48245,Jefferson County,Cajun/Acadiana
+48457,Tyler County,Texas Heartland
+48157,Fort Bend County,Texas Heartland
+48139,Ellis County,Texas Heartland
+48499,Wood County,Texas Heartland
+48041,Brazos County,Texas Heartland
+48459,Upshur County,Texas Heartland
+48343,Morris County,Texas Heartland
+48393,Roberts County,Southern Great Plains
+48289,Leon County,Texas Heartland
+48349,Navarro County,Texas Heartland
+48185,Grimes County,Texas Heartland
+48467,Van Zandt County,Texas Heartland
+48125,Dickens County,Southern Great Plains
+48105,Crockett County,Southern Great Plains
+48415,Scurry County,Southern Great Plains
+48379,Rains County,Texas Heartland
+48261,Kenedy County,Rio Grande
+49011,Davis County,Great Basin
+49015,Emery County,Rocky Mountains
+49051,Wasatch County,Rocky Mountains
+49007,Carbon County,Rocky Mountains
+49013,Duchesne County,Rocky Mountains
+49055,Wayne County,Columbia Plateau
+51109,Louisa County,Lower Appalachia
+51023,Botetourt County,Lower Appalachia
+51061,Fauquier County,Upper Appalachia
+51009,Amherst County,Lower Appalachia
+51161,Roanoke County,Lower Appalachia
+51175,Southampton County,Mid-Atlantic South
+51113,Madison County,Lower Appalachia
+53017,Douglas County,Columbia Plateau
+54039,Kanawha County,Lower Appalachia
+54109,Wyoming County,Lower Appalachia
+54025,Greenbrier County,Lower Appalachia
+54041,Lewis County,Upper Appalachia
+55057,Juneau County,Upper Midwest
+55035,Eau Claire County,Upper Midwest
+56013,Fremont County,Rocky Mountains
+60050,Western District,
+66010,Guam,
+69110,Saipan Municipality,
+78010,St. Croix Island,
+08033,Dolores County,Southwest
+01073,Jefferson County,Deep South
+09170,South Central Connecticut Planning Region,NYC Metro
+09180,Southeastern Connecticut Planning Region,NYC Metro
+06109,Tuolumne County,Norcal
+12103,Pinellas County,Socal
+12057,Hillsborough County,Upland South
+12075,Levy County,Central Florida
+12086,Miami-Dade County,South Florida
+12071,Lee County,Upper Appalachia
+12113,Santa Rosa County,Gulf Coast
+01043,Cullman County,Deep South
+12037,Franklin County,Gulf Coast
+12073,Leon County,Gulf Coast
+13051,Chatham County,Lowcountry
+13185,Lowndes County,Deep South
+13027,Brooks County,Deep South
+13049,Charlton County,Deep South
+17197,Will County,Great Lakes
+13245,Richmond County,Mid-Atlantic South
+13241,Rabun County,Lower Appalachia
+13153,Houston County,Deep South
+16041,Franklin County,Rocky Mountains
+01033,Colbert County,Deep South
+04001,Apache County,Southwest
+05007,Benton County,The Ozarks
+05139,Union County,Deep South
+05003,Ashley County,Deep South
+05133,Sevier County,Deep South
+05131,Sebastian County,Deep South
+05015,Carroll County,The Ozarks
+05021,Clay County,Upland South
+05041,Desha County,Deep South
+05063,Independence County,Deep South
+06059,Orange County,Socal
+05019,Clark County,Deep South
+06037,Los Angeles County,Socal
+06087,Santa Cruz County,Bay Area
+06097,Sonoma County,Bay Area
+06041,Marin County,Bay Area
+06001,Alameda County,Bay Area
+06003,Alpine County,Norcal
+06061,Placer County,Norcal
+06057,Nevada County,Norcal
+08077,Mesa County,Rocky Mountains
+08123,Weld County,Southern Great Plains
+08083,Montezuma County,Southwest
+21147,McCreary County,Upland South
+37167,Stanly County,Mid-Atlantic South
+37007,Anson County,Mid-Atlantic South
+37155,Robeson County,Mid-Atlantic South
+01099,Monroe County,Deep South
+21135,Lewis County,Lower Appalachia
+22057,Lafourche Parish,Gulf Coast
+22117,Washington Parish,Gulf Coast
+22029,Concordia Parish,Deep South
+22035,East Carroll Parish,Deep South
+22011,Beauregard Parish,Cajun/Acadiana
+23031,York County,New England
+23029,Washington County,New England
+23003,Aroostook County,New England
+24041,Talbot County,Chesapeake
+24037,St. Mary's County,Mid-Atlantic South
+24039,Somerset County,Chesapeake
+01131,Wilcox County,Deep South
+24011,Caroline County,Chesapeake
+24033,Prince George's County,Cascadia
+24001,Allegany County,Upper Appalachia
+01065,Hale County,Deep South
+36063,Niagara County,Columbia Plateau
+37129,New Hanover County,Mid-Atlantic South
+37141,Pender County,Mid-Atlantic South
+37133,Onslow County,Mid-Atlantic South
+37043,Clay County,Lower Appalachia
+37113,Macon County,Lower Appalachia
+37175,Transylvania County,Lower Appalachia
+37049,Craven County,Mid-Atlantic South
+37137,Pamlico County,Mid-Atlantic South
+37177,Tyrrell County,Mid-Atlantic South
+37053,Currituck County,Mid-Atlantic South
+37131,Northampton County,Mid-Atlantic South
+37075,Graham County,Lower Appalachia
+38077,Richland County,Upper Midwest
+38105,Williams County,Northern Great Plains
+38099,Walsh County,Upper Midwest
+38067,Pembina County,Upper Midwest
+38085,Sioux County,Northern Great Plains
+39043,Erie County,Great Lakes
+40065,Jackson County,Southern Great Plains
+40141,Tillman County,Southern Great Plains
+40067,Jefferson County,Southern Great Plains
+40023,Choctaw County,Deep South
+40135,Sequoyah County,The Ozarks
+40089,McCurtain County,Deep South
+41051,Multnomah County,Cascadia
+41021,Gilliam County,Columbia Plateau
+42133,York County,Upper Appalachia
+42017,Bucks County,Upper Appalachia
+42049,Erie County,Columbia Plateau
+42127,Wayne County,Upper Appalachia
+42029,Chester County,Upper Appalachia
+42089,Monroe County,Upper Appalachia
+45045,Greenville County,Mid-Atlantic South
+45025,Chesterfield County,Mid-Atlantic South
+25025,Suffolk County,New England
+25021,Norfolk County,New England
+25013,Hampden County,NYC Metro
+26041,Delta County,Northwoods
+26003,Alger County,Northwoods
+27167,Wilkin County,Upper Midwest
+27137,St. Louis County,Northwoods
+27119,Polk County,Northwoods
+27073,Lac qui Parle County,Upper Midwest
+28113,Pike County,Deep South
+28151,Washington County,Deep South
+28055,Issaquena County,Deep South
+28033,DeSoto County,Deep South
+28021,Claiborne County,Deep South
+29201,Scott County,Upland South
+29183,St. Charles County,Lower Midwest
+29013,Bates County,Lower Midwest
+29087,Holt County,Lower Midwest
+29171,Putnam County,Lower Midwest
+30053,Lincoln County,Rocky Mountains
+30051,Liberty County,Rocky Mountains
+30085,Roosevelt County,Northern Great Plains
+30075,Powder River County,Northern Great Plains
+30035,Glacier County,Rocky Mountains
+30009,Carbon County,Rocky Mountains
+32033,White Pine County,Great Basin
+32017,Lincoln County,Great Basin
+35029,Luna County,Southwest
+36045,Jefferson County,Upstate NY
+16043,Fremont County,Rocky Mountains
+16083,Twin Falls County,Columbia Plateau
+16003,Adams County,Columbia Plateau
+16069,Nez Perce County,Columbia Plateau
+17153,Pulaski County,Upland South
+17045,Edgar County,Ohio River Valley
+18147,Spencer County,Upland South
+18129,Posey County,Ohio River Valley
+19111,Lee County,Lower Midwest
+27145,Stearns County,Upper Midwest
+29037,Cass County,Lower Midwest
+29019,Boone County,Lower Midwest
+29159,Pettis County,Lower Midwest
+34031,Passaic County,NYC Metro
+26163,Wayne County,Great Lakes
+18161,Union County,Ohio River Valley
+06113,Yolo County,Central Valley
+18035,Delaware County,Ohio River Valley
+19063,Emmet County,Upper Midwest
+26109,Menominee County,Northwoods
+19189,Winnebago County,Upper Midwest
+36047,Kings County,NYC Metro
+20013,Brown County,Lower Midwest
+01091,Marengo County,Deep South
+01101,Montgomery County,Deep South
+01095,Marshall County,Deep South
+36075,Oswego County,Upstate NY
+21027,Breckinridge County,Upland South
+40087,McClain County,Southern Great Plains
+40125,Pottawatomie County,Southern Great Plains
+36071,Orange County,NYC Metro
+21159,Martin County,Lower Appalachia
+48213,Henderson County,Texas Heartland
+55078,Menominee County,Northwoods
+18139,Rush County,Ohio River Valley
+18065,Henry County,Socal
+18027,Daviess County,Ohio River Valley
+18071,Jackson County,Ohio River Valley
+18175,Washington County,Ohio River Valley
+19055,Delaware County,Upper Midwest
+19165,Shelby County,Lower Midwest
+20069,Gray County,Southern Great Plains
+20093,Kearny County,Southern Great Plains
+20165,Rush County,Southern Great Plains
+21179,Nelson County,Upland South
+21183,Ohio County,Upland South
+21107,Hopkins County,Upland South
+21209,Scott County,Upland South
+21079,Garrard County,Upland South
+21025,Breathitt County,Lower Appalachia
+21167,Mercer County,Upland South
+21013,Bell County,Lower Appalachia
+21187,Owen County,Upland South
+04025,Yavapai County,Southwest
+46103,Pennington County,Northern Great Plains
+46089,McPherson County,Northern Great Plains
+47167,Tipton County,Deep South
+47055,Giles County,Deep South
+47065,Hamilton County,Lower Appalachia
+47155,Sevier County,Lower Appalachia
+47059,Greene County,Lower Appalachia
+47147,Robertson County,Upland South
+47009,Blount County,Lower Appalachia
+48355,Nueces County,Rio Grande
+48427,Starr County,Rio Grande
+48409,San Patricio County,Rio Grande
+48039,Brazoria County,Texas Heartland
+48443,Terrell County,Southern Great Plains
+48211,Hemphill County,Southern Great Plains
+48067,Cass County,Deep South
+49043,Summit County,Lower Appalachia
+50027,Windsor County,New England
+51185,Tazewell County,Lower Appalachia
+51191,Washington County,Lower Appalachia
+51051,Dickenson County,Lower Appalachia
+51131,Northampton County,Chesapeake
+51179,Stafford County,Lower Appalachia
+51103,Lancaster County,Chesapeake
+51159,Richmond County,Mid-Atlantic South
+51015,Augusta County,Lower Appalachia
+51181,Surry County,Mid-Atlantic South
+51059,Fairfax County,Upper Appalachia
+51069,Frederick County,Upper Appalachia
+53057,Skagit County,Cascadia
+53055,San Juan County,Cascadia
+53027,Grays Harbor County,Cascadia
+53045,Mason County,Cascadia
+53033,King County,Cascadia
+53049,Pacific County,Cascadia
+53029,Island County,Cascadia
+54063,Monroe County,Lower Appalachia
+54103,Wetzel County,Upper Appalachia
+54095,Tyler County,Upper Appalachia
+54107,Wood County,Upper Appalachia
+54057,Mineral County,Upper Appalachia
+54031,Hardy County,Upper Appalachia
+54027,Hampshire County,Upper Appalachia
+55023,Crawford County,Upper Midwest
+55011,Buffalo County,Upper Midwest
+55121,Trempealeau County,Upper Midwest
+56007,Carbon County,Rocky Mountains
+56033,Sheridan County,Northern Great Plains
+56029,Park County,Rocky Mountains
+05097,Montgomery County,Deep South
+05025,Cleveland County,Deep South
+06019,Fresno County,Central Valley
+06105,Trinity County,Norcal
+06089,Shasta County,Norcal
+06115,Yuba County,Central Valley
+06011,Colusa County,Central Valley
+08035,Douglas County,Southern Great Plains
+08043,Fremont County,Southern Great Plains
+08027,Custer County,Southern Great Plains
+08117,Summit County,Rocky Mountains
+08049,Grand County,Rocky Mountains
+08029,Delta County,Rocky Mountains
+08091,Ouray County,Rocky Mountains
+08093,Park County,Rocky Mountains
+12069,Lake County,Central Florida
+12083,Marion County,Central Florida
+12023,Columbia County,Deep South
+12119,Sumter County,Central Florida
+12097,Osceola County,Central Florida
+12121,Suwannee County,Deep South
+12125,Union County,Deep South
+13121,Fulton County,Deep South
+13013,Barrow County,Deep South
+13163,Jefferson County,Deep South
+13009,Baldwin County,Deep South
+13279,Toombs County,Deep South
+13001,Appling County,Deep South
+13023,Bleckley County,Deep South
+13133,Greene County,Lower Appalachia
+13311,White County,Lower Appalachia
+13301,Warren County,Deep South
+13315,Wilcox County,Deep South
+13305,Wayne County,Lowcountry
+13289,Twiggs County,Deep South
+13249,Schley County,Deep South
+16013,Blaine County,Rocky Mountains
+16061,Lewis County,Columbia Plateau
+16025,Camas County,Rocky Mountains
+16015,Boise County,Columbia Plateau
+17039,De Witt County,Lower Midwest
+31075,Grant County,Northern Great Plains
+31091,Hooker County,Northern Great Plains
+32015,Lander County,Great Basin
+34035,Somerset County,Upper Appalachia
+35021,Harding County,Southern Great Plains
+35051,Sierra County,Southwest
+37085,Harnett County,Mid-Atlantic South
+37125,Moore County,Mid-Atlantic South
+37117,Martin County,Mid-Atlantic South
+37051,Cumberland County,Lower Appalachia
+37059,Davie County,Mid-Atlantic South
+37083,Halifax County,Mid-Atlantic South
+37027,Caldwell County,Lower Appalachia
+37127,Nash County,Mid-Atlantic South
+37015,Bertie County,Mid-Atlantic South
+37093,Hoke County,Mid-Atlantic South
+38103,Wells County,Northern Great Plains
+47003,Bedford County,Upland South
+47053,Gibson County,Upland South
+47033,Crockett County,Deep South
+47173,Union County,Lower Appalachia
+47031,Coffee County,Upland South
+47119,Maury County,Upland South
+47121,Meigs County,Lower Appalachia
+47107,McMinn County,Lower Appalachia
+47105,Loudon County,Lower Appalachia
+47141,Putnam County,Lower Appalachia
+47081,Hickman County,Upland South
+47079,Henry County,Upland South
+47057,Grainger County,Lower Appalachia
+47159,Smith County,Lower Appalachia
+48387,Red River County,Texas Heartland
+48219,Hockley County,Southern Great Plains
+48127,Dimmit County,Socal
+48471,Walker County,Texas Heartland
+48089,Colorado County,Texas Heartland
+48131,Duval County,Rio Grande
+48475,Ward County,Southern Great Plains
+48225,Houston County,Texas Heartland
+48347,Nacogdoches County,Texas Heartland
+48153,Floyd County,Southern Great Plains
+48469,Victoria County,Texas Heartland
+48223,Hopkins County,Texas Heartland
+48025,Bee County,Rio Grande
+48119,Delta County,Texas Heartland
+48455,Trinity County,Texas Heartland
+48015,Austin County,Texas Heartland
+48151,Fisher County,Southern Great Plains
+48407,San Jacinto County,Texas Heartland
+48405,San Augustine County,Texas Heartland
+48477,Washington County,Texas Heartland
+48435,Sutton County,Southern Great Plains
+38071,Ramsey County,Northern Great Plains
+39077,Huron County,Great Lakes
+39065,Hardin County,Ohio River Valley
+40101,Muskogee County,The Ozarks
+40035,Craig County,The Ozarks
+40075,Kiowa County,Southern Great Plains
+42091,Montgomery County,Upper Appalachia
+42043,Dauphin County,Upper Appalachia
+42027,Centre County,Upper Appalachia
+42033,Clearfield County,Upper Appalachia
+42063,Indiana County,Upper Appalachia
+42031,Clarion County,Upper Appalachia
+42035,Clinton County,Upper Appalachia
+42061,Huntingdon County,Upper Appalachia
+42113,Sullivan County,Upper Appalachia
+45079,Richland County,Mid-Atlantic South
+45047,Greenwood County,Mid-Atlantic South
+45087,Union County,Mid-Atlantic South
+45071,Newberry County,Mid-Atlantic South
+45049,Hampton County,Lowcountry
+45005,Allendale County,Lowcountry
+46093,Meade County,Northern Great Plains
+46073,Jerauld County,Northern Great Plains
+46117,Stanley County,Northern Great Plains
+47143,Rhea County,Lower Appalachia
+47093,Knox County,Lower Appalachia
+21119,Knott County,Lower Appalachia
+21003,Allen County,Upland South
+21139,Livingston County,Upland South
+21055,Crittenden County,Upland South
+21239,Woodford County,Upland South
+21193,Perry County,Lower Appalachia
+21181,Nicholas County,Lower Appalachia
+21189,Owsley County,Lower Appalachia
+21097,Harrison County,Upland South
+21063,Elliott County,Lower Appalachia
+22015,Bossier Parish,Deep South
+22077,Pointe Coupee Parish,Cajun/Acadiana
+22125,West Feliciana Parish,Gulf Coast
+22091,St. Helena Parish,Gulf Coast
+22025,Catahoula Parish,Deep South
+24027,Howard County,Upper Appalachia
+26051,Gladwin County,Great Lakes
+27061,Itasca County,Northwoods
+27171,Wright County,Upper Midwest
+27127,Redwood County,Upper Midwest
+27097,Morrison County,Northwoods
+27139,Scott County,Upper Midwest
+27129,Renville County,Upper Midwest
+27107,Norman County,Northwoods
+27065,Kanabec County,Northwoods
+28083,Leflore County,Deep South
+28131,Stone County,Gulf Coast
+28051,Holmes County,Deep South
+28157,Wilkinson County,Deep South
+28013,Calhoun County,Deep South
+29027,Callaway County,Lower Midwest
+29113,Lincoln County,Lower Midwest
+29123,Madison County,The Ozarks
+29207,Stoddard County,Upland South
+30045,Judith Basin County,Rocky Mountains
+30013,Cascade County,Rocky Mountains
+30007,Broadwater County,Rocky Mountains
+30049,Lewis and Clark County,Rocky Mountains
+30027,Fergus County,Rocky Mountains
+30037,Golden Valley County,Rocky Mountains
+30039,Granite County,Rocky Mountains
+31185,York County,Northern Great Plains
+37019,Brunswick County,Mid-Atlantic South
+37119,Mecklenburg County,Lower Appalachia
+37145,Person County,Mid-Atlantic South
+39171,Williams County,Great Lakes
+40079,Le Flore County,Deep South
+41045,Malheur County,Columbia Plateau
+41039,Lane County,Cascadia
+41001,Baker County,Columbia Plateau
+42125,Washington County,Upper Appalachia
+44005,Newport County,New England
+45007,Anderson County,Mid-Atlantic South
+45083,Spartanburg County,Mid-Atlantic South
+46127,Union County,Upper Midwest
+04009,Graham County,Southwest
+47183,Weakley County,Upland South
+48071,Chambers County,Lower Appalachia
+48377,Presidio County,Southwest
+48087,Collingsworth County,Southern Great Plains
+49025,Kane County,Southwest
+49005,Cache County,Great Basin
+49003,Box Elder County,Great Basin
+50009,Essex County,New England
+51141,Patrick County,Lower Appalachia
+51027,Buchanan County,Lower Appalachia
+51093,Isle of Wight County,Mid-Atlantic South
+51095,James City County,Mid-Atlantic South
+54065,Morgan County,Upper Appalachia
+54023,Grant County,Upper Appalachia
+55075,Marinette County,Northwoods
+56005,Campbell County,Northern Great Plains
+05039,Dallas County,Deep South
+05117,Prairie County,Deep South
+05067,Jackson County,Deep South
+05075,Lawrence County,Upland South
+48269,King County,Southern Great Plains
+48345,Motley County,Southern Great Plains
+51111,Lunenburg County,Mid-Atlantic South
+51177,Spotsylvania County,Lower Appalachia
+51087,Henrico County,Mid-Atlantic South
+51101,King William County,Lower Appalachia
+51155,Pulaski County,Lower Appalachia
+51187,Warren County,Upper Appalachia
+51137,Orange County,Lower Appalachia
+51067,Franklin County,Lower Appalachia
+51139,Page County,Upper Appalachia
+51127,New Kent County,Mid-Atlantic South
+51125,Nelson County,Lower Appalachia
+51145,Powhatan County,Mid-Atlantic South
+51075,Goochland County,Lower Appalachia
+51037,Charlotte County,Mid-Atlantic South
+51063,Floyd County,Lower Appalachia
+51097,King and Queen County,Lower Appalachia
+53007,Chelan County,Cascadia
+53037,Kittitas County,Cascadia
+53041,Lewis County,Cascadia
+53025,Grant County,Columbia Plateau
+54021,Gilmer County,Upper Appalachia
+54033,Harrison County,Upper Appalachia
+54017,Doddridge County,Upper Appalachia
+54085,Ritchie County,Upper Appalachia
+54005,Boone County,Lower Appalachia
+54093,Tucker County,Upper Appalachia
+54087,Roane County,Upper Appalachia
+54001,Barbour County,Upper Appalachia
+54013,Calhoun County,Upper Appalachia
+55111,Sauk County,Upper Midwest
+55113,Sawyer County,Northwoods
+55001,Adams County,Upper Midwest
+01003,Baldwin County,Gulf Coast
+01005,Barbour County,Deep South
+01129,Washington County,Deep South
+01107,Pickens County,Deep South
+01049,DeKalb County,Deep South
+21089,Greenup County,Lower Appalachia
+04027,Yuma County,Southwest
+05091,Miller County,Deep South
+05081,Little River County,Deep South
+06065,Riverside County,Socal
+06013,Contra Costa County,Bay Area
+06023,Humboldt County,Norcal
+08023,Costilla County,Southern Great Plains
+08069,Larimer County,Southern Great Plains
+08107,Routt County,Rocky Mountains
+09110,Capitol Planning Region,NYC Metro
+12123,Taylor County,Deep South
+12101,Pasco County,Lower Appalachia
+12033,Escambia County,Gulf Coast
+12089,Nassau County,Deep South
+13039,Camden County,Lowcountry
+13181,Lincoln County,Mid-Atlantic South
+13313,Whitfield County,Lower Appalachia
+13033,Burke County,Deep South
+16029,Caribou County,Rocky Mountains
+16007,Bear Lake County,Rocky Mountains
+17003,Alexander County,Ohio River Valley
+18123,Perry County,Upland South
+20075,Hamilton County,Southern Great Plains
+32003,Clark County,Southwest
+22051,Jefferson Parish,Socal
+04021,Pinal County,Southwest
+26099,Macomb County,Great Lakes
+26147,St. Clair County,Great Lakes
+12105,Polk County,Central Florida
+19149,Plymouth County,Upper Midwest
+36061,New York County,NYC Metro
+20131,Nemaha County,Southern Great Plains
+01001,Autauga County,Deep South
+01025,Clarke County,Deep South
+40113,Osage County,Southern Great Plains
+36059,Nassau County,NYC Metro
+21095,Harlan County,Lower Appalachia
+36111,Ulster County,NYC Metro
+48061,Cameron County,Rio Grande
+21127,Lawrence County,Lower Appalachia
+22087,St. Bernard Parish,Socal
+01047,Dallas County,Deep South
+22085,Sabine Parish,Deep South
+22119,Webster Parish,Deep South
+23015,Lincoln County,New England
+01035,Conecuh County,Deep South
+24009,Calvert County,Mid-Atlantic South
+24043,Washington County,Upper Appalachia
+26055,Grand Traverse County,Northwoods
+26013,Baraga County,Northwoods
+26071,Iron County,Northwoods
+27069,Kittson County,Upper Midwest
+27089,Marshall County,Northwoods
+28103,Noxubee County,Deep South
+29143,New Madrid County,Upland South
+29095,Jackson County,Lower Midwest
+29157,Perry County,Lower Midwest
+30061,Mineral County,Rocky Mountains
+30083,Richland County,Northern Great Plains
+30057,Madison County,Rocky Mountains
+32009,Esmeralda County,Great Basin
+34033,Salem County,Upper Appalachia
+34007,Camden County,Mid-Atlantic
+34015,Gloucester County,Mid-Atlantic
+37087,Haywood County,Lower Appalachia
+37021,Buncombe County,Lower Appalachia
+37065,Edgecombe County,Mid-Atlantic South
+38059,Morton County,Northern Great Plains
+38055,McLean County,Northern Great Plains
+38007,Billings County,Northern Great Plains
+40111,Okmulgee County,The Ozarks
+41005,Clackamas County,Cascadia
+41003,Benton County,Cascadia
+41023,Grant County,Columbia Plateau
+42003,Allegheny County,Upper Appalachia
+42041,Cumberland County,Upper Appalachia
+42067,Juniata County,Upper Appalachia
+45075,Orangeburg County,Lowcountry
+45067,Marion County,Mid-Atlantic South
+45009,Bamberg County,Lowcountry
+46137,Ziebach County,Northern Great Plains
+78030,St. Thomas Island,
+12045,Gulf County,Gulf Coast
+12029,Dixie County,Deep South
+12129,Wakulla County,Gulf Coast
+17097,Lake County,Great Lakes
+16087,Washington County,Columbia Plateau
+05009,Boone County,The Ozarks
+06073,San Diego County,Socal
+06053,Monterey County,Bay Area
+06045,Mendocino County,Norcal
+06017,El Dorado County,Norcal
+06093,Siskiyou County,Norcal
+08113,San Miguel County,Rocky Mountains
+08071,Las Animas County,Southern Great Plains
+08057,Jackson County,Rocky Mountains
+22107,Tensas Parish,Deep South
+22017,Caddo Parish,Deep South
+23027,Waldo County,New England
+23017,Oxford County,New England
+24025,Harford County,Upper Appalachia
+24047,Worcester County,Chesapeake
+24003,Anne Arundel County,Upper Appalachia
+24023,Garrett County,Upper Appalachia
+37029,Camden County,Mid-Atlantic South
+37161,Rutherford County,Lower Appalachia
+38035,Grand Forks County,Upper Midwest
+39161,Van Wert County,Ohio River Valley
+41019,Douglas County,Cascadia
+42111,Somerset County,Upper Appalachia
+42045,Delaware County,Upper Appalachia
+42103,Pike County,Upper Appalachia
+45019,Charleston County,Lowcountry
+45003,Aiken County,Mid-Atlantic South
+45021,Cherokee County,Mid-Atlantic South
+45057,Lancaster County,Mid-Atlantic South
+28109,Pearl River County,Gulf Coast
+29023,Butler County,Upland South
+47063,Hamblen County,Lower Appalachia
+47187,Williamson County,Upland South
+47117,Marshall County,Upland South
+48473,Waller County,Texas Heartland
+48161,Freestone County,Texas Heartland
+48453,Travis County,Texas Heartland
+48495,Winkler County,Southern Great Plains
+48491,Williamson County,Texas Heartland
+48423,Smith County,Texas Heartland
+48461,Upton County,Southern Great Plains
+48373,Polk County,Texas Heartland
+48241,Jasper County,Texas Heartland
+48449,Titus County,Texas Heartland
+48389,Reeves County,Southwest
+48437,Swisher County,Southern Great Plains
+48173,Glasscock County,Southern Great Plains
+49057,Weber County,Great Basin
+49047,Uintah County,Rocky Mountains
+49029,Morgan County,Great Basin
+49017,Garfield County,Southwest
+51003,Albemarle County,Lower Appalachia
+51840,Winchester city,Upper Appalachia
+51163,Rockbridge County,Lower Appalachia
+54081,Raleigh County,Lower Appalachia
+54083,Randolph County,Upper Appalachia
+54007,Braxton County,Lower Appalachia
+55099,Price County,Northwoods
+56035,Sublette County,Rocky Mountains
+60010,Eastern District,
+06039,Madera County,Central Valley
+06033,Lake County,Norcal
+08037,Eagle County,Rocky Mountains
+08109,Saguache County,Rocky Mountains
+09140,Naugatuck Valley Planning Region,NYC Metro
+12001,Alachua County,Deep South
+13303,Washington County,Deep South
+13157,Jackson County,Deep South
+13309,Wheeler County,Deep South
+13171,Lamar County,Deep South
+13221,Oglethorpe County,Deep South
+13317,Wilkes County,Deep South
+13079,Crawford County,Deep South
+13141,Hancock County,Deep South
+13025,Brantley County,Lowcountry
+16035,Clearwater County,Columbia Plateau
+17175,Stark County,Lower Midwest
+18125,Pike County,Ohio River Valley
+19107,Keokuk County,Lower Midwest
+19017,Bremer County,Upper Midwest
+19081,Hancock County,Upper Midwest
+20149,Pottawatomie County,Southern Great Plains
+21067,Fayette County,Upland South
+21049,Clark County,Lower Appalachia
+21051,Clay County,Lower Appalachia
+21043,Carter County,Lower Appalachia
+21229,Washington County,Upland South
+21033,Caldwell County,Upland South
+22099,St. Martin Parish,Cajun/Acadiana
+22063,Livingston Parish,Gulf Coast
+22033,East Baton Rouge Parish,Gulf Coast
+22059,LaSalle Parish,Deep South
+22021,Caldwell Parish,Deep South
+25015,Hampshire County,New England
+26079,Kalkaska County,Northwoods
+27023,Chippewa County,Upper Midwest
+27125,Red Lake County,Northwoods
+28049,Hinds County,Deep South
+28053,Humphreys County,Deep South
+29195,Saline County,Lower Midwest
+29169,Pulaski County,The Ozarks
+30015,Chouteau County,Rocky Mountains
+30073,Pondera County,Rocky Mountains
+31093,Howard County,Northern Great Plains
+31113,Logan County,Northern Great Plains
+31103,Keya Paha County,Northern Great Plains
+35043,Sandoval County,Southwest
+36077,Otsego County,Upstate NY
+36067,Onondaga County,Upstate NY
+28007,Attala County,Deep South
+28029,Copiah County,Deep South
+29015,Benton County,Lower Midwest
+29041,Chariton County,Lower Midwest
+30087,Rosebud County,Northern Great Plains
+30055,McCone County,Northern Great Plains
+31077,Greeley County,Northern Great Plains
+51041,Chesterfield County,Mid-Atlantic South
+51005,Alleghany County,Lower Appalachia
+51017,Bath County,Lower Appalachia
+53065,Stevens County,Columbia Plateau
+13307,Webster County,Deep South
+56003,Big Horn County,Rocky Mountains
+01097,Mobile County,Gulf Coast
+04005,Coconino County,Southwest
+06111,Ventura County,Socal
+13127,Glynn County,Lowcountry
+01115,St. Clair County,Deep South
+18061,Harrison County,Upland South
+22105,Tangipahoa Parish,Gulf Coast
+06101,Sutter County,Central Valley
+36013,Chautauqua County,Great Lakes
+46095,Mellette County,Northern Great Plains
+23013,Knox County,New England
+24013,Carroll County,Upper Appalachia
+21093,Hardin County,Upland South
+27031,Cook County,Cascadia
+34011,Cumberland County,Mid-Atlantic
+34021,Mercer County,Mid-Atlantic
+39123,Ottawa County,Great Lakes
+45069,Marlboro County,Mid-Atlantic South
+30089,Sanders County,Rocky Mountains
+32031,Washoe County,Norcal
+33009,Grafton County,New England
+35039,Rio Arriba County,Southwest
+35055,Taos County,Southwest
+36009,Cattaraugus County,Great Lakes
+36105,Sullivan County,Upper Appalachia
+17043,DuPage County,Columbia Plateau
+27051,Grant County,Upper Midwest
+18083,Knox County,Ohio River Valley
+19195,Worth County,Upper Midwest
+12095,Orange County,Central Florida
+26089,Leelanau County,Northwoods
+19125,Marion County,Lower Midwest
+01055,Etowah County,Deep South
+36065,Oneida County,Upstate NY
+21101,Henderson County,Upland South
+21195,Pike County,Lower Appalachia
+48361,Orange County,Cajun/Acadiana
+01109,Pike County,Deep South
+19147,Palo Alto County,Upper Midwest
+19161,Sac County,Upper Midwest
+21029,Bullitt County,Upland South
+21155,Marion County,Upland South
+21121,Knox County,Lower Appalachia
+21005,Anderson County,Upland South
+21099,Hart County,Upland South
+47163,Sullivan County,Lower Appalachia
+47091,Johnson County,Lower Appalachia
+48167,Galveston County,Texas Heartland
+48007,Aransas County,Rio Grande
+48465,Val Verde County,Southern Great Plains
+48403,Sabine County,Deep South
+48315,Marion County,Texas Heartland
+49033,Rich County,Rocky Mountains
+51153,Prince William County,Upper Appalachia
+51171,Shenandoah County,Upper Appalachia
+53031,Jefferson County,Cascadia
+53011,Clark County,Cascadia
+53071,Walla Walla County,Columbia Plateau
+53035,Kitsap County,Cascadia
+53019,Ferry County,Columbia Plateau
+54011,Cabell County,Lower Appalachia
+54073,Pleasants County,Upper Appalachia
+05103,Ouachita County,Deep South
+05061,Howard County,Deep South
+05013,Calhoun County,Deep South
+05095,Monroe County,Deep South
+06021,Glenn County,Central Valley
+06043,Mariposa County,Norcal
+08031,Denver County,Southern Great Plains
+08015,Chaffee County,Rocky Mountains
+13067,Cobb County,Deep South
+13029,Bryan County,Lowcountry
+13113,Fayette County,Deep South
+13217,Newton County,Lower Appalachia
+13319,Wilkinson County,Deep South
+13107,Emanuel County,Deep South
+17017,Cass County,Lower Midwest
+17129,Menard County,Lower Midwest
+35033,Mora County,Southern Great Plains
+37101,Johnston County,Mid-Atlantic South
+37079,Greene County,Mid-Atlantic South
+37057,Davidson County,Mid-Atlantic South
+37123,Montgomery County,Mid-Atlantic South
+37199,Yancey County,Lower Appalachia
+38031,Foster County,Northern Great Plains
+47021,Cheatham County,Lower Appalachia
+48257,Kaufman County,Texas Heartland
+48277,Lamar County,Texas Heartland
+48005,Angelina County,Texas Heartland
+48507,Zavala County,Rio Grande
+48401,Rusk County,Texas Heartland
+48003,Andrews County,Southern Great Plains
+48395,Robertson County,Texas Heartland
+48371,Pecos County,Southern Great Plains
+48051,Burleson County,Texas Heartland
+48239,Jackson County,Texas Heartland
+40117,Pawnee County,Southern Great Plains
+40027,Cleveland County,Southern Great Plains
+40077,Latimer County,Deep South
+42099,Perry County,Upper Appalachia
+45077,Pickens County,Lower Appalachia
+45059,Laurens County,Mid-Atlantic South
+45085,Sumter County,Mid-Atlantic South
+45061,Lee County,Mid-Atlantic South
+46041,Dewey County,Northern Great Plains
+46069,Hyde County,Northern Great Plains
+47149,Rutherford County,Upland South
+22123,West Carroll Parish,Deep South
+23023,Sagadahoc County,New England
+28137,Tate County,Deep South
+28161,Yalobusha County,Deep South
+48351,Newton County,Deep South
+51001,Accomack County,Chesapeake
+53009,Clallam County,Cascadia
+53047,Okanogan County,Columbia Plateau
+55007,Bayfield County,Northwoods
+08019,Clear Creek County,Rocky Mountains
+12093,Okeechobee County,Central Florida
+13031,Bulloch County,Lowcountry
+13183,Long County,Lowcountry
+17155,Putnam County,Lower Midwest
+47145,Roane County,Lower Appalachia
+47097,Lauderdale County,Deep South
+48103,Crane County,Southern Great Plains
+48237,Jack County,Texas Heartland
+48327,Menard County,Southern Great Plains
+45041,Florence County,Mid-Atlantic South
+21131,Leslie County,Lower Appalachia
+22047,Iberville Parish,Gulf Coast
+27103,Nicollet County,Upper Midwest
+39003,Allen County,Ohio River Valley
+41047,Marion County,Cascadia
+45015,Berkeley County,Lowcountry
+48053,Burnet County,Texas Heartland
+48463,Uvalde County,Rio Grande
+48311,McMullen County,Rio Grande
+51085,Hanover County,Lower Appalachia
+51047,Culpeper County,Lower Appalachia
+10001,Kent County,Mid-Atlantic
+13179,Liberty County,Lowcountry
+04012,La Paz County,Southwest
+06071,San Bernardino County,Socal
+39021,Champaign County,Ohio River Valley
+24045,Wicomico County,Chesapeake
+37165,Scotland County,Mid-Atlantic South
+45043,Georgetown County,Mid-Atlantic South
+26007,Alpena County,Northwoods
+30081,Ravalli County,Rocky Mountains
+36025,Delaware County,Upstate NY
+16027,Canyon County,Columbia Plateau
+27013,Blue Earth County,Upper Midwest
+06099,Stanislaus County,Central Valley
+19101,Jefferson County,Lower Midwest
+01009,Blount County,Deep South
+21059,Daviess County,Upland South
+48187,Guadalupe County,Texas Heartland
+22041,Franklin Parish,Deep South
+22127,Winn Parish,Deep South
+28119,Quitman County,Deep South
+30099,Teton County,Rocky Mountains
+30059,Meagher County,Rocky Mountains
+51029,Buckingham County,Mid-Atlantic South
+51147,Prince Edward County,Mid-Atlantic South
+51031,Campbell County,Lower Appalachia
+54019,Fayette County,Lower Appalachia
+54043,Lincoln County,Lower Appalachia
+06025,Imperial County,Southwest
+01119,Sumter County,Deep South
+05107,Phillips County,Deep South
+06085,Santa Clara County,Bay Area
+06009,Calaveras County,Norcal
+13191,McIntosh County,Lowcountry
+13215,Muscogee County,Deep South
+16059,Lemhi County,Rocky Mountains
+22005,Ascension Parish,Gulf Coast
+01051,Elmore County,Deep South
+46123,Tripp County,Northern Great Plains
+22065,Madison Parish,Deep South
+24031,Montgomery County,Upper Appalachia
+28149,Warren County,Deep South
+37013,Beaufort County,Mid-Atlantic South
+38087,Slope County,Northern Great Plains
+48203,Harrison County,Texas Heartland
+48391,Refugio County,Rio Grande
+49045,Tooele County,Great Basin
+51057,Essex County,Lower Appalachia
+54071,Pendleton County,Upper Appalachia
+06103,Tehama County,Central Valley
+13089,DeKalb County,Deep South
+13123,Gilmer County,Lower Appalachia
+13075,Cook County,Deep South
+19069,Franklin County,Upper Midwest
+21017,Bourbon County,Upland South
+21069,Fleming County,Lower Appalachia
+48057,Calhoun County,Texas Heartland
+51195,Wise County,Lower Appalachia
+53061,Snohomish County,Cascadia
+05001,Arkansas County,Deep South
+05147,Woodruff County,Deep South
+08013,Boulder County,Southern Great Plains
+12107,Putnam County,Deep South
+13189,McDuffie County,Deep South
+13269,Taylor County,Deep South
+16033,Clark County,Rocky Mountains
+19083,Hardin County,Upper Midwest
+21007,Ballard County,Upland South
+22055,Lafayette Parish,Cajun/Acadiana
+26119,Montmorency County,Northwoods
+29029,Camden County,Lower Midwest
+30077,Powell County,Rocky Mountains
+37147,Pitt County,Mid-Atlantic South
+37099,Jackson County,Lower Appalachia
+38037,Grant County,Northern Great Plains
+41043,Linn County,Cascadia
+42005,Armstrong County,Upper Appalachia
+47005,Benton County,Upland South
+48133,Eastland County,Southern Great Plains
+48155,Foard County,Southern Great Plains
+51149,Prince George County,Mid-Atlantic South
+54045,Logan County,Lower Appalachia
+78020,St. John Island,
+08005,Arapahoe County,Southern Great Plains
+13103,Effingham County,Lowcountry
+04003,Cochise County,Southwest
+06083,Santa Barbara County,Socal
+06051,Mono County,Great Basin
+22101,St. Mary Parish,Gulf Coast
+22037,East Feliciana Parish,Gulf Coast
+24035,Queen Anne's County,Mid-Atlantic
+37095,Hyde County,Mid-Atlantic South
+37173,Swain County,Lower Appalachia
+42101,Philadelphia County,Upper Appalachia
+26029,Charlevoix County,Northwoods
+29031,Cape Girardeau County,Ohio River Valley
+30031,Gallatin County,Rocky Mountains
+33007,Coos County,New England
+16031,Cassia County,Columbia Plateau
+17185,Wabash County,Ohio River Valley
+26063,Huron County,Great Lakes
+27077,Lake of the Woods County,Northwoods
+36103,Suffolk County,NYC Metro
+46085,Lyman County,Northern Great Plains
+18145,Shelby County,Ohio River Valley
+20097,Kiowa County,Southern Great Plains
+21125,Laurel County,Lower Appalachia
+49035,Salt Lake County,Great Basin
+51790,Staunton city,Lower Appalachia
+60020,Manu'a District,
+11001,District of Columbia,Upper Appalachia
+12039,Gadsden County,Gulf Coast
+17031,Cook County,Great Lakes
+06015,Del Norte County,Norcal
+23025,Somerset County,New England
+37031,Carteret County,Mid-Atlantic South
+39095,Lucas County,Great Lakes
+25011,Franklin County,New England
+01063,Greene County,Deep South
+30071,Phillips County,Rocky Mountains
+35007,Colfax County,Southern Great Plains
+19089,Howard County,Upper Midwest
+19045,Clinton County,Lower Midwest
+01117,Shelby County,Deep South
+47037,Davidson County,Lower Appalachia
+18107,Montgomery County,Ohio River Valley
+20161,Riley County,Southern Great Plains
+21205,Rowan County,Lower Appalachia
+51119,Middlesex County,Mid-Atlantic South
+51199,York County,Mid-Atlantic South
+53075,Whitman County,Columbia Plateau
+55029,Door County,Socal
+55037,Florence County,Northwoods
+06055,Napa County,Bay Area
+13139,Hall County,Deep South
+16077,Power County,Rocky Mountains
+17035,Cumberland County,Ohio River Valley
+37153,Richmond County,Lower Appalachia
+37103,Jones County,Mid-Atlantic South
+48073,Cherokee County,Texas Heartland
+48063,Camp County,Texas Heartland
+19021,Buena Vista County,Upper Midwest
+21151,Madison County,Lower Appalachia
+45029,Colleton County,Lowcountry
+47151,Scott County,Lower Appalachia
+48141,El Paso County,Southwest
+51091,Highland County,Lower Appalachia
+51165,Rockingham County,Upper Appalachia
+53015,Cowlitz County,Cascadia
+08111,San Juan County,Rocky Mountains
+13135,Gwinnett County,Deep South
+13077,Coweta County,Deep South
+13271,Telfair County,Deep South
+13283,Treutlen County,Deep South
+16023,Butte County,Rocky Mountains
+31171,Thomas County,Northern Great Plains
+34013,Essex County,NYC Metro
+36043,Herkimer County,Upstate NY
+37017,Bladen County,Mid-Atlantic South
+38005,Benson County,Northern Great Plains
+48001,Anderson County,Texas Heartland
+48199,Hardin County,Cajun/Acadiana
+48243,Jeff Davis County,Southwest
+45035,Dorchester County,Lowcountry
+46055,Haakon County,Northern Great Plains
+21065,Estill County,Lower Appalachia
+22079,Rapides Parish,Deep South
+23007,Franklin County,New England
+27149,Stevens County,Upper Midwest
+28121,Rankin County,Deep South
+30043,Jefferson County,Rocky Mountains
+40013,Bryan County,Southern Great Plains
+51105,Lee County,Lower Appalachia
+05069,Jefferson County,Deep South
+51053,Dinwiddie County,Mid-Atlantic South
+51830,Williamsburg city,Mid-Atlantic South
+54075,Pocahontas County,Lower Appalachia
+05093,Mississippi County,Deep South
+45063,Lexington County,Mid-Atlantic South
+27027,Clay County,Northwoods
+33015,Rockingham County,New England
+41013,Crook County,Columbia Plateau
+45031,Darlington County,Mid-Atlantic South
+13251,Screven County,Deep South
+05145,White County,Deep South
+29069,Dunklin County,Upland South
+48329,Midland County,Southern Great Plains
+51167,Russell County,Lower Appalachia
+12055,Highlands County,Central Florida
+18183,Whitley County,Ohio River Valley
+21197,Powell County,Lower Appalachia
+22053,Jefferson Davis Parish,Cajun/Acadiana
+51117,Mecklenburg County,Mid-Atlantic South
+19143,Osceola County,Upper Midwest
+21071,Floyd County,Lower Appalachia
+48323,Maverick County,Rio Grande
+12133,Washington County,Gulf Coast
+37111,McDowell County,Lower Appalachia
+48503,Young County,Texas Heartland
+46075,Jones County,Northern Great Plains
+06095,Solano County,Bay Area
+12017,Citrus County,Socal
+13137,Habersham County,Lower Appalachia
+01085,Lowndes County,Deep South
+22113,Vermilion Parish,Cajun/Acadiana
+25023,Plymouth County,NYC Metro
+27043,Faribault County,Upper Midwest
+29189,St. Louis County,Lower Midwest
+35017,Grant County,Southwest
+37139,Pasquotank County,Mid-Atlantic South
+42055,Franklin County,Upper Appalachia
+48043,Brewster County,Southern Great Plains
+53073,Whatcom County,Cascadia
+55043,Grant County,Upper Midwest
+05023,Cleburne County,Deep South
+13019,Berrien County,Deep South
+18051,Gibson County,Ohio River Valley
+21177,Muhlenberg County,Upland South
+22097,St. Landry Parish,Cajun/Acadiana
+23021,Piscataquis County,New England
+27021,Cass County,Northwoods
+35037,Quay County,Southern Great Plains
+37023,Burke County,Lower Appalachia
+41061,Union County,Columbia Plateau
+42097,Northumberland County,Upper Appalachia
+47035,Cumberland County,Lower Appalachia
+48333,Mills County,Southern Great Plains
+01061,Geneva County,Gulf Coast
+01039,Covington County,Gulf Coast
+01111,Randolph County,Deep South
+01059,Franklin County,Deep South
+01093,Marion County,Deep South
+05127,Scott County,Deep South
+05077,Lee County,Deep South
+05005,Baxter County,The Ozarks
+05105,Perry County,Deep South
+06049,Modoc County,Norcal
+08063,Kit Carson County,Southern Great Plains
+08125,Yuma County,Southern Great Plains
+08099,Prowers County,Southern Great Plains
+12087,Monroe County,Socal
+12021,Collier County,Socal
+45089,Williamsburg County,Mid-Atlantic South
+21203,Rockcastle County,Upland South
+22013,Bienville Parish,Deep South
+26137,Otsego County,Northwoods
+30093,Silver Bow County,Rocky Mountains
+36115,Washington County,Upstate NY
+42059,Greene County,Upper Appalachia
+47025,Claiborne County,Lower Appalachia
+48215,Hidalgo County,Rio Grande
+05029,Conway County,Deep South
+51019,Bedford County,Lower Appalachia
+51685,Manassas Park city,Upper Appalachia
+54067,Nicholas County,Lower Appalachia
+16079,Shoshone County,Columbia Plateau
+06077,San Joaquin County,Central Valley
+24029,Kent County,Upper Appalachia
+34003,Bergen County,NYC Metro
+39073,Hocking County,Upper Appalachia
+06027,Inyo County,Great Basin
+37115,Madison County,Lower Appalachia
+27173,Yellow Medicine County,Upper Midwest
+48481,Wharton County,Texas Heartland
+48169,Garza County,Southern Great Plains
+69100,Rota Municipality,
+13209,Montgomery County,Deep South
+17189,Washington County,Ohio River Valley
+21031,Butler County,Upland South
+51530,Buena Vista city,Lower Appalachia
+30003,Big Horn County,Rocky Mountains
+36095,Schoharie County,Upstate NY
+21217,Taylor County,Upland South
+12027,DeSoto County,Central Florida
+47041,DeKalb County,Upland South
+45065,McCormick County,Mid-Atlantic South
+08053,Hinsdale County,Rocky Mountains
+21085,Grayson County,Upland South
+34027,Morris County,Upper Appalachia
+51007,Amelia County,Mid-Atlantic South
+09130,Lower Connecticut River Valley Planning Region,NYC Metro
+20203,Wichita County,Southern Great Plains
+17071,Henderson County,Lower Midwest
+16071,Oneida County,Rocky Mountains
+16055,Kootenai County,Columbia Plateau
+17127,Massac County,Upland South
+17157,Randolph County,Lower Midwest
+12015,Charlotte County,Central Florida
+12059,Holmes County,Gulf Coast
+12079,Madison County,Deep South
+12003,Baker County,Deep South
+13285,Troup County,Deep South
+13233,Polk County,Deep South
+17163,St. Clair County,Great Lakes
+13047,Catoosa County,Lower Appalachia
+13295,Walker County,Lower Appalachia
+13131,Grady County,Deep South
+13253,Seminole County,Deep South
+13061,Clay County,Deep South
+17117,Macoupin County,Lower Midwest
+13045,Carroll County,Deep South
+17093,Kendall County,Lower Midwest
+18029,Dearborn County,Upland South
+18001,Adams County,Ohio River Valley
+18151,Steuben County,Great Lakes
+18007,Benton County,Ohio River Valley
+26017,Bay County,Great Lakes
+26049,Genesee County,Great Lakes
+26021,Berrien County,Great Lakes
+17149,Pike County,Lower Midwest
+17013,Calhoun County,Lower Midwest
+17201,Winnebago County,Lower Midwest
+18043,Floyd County,Upland South
+19139,Muscatine County,Lower Midwest
+27035,Crow Wing County,Northwoods
+17057,Fulton County,Lower Midwest
+17025,Clay County,Ohio River Valley
+18167,Vigo County,Ohio River Valley
+20209,Wyandotte County,Lower Midwest
+17099,LaSalle County,Lower Midwest
+20005,Atchison County,Lower Midwest
+36003,Allegany County,Upper Appalachia
+21111,Jefferson County,Upland South
+40049,Garvin County,Southern Great Plains
+45053,Jasper County,Lowcountry
+26145,Saginaw County,Great Lakes
+19145,Page County,Lower Midwest
+18057,Hamilton County,Ohio River Valley
+19085,Harrison County,Lower Midwest
+26117,Montcalm County,Great Lakes
+19177,Van Buren County,Lower Midwest
+26121,Muskegon County,Great Lakes
+19119,Lyon County,Upper Midwest
+26105,Mason County,Great Lakes
+27047,Freeborn County,Upper Midwest
+20011,Bourbon County,The Ozarks
+20043,Doniphan County,Lower Midwest
+20137,Norton County,Southern Great Plains
+20117,Marshall County,Southern Great Plains
+20129,Morton County,Southern Great Plains
+20175,Seward County,Southern Great Plains
+26043,Dickinson County,Northwoods
+26157,Tuscola County,Great Lakes
+26011,Arenac County,Northwoods
+26127,Oceana County,Great Lakes
+26061,Houghton County,Northwoods
+27133,Rock County,Upper Midwest
+46083,Lincoln County,Upper Midwest
+46099,Minnehaha County,Upper Midwest
+46091,Marshall County,Upper Midwest
+01103,Morgan County,Deep South
+21161,Mason County,Lower Appalachia
+21141,Logan County,Upland South
+25005,Bristol County,New England
+21185,Oldham County,Upland South
+36011,Cayuga County,Upstate NY
+26033,Chippewa County,Northwoods
+01105,Perry County,Deep South
+40143,Tulsa County,The Ozarks
+01013,Butler County,Deep South
+26027,Cass County,Great Lakes
+32019,Lyon County,Great Basin
+33013,Merrimack County,New England
+46065,Hughes County,Northern Great Plains
+46049,Faulk County,Northern Great Plains
+46125,Turner County,Upper Midwest
+46111,Sanborn County,Northern Great Plains
+09160,Northwest Hills Planning Region,NYC Metro
+12081,Manatee County,Socal
+35049,Santa Fe County,Southwest
+36069,Ontario County,Upstate NY
+46071,Jackson County,Northern Great Plains
+46063,Harding County,Northern Great Plains
+12115,Sarasota County,Socal
+12111,St. Lucie County,Central Florida
+13073,Columbia County,Mid-Atlantic South
+13291,Union County,Lower Appalachia
+12099,Palm Beach County,South Florida
+36039,Greene County,NYC Metro
+36037,Genesee County,Great Lakes
+36049,Lewis County,Upstate NY
+49041,Sevier County,Great Basin
+50015,Lamoille County,New England
+51033,Caroline County,Lower Appalachia
+51065,Fluvanna County,Lower Appalachia
+12005,Bay County,Gulf Coast
+13087,Decatur County,Deep South
+21225,Union County,Upland South
+39059,Guernsey County,Ohio River Valley
+39147,Seneca County,Great Lakes
+37183,Wake County,Mid-Atlantic South
+37081,Guilford County,Mid-Atlantic South
+51680,Lynchburg city,Lower Appalachia
+51183,Sussex County,Mid-Atlantic South
+51730,Petersburg city,Mid-Atlantic South
+13281,Towns County,Lower Appalachia
+13119,Franklin County,Deep South
+13149,Heard County,Deep South
+39049,Franklin County,Ohio River Valley
+39153,Summit County,Great Lakes
+37191,Wayne County,Mid-Atlantic South
+37151,Randolph County,Mid-Atlantic South
+37169,Stokes County,Mid-Atlantic South
+51690,Martinsville city,Lower Appalachia
+51660,Harrisonburg city,Upper Appalachia
+51620,Franklin city,Mid-Atlantic South
+54015,Clay County,Lower Appalachia
+01075,Lamar County,Deep South
+01019,Cherokee County,Deep South
+39173,Wood County,Great Lakes
+39013,Belmont County,Ohio River Valley
+37197,Yadkin County,Mid-Atlantic South
+38003,Barnes County,Upper Midwest
+38101,Ward County,Northern Great Plains
+54097,Upshur County,Upper Appalachia
+55055,Jefferson County,Upper Midwest
+55141,Wood County,Upper Midwest
+01077,Lauderdale County,Deep South
+01083,Limestone County,Deep South
+47061,Grundy County,Lower Appalachia
+47077,Henderson County,Upland South
+38061,Mountrail County,Northern Great Plains
+38049,McHenry County,Northern Great Plains
+55133,Waukesha County,Great Lakes
+55119,Taylor County,Northwoods
+56031,Platte County,Northern Great Plains
+56043,Washakie County,Northern Great Plains
+60040,Swains Island,
+01015,Calhoun County,Deep South
+04019,Pima County,Southwest
+47087,Jackson County,Lower Appalachia
+48135,Ector County,Southern Great Plains
+48055,Caldwell County,Texas Heartland
+48445,Terry County,Southern Great Plains
+39089,Licking County,Ohio River Valley
+39165,Warren County,Ohio River Valley
+39119,Muskingum County,Ohio River Valley
+56019,Johnson County,Northern Great Plains
+04017,Navajo County,Southwest
+05113,Polk County,Deep South
+05031,Craighead County,Deep South
+48497,Wise County,Texas Heartland
+48069,Castro County,Southern Great Plains
+48309,McLennan County,Texas Heartland
+39139,Richland County,Ohio River Valley
+39163,Vinton County,Upper Appalachia
+39027,Clinton County,Ohio River Valley
+39115,Morgan County,Upper Appalachia
+05027,Columbia County,Deep South
+08007,Archuleta County,Rocky Mountains
+08081,Moffat County,Rocky Mountains
+08009,Baca County,Southern Great Plains
+48331,Milam County,Texas Heartland
+48091,Comal County,Texas Heartland
+48183,Gregg County,Texas Heartland
+39131,Pike County,Ohio River Valley
+40063,Hughes County,Deep South
+40019,Carter County,Southern Great Plains
+40137,Stephens County,Southern Great Plains
+08115,Sedgwick County,Northern Great Plains
+01021,Chilton County,Deep South
+21163,Meade County,Upland South
+48195,Hansford County,Southern Great Plains
+48353,Nolan County,Southern Great Plains
+48031,Blanco County,Southern Great Plains
+48297,Live Oak County,Rio Grande
+48179,Gray County,Southern Great Plains
+48123,DeWitt County,Texas Heartland
+40099,Murray County,Southern Great Plains
+40057,Harmon County,Southern Great Plains
+40029,Coal County,Southern Great Plains
+48285,Lavaca County,Texas Heartland
+48247,Jim Hogg County,Socal
+48045,Briscoe County,Southern Great Plains
+48383,Reagan County,Southern Great Plains
+48283,La Salle County,Rio Grande
+48205,Hartley County,Southern Great Plains
+48033,Borden County,Southern Great Plains
+41067,Washington County,Cascadia
+41071,Yamhill County,Cascadia
+29017,Bollinger County,Ohio River Valley
+29139,Montgomery County,Lower Midwest
+29179,Reynolds County,The Ozarks
+30019,Daniels County,Northern Great Plains
+41069,Wheeler County,Columbia Plateau
+42019,Butler County,Great Lakes
+31037,Colfax County,Lower Midwest
+31155,Saunders County,Lower Midwest
+42025,Carbon County,Upper Appalachia
+42079,Luzerne County,Upper Appalachia
+31047,Dawson County,Northern Great Plains
+31059,Fillmore County,Northern Great Plains
+31123,Morrill County,Northern Great Plains
+31181,Webster County,Northern Great Plains
+42087,Mifflin County,Upper Appalachia
+42053,Forest County,Upper Appalachia
+38065,Oliver County,Northern Great Plains
+08103,Rio Blanco County,Rocky Mountains
+08075,Logan County,Southern Great Plains
+31179,Wayne County,Lower Midwest
+31073,Gosper County,Northern Great Plains
+31069,Garden County,Northern Great Plains
+45037,Edgefield County,Mid-Atlantic South
+45039,Fairfield County,Mid-Atlantic South
+19019,Buchanan County,Upper Midwest
+19073,Greene County,Lower Midwest
+19077,Guthrie County,Lower Midwest
+19029,Cass County,Socal
+19047,Crawford County,Lower Midwest
+19117,Lucas County,Lower Midwest
+29067,Douglas County,The Ozarks
+29151,Osage County,Lower Midwest
+29121,Macon County,Lower Midwest
+39099,Mahoning County,Great Lakes
+40001,Adair County,The Ozarks
+05125,Saline County,Deep South
+05137,Stone County,The Ozarks
+19091,Humboldt County,Upper Midwest
+19099,Jasper County,Lower Midwest
+19009,Audubon County,Lower Midwest
+19003,Adams County,Lower Midwest
+19093,Ida County,Upper Midwest
+29061,Daviess County,Lower Midwest
+29049,Clinton County,Lower Midwest
+29063,DeKalb County,Lower Midwest
+40041,Delaware County,The Ozarks
+40115,Ottawa County,The Ozarks
+41025,Harney County,Columbia Plateau
+05051,Garland County,Deep South
+05101,Newton County,The Ozarks
+05109,Pike County,Deep South
+06063,Plumas County,Norcal
+08001,Adams County,Southern Great Plains
+08047,Gilpin County,Rocky Mountains
+20087,Jefferson County,Lower Midwest
+20205,Wilson County,Southern Great Plains
+20111,Lyon County,Southern Great Plains
+20167,Russell County,Southern Great Plains
+20057,Ford County,Southern Great Plains
+29071,Franklin County,Lower Midwest
+29167,Polk County,The Ozarks
+29055,Crawford County,Lower Midwest
+41041,Lincoln County,Cascadia
+41057,Tillamook County,Cascadia
+08095,Phillips County,Northern Great Plains
+08121,Washington County,Southern Great Plains
+12019,Clay County,Deep South
+20197,Wabaunsee County,Southern Great Plains
+20061,Geary County,Southern Great Plains
+20105,Lincoln County,Southern Great Plains
+27011,Big Stone County,Upper Midwest
+27017,Carlton County,Northwoods
+41027,Hood River County,Cascadia
+42117,Tioga County,Upper Appalachia
+42123,Warren County,Great Lakes
+45073,Oconee County,Lower Appalachia
+12067,Lafayette County,Deep South
+13057,Cherokee County,Deep South
+20017,Chase County,Southern Great Plains
+20083,Hodgeman County,Southern Great Plains
+21157,Marshall County,Upland South
+21211,Shelby County,Upland South
+28059,Jackson County,Gulf Coast
+28057,Itawamba County,Deep South
+46101,Moody County,Upper Midwest
+47131,Obion County,Upland South
+13129,Gordon County,Lower Appalachia
+13231,Pike County,Deep South
+21073,Franklin County,Upland South
+21199,Pulaski County,Upland South
+21215,Spencer County,Upland South
+28093,Marshall County,Deep South
+29145,Newton County,The Ozarks
+47067,Hancock County,Lower Appalachia
+47103,Lincoln County,Deep South
+48321,Matagorda County,Texas Heartland
+13011,Banks County,Deep South
+13167,Johnson County,Deep South
+21077,Gallatin County,Upland South
+21201,Robertson County,Lower Appalachia
+29133,Mississippi County,Upland South
+29163,Pike County,Lower Midwest
+48337,Montague County,Texas Heartland
+48077,Clay County,Southern Great Plains
+48295,Lipscomb County,Southern Great Plains
+13299,Ware County,Deep South
+13085,Dawson County,Deep South
+13227,Pickens County,Mid-Atlantic South
+21087,Green County,Upland South
+21045,Casey County,Upland South
+29081,Harrison County,Lower Midwest
+29217,Vernon County,Lower Midwest
+30041,Hill County,Rocky Mountains
+48079,Cochran County,Southern Great Plains
+48487,Wilbarger County,Southern Great Plains
+48117,Deaf Smith County,Southern Great Plains
+49053,Washington County,Southwest
+13125,Glascock County,Deep South
+13273,Terrell County,Deep South
+21039,Carlisle County,Upland South
+22089,St. Charles Parish,Lower Appalachia
+31135,Perkins County,Northern Great Plains
+31083,Harlan County,Northern Great Plains
+31055,Douglas County,Northern Great Plains
+49021,Iron County,Southwest
+50005,Caledonia County,New England
+50001,Addison County,New England
+13173,Lanier County,Deep South
+13169,Jones County,Deep South
+22049,Jackson Parish,Deep South
+23001,Androscoggin County,New England
+26067,Ionia County,Great Lakes
+31065,Furnas County,Northern Great Plains
+31051,Dixon County,Upper Midwest
+32007,Elko County,Great Basin
+51650,Hampton city,Chesapeake
+51169,Scott County,Lower Appalachia
+13199,Meriwether County,Deep South
+26025,Calhoun County,Great Lakes
+26015,Barry County,Great Lakes
+26075,Jackson County,Great Lakes
+27147,Steele County,Upper Midwest
+32013,Humboldt County,Great Basin
+33005,Cheshire County,New England
+34005,Burlington County,Mid-Atlantic
+35003,Catron County,Southwest
+51740,Portsmouth city,Chesapeake
+51735,Poquoson city,Chesapeake
+13177,Lee County,Deep South
+27003,Anoka County,Northwoods
+27143,Sibley County,Upper Midwest
+27041,Douglas County,Upper Midwest
+35025,Lea County,Southern Great Plains
+35035,Otero County,Southwest
+36015,Chemung County,Upper Appalachia
+53063,Spokane County,Columbia Plateau
+54061,Monongalia County,Upper Appalachia
+16065,Madison County,Rocky Mountains
+17109,McDonough County,Lower Midwest
+27059,Isanti County,Northwoods
+27093,Meeker County,Upper Midwest
+27083,Lyon County,Upper Midwest
+28081,Lee County,Deep South
+28133,Sunflower County,Deep South
+36007,Broome County,Upstate NY
+36055,Monroe County,Great Lakes
+54029,Hancock County,Ohio River Valley
+55093,Pierce County,Upper Midwest
+17021,Christian County,Lower Midwest
+17135,Montgomery County,Lower Midwest
+17191,Wayne County,Ohio River Valley
+28015,Carroll County,Deep South
+28125,Sharkey County,Deep South
+28069,Kemper County,Deep South
+37171,Surry County,Mid-Atlantic South
+37045,Cleveland County,Lower Appalachia
+55061,Kewaunee County,Upper Midwest
+55045,Green County,Upper Midwest
+55091,Pepin County,Upper Midwest
+18053,Grant County,Ohio River Valley
+18085,Kosciusko County,Great Lakes
+18045,Fountain County,Ohio River Valley
+18103,Miami County,Ohio River Valley
+28077,Lawrence County,Deep South
+28129,Smith County,Deep South
+29083,Henry County,Lower Midwest
+29187,St. Francois County,The Ozarks
+38081,Sargent County,Upper Midwest
+38023,Divide County,Northern Great Plains
+38009,Bottineau County,Northern Great Plains
+56037,Sweetwater County,Rocky Mountains
+56015,Goshen County,Northern Great Plains
+05115,Pope County,The Ozarks
+18131,Pulaski County,Great Lakes
+18095,Madison County,Ohio River Valley
+18055,Greene County,Ohio River Valley
+18073,Jasper County,Great Lakes
+29089,Howard County,Lower Midwest
+29077,Greene County,The Ozarks
+29223,Wayne County,Upland South
+39001,Adams County,Ohio River Valley
+39081,Jefferson County,Ohio River Valley
+05149,Yell County,Deep South
+05059,Hot Spring County,Deep South
+18121,Parke County,Ohio River Valley
+18117,Orange County,Ohio River Valley
+19031,Cedar County,Lower Midwest
+19049,Dallas County,Lower Midwest
+18105,Monroe County,Ohio River Valley
+19001,Adair County,Lower Midwest
+19037,Chickasaw County,Upper Midwest
+20179,Sheridan County,Southern Great Plains
+20051,Ellis County,Southern Great Plains
+50017,Orange County,New England
+50007,Chittenden County,New England
+54059,Mingo County,Lower Appalachia
+13071,Colquitt County,Deep South
+13235,Pulaski County,Deep South
+13243,Randolph County,Deep South
+17063,Grundy County,Lower Midwest
+17139,Moultrie County,Lower Midwest
+18113,Noble County,Great Lakes
+18015,Carroll County,Ohio River Valley
+20139,Osage County,Lower Midwest
+20065,Graham County,Southern Great Plains
+20123,Mitchell County,Southern Great Plains
+20145,Pawnee County,Southern Great Plains
+20055,Finney County,Southern Great Plains
+20187,Stanton County,Southern Great Plains
+50021,Rutland County,New England
+13091,Dodge County,Deep South
+13165,Jenkins County,Deep South
+18011,Boone County,Ohio River Valley
+18149,Starke County,Great Lakes
+47179,Washington County,Lower Appalachia
+20031,Coffey County,Lower Midwest
+20041,Dickinson County,Southern Great Plains
+20193,Thomas County,Southern Great Plains
+20067,Grant County,Southern Great Plains
+20049,Elk County,Southern Great Plains
+51035,Carroll County,Lower Appalachia
+51810,Virginia Beach city,Chesapeake
+31071,Garfield County,Northern Great Plains
+31009,Blaine County,Northern Great Plains
+31007,Banner County,Northern Great Plains
+31149,Rock County,Northern Great Plains
+32001,Churchill County,Great Basin
+47017,Carroll County,Upland South
+47113,Madison County,Upland South
+47071,Hardin County,Deep South
+20159,Rice County,Southern Great Plains
+20025,Clark County,Southern Great Plains
+20141,Osborne County,Southern Great Plains
+21227,Warren County,Upland South
+51590,Danville city,Lower Appalachia
+51115,Mathews County,Chesapeake
+32510,Carson City,Great Basin
+32029,Storey County,Great Basin
+35061,Valencia County,Southwest
+47043,Dickson County,Upland South
+21149,McLean County,Upland South
+21001,Adair County,Upland South
+51800,Suffolk city,Mid-Atlantic South
+51025,Brunswick County,Mid-Atlantic South
+35057,Torrance County,Southwest
+35047,San Miguel County,Southern Great Plains
+35005,Chaves County,Southwest
+47007,Bledsoe County,Lower Appalachia
+47153,Sequatchie County,Lower Appalachia
+21137,Lincoln County,Upland South
+21021,Boyle County,Upland South
+51043,Clarke County,Upper Appalachia
+53013,Columbia County,Columbia Plateau
+35028,Los Alamos County,Southwest
+36001,Albany County,Upstate NY
+54009,Brooke County,Ohio River Valley
+54089,Summers County,Lower Appalachia
+21129,Lee County,Lower Appalachia
+21233,Webster County,Upland South
+54055,Mercer County,Lower Appalachia
+54077,Preston County,Upper Appalachia
+37001,Alamance County,Mid-Atlantic South
+37063,Durham County,Mid-Atlantic South
+54035,Jackson County,Upper Appalachia
+55127,Walworth County,Great Lakes
+21171,Monroe County,Lower Appalachia
+21091,Hancock County,Upland South
+54069,Ohio County,Ohio River Valley
+05053,Grant County,Deep South
+37035,Catawba County,Lower Appalachia
+37109,Lincoln County,Lower Appalachia
+55089,Ozaukee County,Great Lakes
+55009,Brown County,Upper Midwest
+46135,Yankton County,Upper Midwest
+46053,Gregory County,Northern Great Plains
+05083,Logan County,Deep South
+05129,Searcy County,The Ozarks
+06005,Amador County,Norcal
+08089,Otero County,Southern Great Plains
+38015,Burleigh County,Northern Great Plains
+55083,Oconto County,Northwoods
+55071,Manitowoc County,Upper Midwest
+46121,Todd County,Northern Great Plains
+46039,Deuel County,Upper Midwest
+46011,Brookings County,Upper Midwest
+08101,Pueblo County,Southern Great Plains
+08003,Alamosa County,Rocky Mountains
+08011,Bent County,Southern Great Plains
+38057,Mercer County,Northern Great Plains
+38091,Steele County,Upper Midwest
+38083,Sheridan County,Northern Great Plains
+55065,Lafayette County,Upper Midwest
+55125,Vilas County,Northwoods
+55109,St. Croix County,Northwoods
+46081,Lawrence County,Northern Great Plains
+46031,Corson County,Northern Great Plains
+08014,Broomfield County,Southern Great Plains
+12049,Hardee County,Central Florida
+12077,Liberty County,Gulf Coast
+13161,Jeff Davis County,Deep South
+13197,Marion County,Deep South
+56045,Weston County,Northern Great Plains
+05047,Franklin County,The Ozarks
+05123,St. Francis County,Deep South
+47181,Wayne County,Deep South
+13175,Laurens County,Deep South
+13081,Crisp County,Deep South
+13003,Atkinson County,Deep South
+01007,Bibb County,Deep South
+38011,Bowman County,Northern Great Plains
+27117,Pipestone County,Upper Midwest
+29091,Howell County,The Ozarks
+47115,Marion County,Lower Appalachia
+47095,Lake County,Upland South
+13247,Rockdale County,Deep South
+13015,Bartow County,Deep South
+17169,Schuyler County,Lower Midwest
+16047,Gooding County,Columbia Plateau
+29209,Stone County,The Ozarks
+31061,Franklin County,Northern Great Plains
+17015,Carroll County,Lower Midwest
+47125,Montgomery County,Upland South
+47161,Stewart County,Upland South
+13097,Douglas County,Deep South
+13321,Worth County,Deep South
+16037,Custer County,Rocky Mountains
+17005,Bond County,Ohio River Valley
+17187,Warren County,Lower Midwest
+17145,Perry County,Ohio River Valley
+17065,Hamilton County,Ohio River Valley
+20015,Butler County,Southern Great Plains
+18047,Franklin County,Ohio River Valley
+19173,Taylor County,Lower Midwest
+19109,Kossuth County,Upper Midwest
+48489,Willacy County,Rio Grande
+48479,Webb County,Socal
+48201,Harris County,Texas Heartland
+48165,Gaines County,Southern Great Plains
+48369,Parmer County,Southern Great Plains
+13063,Clayton County,Deep South
+13211,Morgan County,Lower Appalachia
+17159,Richland County,Ohio River Valley
+17079,Jasper County,Ohio River Valley
+17049,Effingham County,Ohio River Valley
+20125,Montgomery County,Lower Midwest
+20039,Decatur County,Southern Great Plains
+20089,Jewell County,Southern Great Plains
+18059,Hancock County,Bay Area
+48147,Fannin County,Texas Heartland
+48111,Dallam County,Southern Great Plains
+50019,Orleans County,New England
+13005,Bacon County,Deep South
+13187,Lumpkin County,Lower Appalachia
+18099,Marshall County,Great Lakes
+19133,Monona County,Lower Midwest
+19051,Davis County,Lower Midwest
+19065,Fayette County,Upper Midwest
+19015,Boone County,Lower Midwest
+19183,Washington County,Lower Midwest
+19113,Linn County,Lower Midwest
+19039,Clarke County,Lower Midwest
+41063,Wallowa County,Columbia Plateau
+41059,Umatilla County,Columbia Plateau
+33003,Carroll County,New England
+33019,Sullivan County,New England
+35009,Curry County,Southern Great Plains
+19097,Jackson County,Lower Midwest
+26073,Isabella County,Great Lakes
+19059,Dickinson County,Upper Midwest
+19095,Iowa County,Lower Midwest
+19135,Monroe County,Lower Midwest
+19197,Wright County,Upper Midwest
+20095,Kingman County,Southern Great Plains
+20113,McPherson County,Southern Great Plains
+20151,Pratt County,Southern Great Plains
+41029,Jackson County,Cascadia
+42039,Crawford County,Great Lakes
+35015,Eddy County,Southwest
+36101,Steuben County,Upper Appalachia
+17067,Hancock County,Lower Midwest
+16021,Boundary County,Columbia Plateau
+26125,Oakland County,Great Lakes
+26047,Emmet County,Northwoods
+17179,Tazewell County,Lower Midwest
+20045,Douglas County,Lower Midwest
+20101,Lane County,Southern Great Plains
+20003,Anderson County,Lower Midwest
+20073,Greenwood County,Southern Great Plains
+42015,Bradford County,Upper Appalachia
+44001,Bristol County,New England
+45033,Dillon County,Mid-Atlantic South
+25027,Worcester County,New England
+26097,Mackinac County,Northwoods
+16081,Teton County,Rocky Mountains
+16057,Latah County,Columbia Plateau
+26035,Clare County,Great Lakes
+19167,Sioux County,Upper Midwest
+27033,Cottonwood County,Upper Midwest
+39143,Sandusky County,Great Lakes
+22023,Cameron Parish,Cajun/Acadiana
+26083,Keweenaw County,Cascadia
+26159,Van Buren County,Great Lakes
+26149,St. Joseph County,Great Lakes
+16017,Bonner County,Columbia Plateau
+17085,Jo Daviess County,Lower Midwest
+19103,Johnson County,Lower Midwest
+27001,Aitkin County,Northwoods
+20007,Barber County,Southern Great Plains
+20121,Miami County,Lower Midwest
+22027,Claiborne Parish,Deep South
+22019,Calcasieu Parish,Cajun/Acadiana
+24021,Frederick County,Upper Appalachia
+26153,Schoolcraft County,Northwoods
+26009,Antrim County,Northwoods
+17167,Sangamon County,Lower Midwest
+16009,Benewah County,Columbia Plateau
+40109,Oklahoma County,Southern Great Plains
+40017,Canadian County,Southern Great Plains
+25009,Essex County,New England
+25019,Nantucket County,
+36073,Orleans County,Rocky Mountains
+36079,Putnam County,NYC Metro
+27063,Jackson County,Upper Midwest
+27169,Winona County,Upper Midwest
+27155,Traverse County,Upper Midwest
+17133,Monroe County,Lower Midwest
+17059,Gallatin County,Upland South
+40015,Caddo County,Southern Great Plains
+01011,Bullock County,Deep South
+20147,Phillips County,Southern Great Plains
+36081,Queens County,NYC Metro
+36033,Franklin County,Upstate NY
+36083,Rensselaer County,Upstate NY
+27099,Mower County,Upper Midwest
+28047,Harrison County,Gulf Coast
+17181,Union County,Ohio River Valley
+17193,White County,Ohio River Valley
+20201,Washington County,Southern Great Plains
+20019,Chautauqua County,Southern Great Plains
+20119,Meade County,Southern Great Plains
+20077,Harper County,Southern Great Plains
+20199,Wallace County,Southern Great Plains
+36021,Columbia County,NYC Metro
+36107,Tioga County,Upper Appalachia
+28045,Hancock County,Gulf Coast
+28153,Wayne County,Deep South
+28039,George County,Gulf Coast
+17101,Lawrence County,Ohio River Valley
+17131,Mercer County,Lower Midwest
+17177,Stephenson County,Lower Midwest
+36057,Montgomery County,Upstate NY
+01027,Clay County,Deep South
+21145,McCracken County,Upland South
+37179,Union County,Mid-Atlantic South
+29119,McDonald County,The Ozarks
+29213,Taney County,The Ozarks
+29011,Barton County,The Ozarks
+17203,Woodford County,Lower Midwest
+20107,Linn County,Lower Midwest
+29051,Cole County,Lower Midwest
+36099,Seneca County,Upstate NY
+21117,Kenton County,Upland South
+37011,Avery County,Lower Appalachia
+37073,Gates County,Mid-Atlantic South
+29021,Buchanan County,Lower Midwest
+29165,Platte County,Lower Midwest
+17113,McLean County,Lower Midwest
+17115,Macon County,Lower Midwest
+36109,Tompkins County,Upstate NY
+21037,Campbell County,Upland South
+37185,Warren County,Mid-Atlantic South
+38051,McIntosh County,Northern Great Plains
+39135,Preble County,Socal
+29147,Nodaway County,Lower Midwest
+29111,Lewis County,Lower Midwest
+29097,Jasper County,The Ozarks
+20091,Johnson County,Lower Midwest
+21041,Carroll County,Upland South
+48085,Collin County,Texas Heartland
+39015,Brown County,Ohio River Valley
+39105,Meigs County,Upper Appalachia
+29009,Barry County,The Ozarks
+29173,Ralls County,Lower Midwest
+29129,Mercer County,Lower Midwest
+34017,Hudson County,NYC Metro
+18171,Warren County,Ohio River Valley
+55101,Racine County,Great Lakes
+18181,White County,Ohio River Valley
+18017,Cass County,Ohio River Valley
+18081,Johnson County,Ohio River Valley
+39111,Monroe County,Upper Appalachia
+39029,Columbiana County,Ohio River Valley
+30067,Park County,Rocky Mountains
+30091,Sheridan County,Northern Great Plains
+31105,Kimball County,Northern Great Plains
+31029,Chase County,Northern Great Plains
+17019,Champaign County,Ohio River Valley
+20173,Sedgwick County,Southern Great Plains
+18039,Elkhart County,Great Lakes
+18067,Howard County,Ohio River Valley
+18013,Brown County,Ohio River Valley
+18109,Morgan County,Ohio River Valley
+18003,Allen County,Great Lakes
+18169,Wabash County,Ohio River Valley
+39093,Lorain County,Great Lakes
+39155,Trumbull County,Great Lakes
+40003,Alfalfa County,Southern Great Plains
+31169,Thayer County,Northern Great Plains
+31157,Scotts Bluff County,Northern Great Plains
+31027,Cedar County,Lower Midwest
+18115,Ohio County,Upland South
+18177,Wayne County,Socal
+18135,Randolph County,Ohio River Valley
+18137,Ripley County,Ohio River Valley
+18023,Clinton County,Ohio River Valley
+18133,Putnam County,Ohio River Valley
+40139,Texas County,Southern Great Plains
+40147,Washington County,The Ozarks
+40085,Love County,Southern Great Plains
+31015,Boyd County,Northern Great Plains
+31025,Cass County,Lower Midwest
+26081,Kent County,Great Lakes
+17073,Henry County,Lower Midwest
+19185,Wayne County,Lower Midwest
+18025,Crawford County,Ohio River Valley
+18119,Owen County,Ohio River Valley
+19033,Cerro Gordo County,Upper Midwest
+40129,Roger Mills County,Southern Great Plains
+31165,Sioux County,Northern Great Plains
+31131,Otoe County,Lower Midwest
+32023,Nye County,Great Basin
+26155,Shiawassee County,Great Lakes
+19053,Decatur County,Lower Midwest
+19057,Des Moines County,Lower Midwest
+55137,Waushara County,Upper Midwest
+56009,Converse County,Northern Great Plains
+56027,Niobrara County,Northern Great Plains
+05135,Sharp County,Upland South
+21023,Bracken County,Lower Appalachia
+25007,Dukes County,Socal
+25003,Berkshire County,NYC Metro
+17137,Morgan County,Lower Midwest
+05035,Crittenden County,Deep South
+39007,Ashtabula County,Great Lakes
+41049,Morrow County,Columbia Plateau
+05055,Greene County,Upland South
+08085,Montrose County,Rocky Mountains
+26023,Branch County,Great Lakes
+34037,Sussex County,Upper Appalachia
+36023,Cortland County,Upstate NY
+05089,Marion County,The Ozarks
+42105,Potter County,Upper Appalachia
+42085,Mercer County,Great Lakes
+48431,Sterling County,Southern Great Plains
+51770,Roanoke city,Lower Appalachia
+09120,Greater Bridgeport Planning Region,NYC Metro
+12011,Broward County,South Florida
+12127,Volusia County,Central Florida
+36097,Schuyler County,Upstate NY
+36041,Hamilton County,Upstate NY
+37195,Wilson County,Mid-Atlantic South
+27025,Chisago County,Northwoods
+27091,Martin County,Upper Midwest
+26001,Alcona County,Northwoods
+51011,Appomattox County,Lower Appalachia
+51173,Smyth County,Lower Appalachia
+13145,Harris County,Deep South
+13143,Haralson County,Deep South
+13083,Dade County,Lower Appalachia
+37003,Alexander County,Mid-Atlantic South
+37189,Watauga County,Lower Appalachia
+28075,Lauderdale County,Deep South
+28003,Alcorn County,Deep South
+28011,Bolivar County,Deep South
+51750,Radford city,Lower Appalachia
+51630,Fredericksburg city,Lower Appalachia
+51157,Rappahannock County,Upper Appalachia
+51670,Hopewell city,Mid-Atlantic South
+51640,Galax city,Lower Appalachia
+13275,Thomas County,Deep South
+13259,Stewart County,Deep South
+38063,Nelson County,Upper Midwest
+38047,Logan County,Northern Great Plains
+39023,Clark County,Ohio River Valley
+39041,Delaware County,Ohio River Valley
+28095,Monroe County,Deep South
+46017,Buffalo County,Northern Great Plains
+55053,Jackson County,Upper Midwest
+55015,Calumet County,Upper Midwest
+55005,Barron County,Northwoods
+55067,Langlade County,Northwoods
+13065,Clinch County,Deep South
+17151,Pope County,Upland South
+17023,Clark County,Ohio River Valley
+39109,Miami County,Ohio River Valley
+39159,Union County,Ohio River Valley
+39019,Carroll County,Ohio River Valley
+47075,Haywood County,Deep South
+47023,Chester County,Deep South
+26091,Lenawee County,Great Lakes
+26151,Sanilac County,Great Lakes
+17195,Whiteside County,Lower Midwest
+18019,Clark County,Upland South
+40083,Logan County,Southern Great Plains
+40091,McIntosh County,The Ozarks
+47101,Lewis County,Upland South
+47133,Overton County,Lower Appalachia
+26031,Cheboygan County,Northwoods
+26069,Iosco County,Northwoods
+18153,Sullivan County,Ohio River Valley
+18077,Jefferson County,Upland South
+18127,Porter County,Great Lakes
+40107,Okfuskee County,Socal
+40043,Dewey County,Southern Great Plains
+48209,Hays County,Texas Heartland
+48121,Denton County,Texas Heartland
+48303,Lubbock County,Southern Great Plains
+48399,Runnels County,Southern Great Plains
+27157,Wabasha County,Upper Midwest
+28005,Amite County,Deep South
+18075,Jay County,Ohio River Valley
+18163,Vanderburgh County,Ohio River Valley
+18155,Switzerland County,Upland South
+41053,Polk County,Cascadia
+42077,Lehigh County,Upper Appalachia
+48259,Kendall County,Southern Great Plains
+48325,Medina County,Rio Grande
+48249,Jim Wells County,Rio Grande
+48193,Hamilton County,Texas Heartland
+28027,Coahoma County,Deep South
+28147,Walthall County,Deep South
+29153,Ozark County,The Ozarks
+26139,Ottawa County,Great Lakes
+26093,Livingston County,Great Lakes
+17095,Knox County,Lower Midwest
+42069,Lackawanna County,Upper Appalachia
+42093,Montour County,Upper Appalachia
+46087,McCook County,Upper Midwest
+48293,Limestone County,Texas Heartland
+48191,Hall County,Southern Great Plains
+48305,Lynn County,Southern Great Plains
+48107,Crosby County,Southern Great Plains
+48137,Edwards County,Rio Grande
+31129,Nuckolls County,Northern Great Plains
+31153,Sarpy County,Lower Midwest
+31049,Deuel County,Northern Great Plains
+26101,Manistee County,Northwoods
+19131,Mitchell County,Upper Midwest
+26161,Washtenaw County,Great Lakes
+19129,Mills County,Lower Midwest
+46067,Hutchinson County,Upper Midwest
+46033,Custer County,Northern Great Plains
+06075,San Francisco County,Bay Area
+08017,Cheyenne County,Southern Great Plains
+01037,Coosa County,Deep South
+22009,Avoyelles Parish,Cajun/Acadiana
+31177,Washington County,Lower Midwest
+34029,Ocean County,Mid-Atlantic
+17011,Bureau County,Lower Midwest
+20191,Sumner County,Southern Great Plains
+01133,Winston County,Deep South
+24510,Baltimore city,Upper Appalachia
+48027,Bell County,Texas Heartland
+48021,Bastrop County,Texas Heartland
+48441,Taylor County,Southern Great Plains
+38039,Griggs County,Upper Midwest
+39149,Shelby County,Ohio River Valley
+27071,Koochiching County,Northwoods
+20181,Sherman County,Southern Great Plains
+21083,Graves County,Upland South
+30079,Prairie County,Northern Great Plains
+12061,Indian River County,Central Florida
+37041,Chowan County,Mid-Atlantic South
+39075,Holmes County,Ohio River Valley
+26095,Luce County,Northwoods
+27067,Kandiyohi County,Upper Midwest
+27121,Pope County,Upper Midwest
+28099,Neshoba County,Deep South
+01045,Dale County,Deep South
+40071,Kay County,Southern Great Plains
+12091,Okaloosa County,Gulf Coast
+13099,Early County,Deep South
+37143,Perquimans County,Mid-Atlantic South
+38033,Golden Valley County,Northern Great Plains
+38013,Burke County,Northern Great Plains
+28009,Benton County,Deep South
+29085,Hickory County,Lower Midwest
+29065,Dent County,The Ozarks
+31111,Lincoln County,Northern Great Plains
+31081,Hamilton County,Northern Great Plains
+46105,Perkins County,Northern Great Plains
+21019,Boyd County,Lower Appalachia
+46043,Douglas County,Northern Great Plains
+23005,Cumberland County,Upper Appalachia
+13101,Echols County,Deep South
+13239,Quitman County,Deep South
+39087,Lawrence County,Lower Appalachia
+39053,Gallia County,Upper Appalachia
+39039,Defiance County,Great Lakes
+38095,Towner County,Northern Great Plains
+56023,Lincoln County,Rocky Mountains
+55131,Washington County,Great Lakes
+55077,Marquette County,Upper Midwest
+48291,Liberty County,Texas Heartland
+37025,Cabarrus County,Mid-Atlantic South
+13111,Fannin County,Lower Appalachia
+13115,Floyd County,Deep South
+40025,Cimarron County,Southern Great Plains
+41037,Lake County,Columbia Plateau
+42083,McKean County,Upper Appalachia
+54105,Wirt County,Upper Appalachia
+55097,Portage County,Upper Midwest
+55047,Green Lake County,Upper Midwest
+40123,Pontotoc County,Southern Great Plains
+40097,Mayes County,The Ozarks
+27161,Waseca County,Upper Midwest
+27101,Murray County,Upper Midwest
+27039,Dodge County,Upper Midwest
+27113,Pennington County,Northwoods
+28085,Lincoln County,Deep South
+42115,Susquehanna County,Upper Appalachia
+46009,Bon Homme County,Upper Midwest
+47109,McNairy County,Deep South
+47027,Clay County,Lower Appalachia
+55107,Rusk County,Northwoods
+55021,Columbia County,Upper Midwest
+40149,Washita County,Southern Great Plains
+40131,Rogers County,The Ozarks
+40127,Pushmataha County,Deep South
+28079,Leake County,Deep South
+28105,Oktibbeha County,Deep South
+28067,Jones County,Deep South
+28135,Tallahatchie County,Deep South
+05119,Pulaski County,Deep South
+55103,Richland County,Upper Midwest
+55135,Waupaca County,Upper Midwest
+55087,Outagamie County,Upper Midwest
+40153,Woodward County,Southern Great Plains
+40069,Johnston County,Southern Great Plains
+42075,Lebanon County,Upper Appalachia
+28115,Pontotoc County,Deep South
+28123,Scott County,Deep South
+28159,Winston County,Deep South
+28043,Grenada County,Deep South
+48197,Hardeman County,Southern Great Plains
+48483,Wheeler County,Southern Great Plains
+48017,Bailey County,Southern Great Plains
+47175,Van Buren County,Lower Appalachia
+48439,Tarrant County,Texas Heartland
+42021,Cambria County,Upper Appalachia
+42081,Lycoming County,Upper Appalachia
+28019,Choctaw County,Deep South
+29101,Johnson County,Lower Midwest
+29203,Shannon County,The Ozarks
+48485,Wichita County,Southern Great Plains
+49027,Millard County,Great Basin
+51099,King George County,Lower Appalachia
+48307,McCulloch County,Southern Great Plains
+48177,Gonzales County,Texas Heartland
+48221,Hood County,Texas Heartland
+42065,Jefferson County,Upper Appalachia
+42009,Bedford County,Upper Appalachia
+29073,Gasconade County,Lower Midwest
+29109,Lawrence County,The Ozarks
+29079,Grundy County,Lower Midwest
+29215,Texas County,The Ozarks
+51089,Henry County,Lower Appalachia
+48501,Yoakum County,Southern Great Plains
+48227,Howard County,Southern Great Plains
+48099,Coryell County,Texas Heartland
+48451,Tom Green County,Southern Great Plains
+48149,Fayette County,Texas Heartland
+48447,Throckmorton County,Southern Great Plains
+48009,Archer County,Southern Great Plains
+42109,Snyder County,Upper Appalachia
+42131,Wyoming County,Upper Appalachia
+29175,Randolph County,Lower Midwest
+29117,Livingston County,Lower Midwest
+29125,Maries County,Lower Midwest
+29205,Shelby County,Lower Midwest
+51077,Grayson County,Lower Appalachia
+53059,Skamania County,Cascadia
+48013,Atascosa County,Rio Grande
+48143,Erath County,Texas Heartland
+48375,Potter County,Southern Great Plains
+48341,Moore County,Southern Great Plains
+48233,Hutchinson County,Southern Great Plains
+48319,Mason County,Southern Great Plains
+45011,Barnwell County,Mid-Atlantic South
+29057,Dade County,The Ozarks
+29185,St. Clair County,Lower Midwest
+29199,Scotland County,Lower Midwest
+30107,Wheatland County,Rocky Mountains
+53003,Asotin County,Columbia Plateau
+53023,Garfield County,Columbia Plateau
+48019,Bandera County,Texas Heartland
+48279,Lamb County,Southern Great Plains
+48175,Goliad County,Texas Heartland
+48023,Baylor County,Southern Great Plains
+48317,Martin County,Southern Great Plains
+45081,Saluda County,Mid-Atlantic South
+45023,Chester County,Mid-Atlantic South
+30017,Custer County,Northern Great Plains
+30033,Garfield County,Rocky Mountains
+30011,Carter County,Northern Great Plains
+30109,Wibaux County,Northern Great Plains
+54053,Mason County,Upper Appalachia
+55079,Milwaukee County,Great Lakes
+48275,Knox County,Southern Great Plains
+48425,Somervell County,Texas Heartland
+48163,Frio County,Rio Grande
+48313,Madison County,Texas Heartland
+48411,San Saba County,Southern Great Plains
+48263,Kent County,Southern Great Plains
+46107,Potter County,Northern Great Plains
+46037,Day County,Upper Midwest
+46035,Davison County,Upper Midwest
+46077,Kingsbury County,Upper Midwest
+46057,Hamlin County,Upper Midwest
+31089,Holt County,Northern Great Plains
+31079,Hall County,Northern Great Plains
+31119,Madison County,Lower Midwest
+55063,La Crosse County,Upper Midwest
+55123,Vernon County,Upper Midwest
+48075,Childress County,Southern Great Plains
+48433,Stonewall County,Southern Great Plains
+38089,Stark County,Northern Great Plains
+38093,Stutsman County,Northern Great Plains
+38043,Kidder County,Northern Great Plains
+46007,Bennett County,Northern Great Plains
+46019,Butte County,Northern Great Plains
+31019,Buffalo County,Northern Great Plains
+31159,Seward County,Lower Midwest
+31001,Adams County,Northern Great Plains
+05111,Poinsett County,Deep South
+05141,Van Buren County,The Ozarks
+05079,Lincoln County,Deep South
+48109,Culberson County,Southwest
+48413,Schleicher County,Southern Great Plains
+38045,LaMoure County,Northern Great Plains
+39011,Auglaize County,Ohio River Valley
+39045,Fairfield County,Upper Appalachia
+46102,Oglala Lakota County,Northern Great Plains
+47039,Decatur County,Upland South
+21237,Wolfe County,Lower Appalachia
+21153,Magoffin County,Lower Appalachia
+31101,Keith County,Northern Great Plains
+31003,Antelope County,Northern Great Plains
+31141,Platte County,Lower Midwest
+48011,Armstrong County,Southern Great Plains
+48095,Concho County,Southern Great Plains
+49001,Beaver County,Great Basin
+51121,Montgomery County,Lower Appalachia
+39151,Stark County,Ohio River Valley
+39071,Highland County,Ohio River Valley
+39063,Hancock County,Great Lakes
+21223,Trimble County,Upland South
+21103,Henry County,Upland South
+22045,Iberia Parish,Cajun/Acadiana
+22073,Ouachita Parish,Deep South
+31143,Polk County,Northern Great Plains
+31173,Thurston County,Lower Midwest
+31085,Hayes County,Northern Great Plains
+51683,Manassas city,Upper Appalachia
+51049,Cumberland County,Mid-Atlantic South
+51540,Charlottesville city,Lower Appalachia
+39069,Henry County,Great Lakes
+39083,Knox County,Ohio River Valley
+39101,Marion County,Ohio River Valley
+39117,Morrow County,Ohio River Valley
+39055,Geauga County,Great Lakes
+22121,West Baton Rouge Parish,Gulf Coast
+23011,Kennebec County,New England
+35006,Cibola County,Southwest
+35041,Roosevelt County,Southern Great Plains
+35059,Union County,Southern Great Plains
+51036,Charles City County,Mid-Atlantic South
+51045,Craig County,Lower Appalachia
+51595,Emporia city,Mid-Atlantic South
+51600,Fairfax city,Upper Appalachia
+51678,Lexington city,Lower Appalachia
+39097,Madison County,Ohio River Valley
+39005,Ashland County,Great Lakes
+39031,Coshocton County,Ohio River Valley
+39047,Fayette County,Socal
+26123,Newaygo County,Great Lakes
+26107,Mecosta County,Great Lakes
+26057,Gratiot County,Great Lakes
+26037,Clinton County,Great Lakes
+36117,Wayne County,Upstate NY
+36089,St. Lawrence County,Upstate NY
+51580,Covington city,Lower Appalachia
+51720,Norton city,Lower Appalachia
+54049,Marion County,Upper Appalachia
+40103,Noble County,Southern Great Plains
+40055,Greer County,Southern Great Plains
+26133,Osceola County,Great Lakes
+26039,Crawford County,Northwoods
+27037,Dakota County,Upper Midwest
+37181,Vance County,Mid-Atlantic South
+37157,Rockingham County,Mid-Atlantic South
+38001,Adams County,Northern Great Plains
+38075,Renville County,Northern Great Plains
+54101,Webster County,Lower Appalachia
+54079,Putnam County,Lower Appalachia
+40051,Grady County,Southern Great Plains
+27111,Otter Tail County,Upper Midwest
+27109,Olmsted County,Upper Midwest
+27085,McLeod County,Upper Midwest
+27095,Mille Lacs County,Northwoods
+39025,Clermont County,Ohio River Valley
+39037,Darke County,Ohio River Valley
+40053,Grant County,Southern Great Plains
+19025,Calhoun County,Upper Midwest
+47111,Macon County,Upland South
+48421,Sherman County,Southern Great Plains
+06031,Kings County,Central Valley
+27153,Todd County,Upper Midwest
+27009,Benton County,Upper Midwest
+46047,Fall River County,Northern Great Plains
+36085,Richmond County,NYC Metro
+01123,Tallapoosa County,Deep South
+18021,Clay County,Ohio River Valley
+46061,Hanson County,Upper Midwest
+46045,Edmunds County,Northern Great Plains
+21057,Cumberland County,Upland South
+26111,Midland County,Great Lakes
+12051,Hendry County,South Florida
+13297,Walton County,Deep South
+13263,Talbot County,Deep South
+13277,Tift County,Deep South
+48365,Panola County,Texas Heartland
+47047,Fayette County,Deep South
+37005,Alleghany County,Lower Appalachia
+38021,Dickey County,Northern Great Plains
+27123,Ramsey County,Socal
+27079,Le Sueur County,Upper Midwest
+16019,Bonneville County,Rocky Mountains
+16051,Jefferson County,Rocky Mountains
+17051,Fayette County,Ohio River Valley
+51071,Giles County,Lower Appalachia
+51710,Norfolk city,Chesapeake
+29105,Laclede County,The Ozarks
+50013,Grand Isle County,New England
+28073,Lamar County,Deep South
+05065,Izard County,Upland South
+08025,Crowley County,Southern Great Plains
+17147,Piatt County,Lower Midwest
+17103,Lee County,Lower Midwest
+17171,Scott County,Lower Midwest
+55105,Rock County,Upper Midwest
+56021,Laramie County,Northern Great Plains
+42119,Union County,Upper Appalachia
+53001,Adams County,Columbia Plateau
+55139,Winnebago County,Upper Midwest
+55019,Clark County,Upper Midwest
+13159,Jasper County,Deep South
+17165,Saline County,Upland South
+18031,Decatur County,Ohio River Valley
+19011,Benton County,Lower Midwest
+17009,Brown County,Lower Midwest
+18097,Marion County,Ohio River Valley
+42047,Elk County,Upper Appalachia
+26085,Lake County,Great Lakes
+28017,Chickasaw County,Deep South
+29131,Miller County,Lower Midwest
+01017,Chambers County,Deep South
+17007,Boone County,Lower Midwest
+18091,LaPorte County,Great Lakes
+29115,Linn County,Lower Midwest
+29103,Knox County,Lower Midwest
+31023,Butler County,Lower Midwest
+31163,Sherman County,Northern Great Plains
+37105,Lee County,Mid-Atlantic South
+29135,Moniteau County,Lower Midwest
+30065,Musselshell County,Rocky Mountains
+31125,Nance County,Northern Great Plains
+19191,Winneshiek County,Upper Midwest
+20103,Leavenworth County,Lower Midwest
+05087,Madison County,The Ozarks
+08119,Teller County,Southern Great Plains
+13223,Paulding County,Deep South
+37107,Lenoir County,Mid-Atlantic South
+35053,Socorro County,Southwest
+36093,Schenectady County,Upstate NY
+37135,Orange County,Mid-Atlantic South
+36087,Rockland County,NYC Metro
+01057,Fayette County,Deep South
+26019,Benzie County,Northwoods
+13193,Macon County,Deep South
+16001,Ada County,Columbia Plateau
+37061,Duplin County,Mid-Atlantic South
+38073,Ransom County,Upper Midwest
+38027,Eddy County,Northern Great Plains
+38029,Emmons County,Northern Great Plains
+40021,Cherokee County,The Ozarks
+27049,Goodhue County,Upper Midwest
+29181,Ripley County,Upland South
+31031,Cherry County,Northern Great Plains
+17055,Franklin County,Ohio River Valley
+32027,Pershing County,Great Basin
+35027,Lincoln County,Southwest
+47015,Cannon County,Upland South
+48265,Kerr County,Texas Heartland
+48251,Johnson County,Texas Heartland
+48035,Bosque County,Texas Heartland
+42107,Schuylkill County,Upper Appalachia
+46029,Codington County,Upper Midwest
+47083,Houston County,Upland South
+48081,Coke County,Southern Great Plains
+34039,Union County,Mid-Atlantic
+39085,Lake County,Great Lakes
+37037,Chatham County,Mid-Atlantic South
+38025,Dunn County,Northern Great Plains
+48217,Hill County,Texas Heartland
+48363,Palo Pinto County,Texas Heartland
+48335,Mitchell County,Southern Great Plains
+48189,Hale County,Southern Great Plains
+48159,Franklin County,Texas Heartland
+48101,Cottle County,Southern Great Plains
+53043,Lincoln County,Columbia Plateau
+55081,Monroe County,Upper Midwest
+40059,Harper County,Southern Great Plains
+47069,Hardeman County,Deep South
+53039,Klickitat County,Cascadia
+48171,Gillespie County,Southern Great Plains
+48093,Comanche County,Southern Great Plains
+48049,Brown County,Southern Great Plains
+48267,Kimble County,Southern Great Plains
+48429,Stephens County,Southern Great Plains
+48235,Irion County,Southern Great Plains
+48065,Carson County,Southern Great Plains
+48129,Donley County,Southern Great Plains
+39103,Medina County,Great Lakes
+39091,Logan County,Ohio River Valley
+39175,Wyandot County,Ohio River Valley
+69120,Tinian Municipality,
+39107,Mercer County,Ohio River Valley
+40009,Beckham County,Southern Great Plains
+42007,Beaver County,Socal
+27081,Lincoln County,Upper Midwest
+39129,Pickaway County,Ohio River Valley
+39121,Noble County,Upper Appalachia
+40039,Custer County,Southern Great Plains
+39057,Greene County,Socal
+39127,Perry County,Upper Appalachia
+40121,Pittsburg County,Deep South
+28023,Clarke County,Deep South
+29149,Oregon County,The Ozarks
+29005,Atchison County,Lower Midwest
+31095,Jefferson County,Lower Midwest
+56025,Natrona County,Northern Great Plains
+69085,Northern Islands Municipality,
+18101,Martin County,Ohio River Valley
+40119,Payne County,Southern Great Plains
+40011,Blaine County,Southern Great Plains
+40005,Atoka County,Deep South
+46115,Spink County,Northern Great Plains
+12085,Martin County,Central Florida
+32005,Douglas County,Great Basin
+17089,Kane County,Columbia Plateau
+21207,Russell County,Upland South
+27151,Swift County,Upper Midwest
+29229,Wright County,The Ozarks
+31151,Saline County,Lower Midwest
+46059,Hand County,Northern Great Plains
+46025,Clark County,Upper Midwest
+46097,Miner County,Upper Midwest
+46021,Campbell County,Northern Great Plains
+13053,Chattahoochee County,Deep South
+17033,Crawford County,Ohio River Valley
+18141,St. Joseph County,Great Lakes
+17107,Logan County,Lower Midwest
+29059,Dallas County,The Ozarks
+31063,Frontier County,Northern Great Plains
+51775,Salem city,Lower Appalachia
+18087,LaGrange County,Great Lakes
+22003,Allen Parish,Cajun/Acadiana
+23019,Penobscot County,New England
+26045,Eaton County,Great Lakes
+05033,Crawford County,The Ozarks
+19193,Woodbury County,Upper Midwest
+01125,Tuscaloosa County,Deep South
+31145,Red Willow County,Northern Great Plains
+31033,Cheyenne County,Northern Great Plains
+26059,Hillsdale County,Great Lakes
+19157,Poweshiek County,Lower Midwest
+26087,Lapeer County,Great Lakes
+26077,Kalamazoo County,Great Lakes
+26165,Wexford County,Northwoods
+27005,Becker County,Northwoods
+08021,Conejos County,Rocky Mountains
+29155,Pemiscot County,Upland South
+36019,Clinton County,Upstate NY
+48181,Grayson County,Texas Heartland
+51700,Newport News city,Mid-Atlantic South
+16011,Bingham County,Rocky Mountains
+17087,Johnson County,Upland South
+17123,Marshall County,Lower Midwest
+35019,Guadalupe County,Southern Great Plains
+36123,Yates County,Upstate NY
+28097,Montgomery County,Deep South
+37077,Granville County,Mid-Atlantic South
+40151,Woods County,Southern Great Plains
+51550,Chesapeake city,Chesapeake
+51510,Alexandria city,Upper Appalachia
+53051,Pend Oreille County,Columbia Plateau
+56041,Uinta County,Rocky Mountains
+17141,Ogle County,Socal
+18063,Hendricks County,Ohio River Valley
+18159,Tipton County,Ohio River Valley
+18049,Fulton County,Ohio River Valley
+28127,Simpson County,Deep South
+28117,Prentiss County,Deep South
+28107,Panola County,Deep South
+42073,Lawrence County,Great Lakes
+29186,Ste. Genevieve County,Lower Midwest
+29510,St. Louis city,Lower Midwest
+55031,Douglas County,Northwoods
+05071,Johnson County,The Ozarks
+18033,DeKalb County,Great Lakes
+19151,Pocahontas County,Upper Midwest
+19169,Story County,Lower Midwest
+19013,Black Hawk County,Upper Midwest
+19123,Mahaska County,Lower Midwest
+28037,Franklin County,Deep South
+28063,Jefferson County,Deep South
+31087,Hitchcock County,Northern Great Plains
+31107,Knox County,Northern Great Plains
+31043,Dakota County,Upper Midwest
+55049,Iowa County,Upper Midwest
+19181,Warren County,Lower Midwest
+19087,Henry County,Lower Midwest
+19027,Carroll County,Lower Midwest
+19121,Madison County,Lower Midwest
+19035,Cherokee County,Upper Midwest
+29141,Morgan County,Lower Midwest
+30021,Dawson County,Northern Great Plains
+30025,Fallon County,Northern Great Plains
+31127,Nemaha County,Lower Midwest
+33011,Hillsborough County,New England
+20155,Reno County,Southern Great Plains
+20109,Logan County,Southern Great Plains
+20133,Neosho County,Lower Midwest
+20079,Harvey County,Southern Great Plains
+20001,Allen County,Lower Midwest
+31053,Dodge County,Lower Midwest
+31021,Burt County,Lower Midwest
+17183,Vermilion County,Ohio River Valley
+17091,Kankakee County,Lower Midwest
+20021,Cherokee County,The Ozarks
+20153,Rawlins County,Southern Great Plains
+21009,Barren County,Upland South
+31041,Custer County,Northern Great Plains
+31045,Dawes County,Northern Great Plains
+31183,Wheeler County,Northern Great Plains
+31117,McPherson County,Northern Great Plains
+20037,Crawford County,The Ozarks
+18165,Vermillion County,Ohio River Valley
+20029,Cloud County,Southern Great Plains
+21143,Lyon County,Upland South
+21173,Montgomery County,Lower Appalachia
+51021,Bland County,Lower Appalachia
+51197,Wythe County,Lower Appalachia
+31067,Gage County,Lower Midwest
+17121,Marion County,Ohio River Valley
+19071,Fremont County,Lower Midwest
+21105,Hickman County,Upland South
+22007,Assumption Parish,Gulf Coast
+51079,Greene County,Lower Appalachia
+19155,Pottawattamie County,Lower Midwest
+19043,Clayton County,Upper Midwest
+22061,Lincoln Parish,Deep South
+22093,St. James Parish,Gulf Coast
+26143,Roscommon County,Northwoods
+27029,Clearwater County,Northwoods
+51760,Richmond city,Mid-Atlantic South
+51135,Nottoway County,Mid-Atlantic South
+17037,DeKalb County,Lower Midwest
+27105,Nobles County,Upper Midwest
+17199,Williamson County,Ohio River Valley
+17053,Ford County,Lower Midwest
+27057,Hubbard County,Northwoods
+27141,Sherburne County,Upper Midwest
+51570,Colonial Heights city,Mid-Atlantic South
+55027,Dodge County,Upper Midwest
+55017,Chippewa County,Northwoods
+21053,Clinton County,Upland South
+01127,Walker County,Deep South
+08051,Gunnison County,Rocky Mountains
+08039,Elbert County,Southern Great Plains
+27007,Beltrami County,Northwoods
+28145,Union County,Deep South
+28035,Forrest County,Deep South
+28031,Covington County,Deep South
+55041,Forest County,Northwoods
+55033,Dunn County,Northwoods
+40033,Cotton County,Southern Great Plains
+36027,Dutchess County,NYC Metro
+13069,Coffee County,Deep South
+28061,Jasper County,Deep South
+29047,Clay County,Lower Midwest
+29225,Webster County,The Ozarks
+29075,Gentry County,Lower Midwest
+01081,Lee County,Deep South
+08045,Garfield County,Rocky Mountains
+09150,Northeastern Connecticut Planning Region,New England
+48493,Wilson County,Texas Heartland
+55115,Shawano County,Upper Midwest
+18157,Tippecanoe County,Ohio River Valley
+19171,Tama County,Lower Midwest
+13035,Butts County,Deep South
+13117,Forsyth County,Deep South
+29043,Christian County,The Ozarks
+29003,Andrew County,Lower Midwest
+12063,Jackson County,Gulf Coast
+17077,Jackson County,Ohio River Valley
+19023,Butler County,Upper Midwest
+19067,Floyd County,Upper Midwest
+19105,Jones County,Lower Midwest
+20085,Jackson County,Southern Great Plains
+20081,Haskell County,Southern Great Plains
+20195,Trego County,Southern Great Plains
+13255,Spalding County,Deep South
+13043,Candler County,Mid-Atlantic South
+29219,Warren County,Lower Midwest
+29053,Cooper County,Lower Midwest
+29093,Iron County,The Ozarks
+17001,Adams County,Lower Midwest
+30111,Yellowstone County,Rocky Mountains
+20033,Comanche County,Southern Great Plains
+21113,Jessamine County,Upland South
+21191,Pendleton County,Upland South
+13155,Irwin County,Deep South
+13287,Turner County,Deep South
+30095,Stillwater County,Rocky Mountains
+30103,Treasure County,Rocky Mountains
+30101,Toole County,Rocky Mountains
+19005,Allamakee County,Upper Midwest
+21213,Simpson County,Upland South
+55025,Dane County,Upper Midwest
+21221,Trigg County,Upland South
+47139,Polk County,Lower Appalachia
+47137,Pickett County,Lower Appalachia
+13109,Evans County,Lowcountry
+13007,Baker County,Deep South
+31035,Clay County,Northern Great Plains
+31167,Stanton County,Lower Midwest
+31017,Brown County,Northern Great Plains
+32021,Mineral County,Great Basin
+39017,Butler County,Ohio River Valley
+27055,Houston County,Upper Midwest
+16063,Lincoln County,Rocky Mountains
+19075,Grundy County,Upper Midwest
+19141,O'Brien County,Upper Midwest
+20135,Ness County,Southern Great Plains
+28111,Perry County,Gulf Coast
+29137,Monroe County,Lower Midwest
+29107,Lafayette County,Socal
+31039,Cuming County,Lower Midwest
+20023,Cheyenne County,Southern Great Plains
+29001,Adair County,Lower Midwest
+31137,Phelps County,Northern Great Plains
+36035,Fulton County,Upstate NY
+47099,Lawrence County,Deep South
+31147,Richardson County,Lower Midwest
+17069,Hardin County,Upland South
+39033,Crawford County,Ohio River Valley
+40081,Lincoln County,Southern Great Plains
+46129,Walworth County,Northern Great Plains
+48253,Jones County,Southern Great Plains
+48417,Shackelford County,Southern Great Plains
+42037,Columbia County,Upper Appalachia
+46015,Brule County,Northern Great Plains
+27019,Carver County,Upper Midwest
+28091,Marion County,Deep South
+28025,Clay County,Deep South
+29035,Carter County,Upland South
+31013,Box Butte County,Northern Great Plains
+19007,Appanoose County,Lower Midwest
+21075,Fulton County,Upland South
+20169,Saline County,Southern Great Plains
+51520,Bristol city,Lower Appalachia
+40007,Beaver County,Southern Great Plains
+50011,Franklin County,New England
+54051,Marshall County,Upper Appalachia
+55013,Burnett County,Northwoods
+16053,Jerome County,Columbia Plateau
+51820,Waynesboro city,Lower Appalachia
+55069,Lincoln County,Northwoods
+01029,Cleburne County,Deep South
+16045,Gem County,Columbia Plateau
+37067,Forsyth County,Mid-Atlantic South
+06035,Lassen County,Norcal
+12109,St. Johns County,Deep South
+48385,Real County,Rio Grande
+40073,Kingfisher County,Southern Great Plains
+26113,Missaukee County,Northwoods
+35031,McKinley County,Southwest
+40037,Creek County,Southern Great Plains
+37069,Franklin County,Mid-Atlantic South
+39141,Ross County,Ohio River Valley
+46051,Grant County,Upper Midwest
+27045,Fillmore County,Upper Midwest
+29127,Marion County,Lower Midwest
+46003,Aurora County,Northern Great Plains
+18111,Newton County,Ohio River Valley
+26005,Allegan County,Great Lakes
+47073,Hawkins County,Lower Appalachia
+51081,Greensville County,Mid-Atlantic South
+08097,Pitkin County,Rocky Mountains
+37097,Iredell County,Mid-Atlantic South
+42013,Blair County,Upper Appalachia
+20189,Stevens County,Southern Great Plains
+20071,Greeley County,Southern Great Plains
+56011,Crook County,Northern Great Plains
+18079,Jennings County,Ohio River Valley
+40093,Major County,Southern Great Plains
+13257,Stephens County,Upland South
+23009,Hancock County,New England
+48255,Karnes County,Texas Heartland
+26065,Ingham County,Great Lakes
+40031,Comanche County,Southern Great Plains
+18005,Bartholomew County,Ohio River Valley
+47171,Unicoi County,Lower Appalachia
+53077,Yakima County,Cascadia
+08041,El Paso County,Southern Great Plains
+42121,Venango County,Great Lakes
+46027,Clay County,Upper Midwest
+39137,Putnam County,Great Lakes
+08073,Lincoln County,Southern Great Plains
+19137,Montgomery County,Lower Midwest
+20047,Edwards County,Southern Great Plains
+26129,Ogemaw County,Northwoods
+35023,Hidalgo County,Southwest
+19115,Louisa County,Lower Midwest
+13293,Upson County,Deep South
+28071,Lafayette County,Deep South
+29211,Sullivan County,Lower Midwest
+31139,Pierce County,Northern Great Plains
+31109,Lancaster County,Lower Midwest
+31175,Valley County,Northern Great Plains
+37187,Washington County,Mid-Atlantic South
+21015,Boone County,Upland South
+31133,Pawnee County,Lower Midwest
+39009,Athens County,Upper Appalachia
+17083,Jersey County,Lower Midwest
+17081,Jefferson County,Ohio River Valley
+17041,Douglas County,Ohio River Valley
+41009,Columbia County,Cascadia
+53069,Wahkiakum County,Cascadia
+50023,Washington County,New England
+51610,Falls Church city,Upper Appalachia
+41011,Coos County,Cascadia
+46109,Roberts County,Upper Midwest
+12035,Flagler County,Central Florida
+13147,Hart County,Mid-Atlantic South
+20183,Smith County,Southern Great Plains
+18037,Dubois County,Ohio River Valley
+19127,Marshall County,Lower Midwest
+20127,Morris County,Southern Great Plains
+20185,Stafford County,Southern Great Plains
+55073,Marathon County,Northwoods
+01067,Henry County,Deep South
+17173,Shelby County,Ohio River Valley
+48505,Zapata County,Socal
+50025,Windham County,New England
+08105,Rio Grande County,Rocky Mountains
+05143,Washington County,The Ozarks
+08061,Kiowa County,Southern Great Plains
+35001,Bernalillo County,Southwest
+46013,Brown County,Northern Great Plains
+47011,Bradley County,Lower Appalachia
+16075,Payette County,Columbia Plateau
+29177,Ray County,Lower Midwest
+01031,Coffee County,Deep South
+22109,Terrebonne Parish,Gulf Coast
+19153,Polk County,Lower Midwest
+48357,Ochiltree County,Southern Great Plains
+39113,Montgomery County,Ohio River Valley
+37071,Gaston County,Mid-Atlantic South
+38079,Rolette County,Northern Great Plains
+48097,Cooke County,Texas Heartland
+08087,Morgan County,Southern Great Plains
+12043,Glades County,Central Florida
+47129,Morgan County,Lower Appalachia
+48115,Dawson County,Southern Great Plains
+39145,Scioto County,Ohio River Valley
+29045,Clark County,Lower Midwest
+38019,Cavalier County,Upper Midwest
+49009,Daggett County,Rocky Mountains
+51013,Arlington County,Upper Appalachia
+39051,Fulton County,Great Lakes
+40045,Ellis County,Southern Great Plains
+13095,Dougherty County,Deep South
+13059,Clarke County,Deep South
+42001,Adams County,Upper Appalachia
+27115,Pine County,Northwoods
+55117,Sheboygan County,Great Lakes
+13017,Ben Hill County,Deep South
+26131,Ontonagon County,Northwoods
+13037,Calhoun County,Deep South
+33001,Belknap County,New England
+48381,Randall County,Southern Great Plains
+48207,Haskell County,Southern Great Plains
+48281,Lampasas County,Southern Great Plains
+48271,Kinney County,Rio Grande
+49039,Sanpete County,Columbia Plateau
+13225,Peach County,Deep South
+17061,Greene County,Lower Midwest
+19079,Hamilton County,Upper Midwest
+27135,Roseau County,Northwoods
+28141,Tishomingo County,Deep South
+29227,Worth County,Lower Midwest
+31057,Dundy County,Northern Great Plains
+39157,Tuscarawas County,Ohio River Valley
+39125,Paulding County,Great Lakes
+40061,Haskell County,Deep South
+54091,Taylor County,Upper Appalachia
+60030,Rose Island,
+19179,Wapello County,Lower Midwest
+20115,Marion County,Southern Great Plains
+20163,Rooks County,Southern Great Plains
+21169,Metcalfe County,Upland South
+18173,Warrick County,Ohio River Valley
+17143,Peoria County,Lower Midwest
+19187,Webster County,Upper Midwest
+20207,Woodson County,Southern Great Plains
+20053,Ellsworth County,Southern Great Plains
+21035,Calloway County,Upland South
+13093,Dooly County,Deep South
+16067,Minidoka County,Columbia Plateau
+20063,Gove County,Southern Great Plains
+22095,St. John the Baptist Parish,The Ozarks
+27165,Watonwan County,Upper Midwest
+28065,Jefferson Davis County,Deep South
+29025,Caldwell County,Lower Midwest
+19061,Dubuque County,Upper Midwest
+20157,Republic County,Southern Great Plains
+21219,Todd County,Upland South
+47051,Franklin County,Lower Appalachia
+48359,Oldham County,Southern Great Plains
+50003,Bennington County,Upstate NY
+29221,Washington County,The Ozarks
+31121,Merrick County,Northern Great Plains
+31099,Kearney County,Northern Great Plains
+31097,Johnson County,Lower Midwest
+31011,Boone County,Northern Great Plains
+36121,Wyoming County,Great Lakes
+21047,Christian County,Upland South
+18093,Lawrence County,Ohio River Valley
+18179,Wells County,Ohio River Valley
+19041,Clay County,Upper Midwest
+55059,Kenosha County,Great Lakes
+55095,Polk County,Northwoods
+55129,Washburn County,Northwoods
+17111,McHenry County,Lower Midwest
+20035,Cowley County,Southern Great Plains
+18009,Blackford County,Ohio River Valley
+39079,Jackson County,Upper Appalachia
+42057,Fulton County,Upper Appalachia
+45001,Abbeville County,Mid-Atlantic South
+20143,Ottawa County,Southern Great Plains
+20027,Clay County,Southern Great Plains
+21081,Grant County,Upland South
+53021,Franklin County,Columbia Plateau
+55085,Oneida County,Northwoods
+05043,Drew County,Deep South
+08079,Mineral County,Rocky Mountains
+17029,Coles County,Ohio River Valley
+47089,Jefferson County,Lower Appalachia
+20177,Shawnee County,Lower Midwest
+56001,Albany County,Northern Great Plains
+13207,Monroe County,Deep South
+46119,Sully County,Northern Great Plains
+48113,Dallas County,The Ozarks
+48083,Coleman County,Southern Great Plains
+47177,Warren County,Lower Appalachia
+47169,Trousdale County,Upland South
+48367,Parker County,Texas Heartland
+22069,Natchitoches Parish,Deep South
+27131,Rice County,Upper Midwest
+01053,Escambia County,Gulf Coast
+48299,Llano County,Southern Great Plains
+48047,Brooks County,Rio Grande
+04011,Greenlee County,Southwest
+48397,Rockwall County,Texas Heartland
+48059,Callahan County,Southern Great Plains
+48145,Falls County,Texas Heartland
+38041,Hettinger County,Northern Great Plains
+04023,Santa Cruz County,Southwest
+13055,Chattooga County,Lower Appalachia
+17075,Iroquois County,Lower Midwest
+20009,Barton County,Southern Great Plains
+49031,Piute County,Columbia Plateau
+55039,Fond du Lac County,Great Lakes
+05049,Fulton County,Upland South
+35013,Doña Ana County,Southwest
+37033,Caswell County,Mid-Atlantic South
+39169,Wayne County,Ohio River Valley
+39133,Portage County,Great Lakes
+40047,Garfield County,Southern Great Plains
+06029,Kern County,Central Valley
+18143,Scott County,Ohio River Valley
+56017,Hot Springs County,Rocky Mountains
+40105,Nowata County,The Ozarks
+44003,Kent County,New England
+28041,Greene County,Gulf Coast
+42011,Berks County,Upper Appalachia
+46005,Beadle County,Upper Midwest
+27159,Wadena County,Northwoods
+01079,Lawrence County,Deep South
+48231,Hunt County,Texas Heartland
+31161,Sheridan County,Northern Great Plains
+17119,Madison County,Lower Midwest
+28155,Webster County,Deep South
+29161,Phelps County,Lower Midwest
+29007,Audrain County,Lower Midwest
