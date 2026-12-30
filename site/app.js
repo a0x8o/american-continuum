@@ -149,7 +149,7 @@ function addConusLayers(firstSymbol) {
     paint: { "line-color": "#ffffff", "line-width": 5.2,
       "line-opacity": 0.95 } }, firstSymbol);
   map.addLayer({ id: "pilots-line", type: "line", source: "pilots",
-    paint: { "line-color": "#0057ff", "line-width": 2.4,
+    paint: { "line-color": "#00708a", "line-width": 2.4,
       "line-dasharray": ["literal", [2.4, 1.8]], "line-opacity": 1.0 } }, firstSymbol);
 
   addTractLayers(firstSymbol);
