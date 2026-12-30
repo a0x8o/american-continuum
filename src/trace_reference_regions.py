@@ -268,6 +268,36 @@ def main():
         d = np.hypot(co.px_x - sx, co.px_y - sy)
         co.loc[d < rad, "region"] = name
 
+    # Drop speckle: JPEG-degraded fills let a few scattered counties vote for a
+    # look-alike color far from the region's real mass (e.g. pale-mint 'Socal'
+    # counties in Minnesota and Louisiana). Same-region connected components
+    # smaller than 5 counties are treated as noise — except regions that are
+    # legitimately compact or water-fragmented. The neighbor fill below then
+    # reassigns those counties to their surrounding region.
+    COMPACT_OK = {"NYC Metro", "South Florida", "Chesapeake", "Bay Area"}
+    region_of = dict(zip(co.GEOID, co.region))
+    touch = {}
+    for i, r in co.iterrows():
+        touch[r.GEOID] = co[co.touches(r.geometry)].GEOID.tolist()
+    seen = set()
+    drop = set()
+    for gid in touch:
+        if gid in seen or pd.isna(region_of[gid]):
+            continue
+        comp = {gid}
+        queue = [gid]
+        while queue:
+            n = queue.pop()
+            for m in touch.get(n, ()):
+                if m not in comp and region_of.get(m) == region_of[gid]:
+                    comp.add(m)
+                    queue.append(m)
+        seen |= comp
+        if len(comp) < 5 and region_of[gid] not in COMPACT_OK:
+            drop |= comp
+    co.loc[co.GEOID.isin(drop), "region"] = pd.NA
+    print(f"speckle-dropped {len(drop)} counties")
+
     # 5. Rescue unassigned counties (water-edge centroids, label occlusion,
     # georef extrapolation): modal region among touching neighbors.
     for _ in range(3):

@@ -15,6 +15,45 @@ const REPO_URL = "https://github.com/a0x8o/american-continuum";
 const CONUS_BOUNDS = [[-124.8, 24.4], [-66.9, 49.4]];
 const TRACT_MINZOOM = 9;
 
+/* One-line geographic descriptors for the reference regions — shown in the
+   hover card so names like 'Upland South' carry their extent. */
+const REGION_DESCS = {
+  "Cascadia": "Pacific Northwest coastal strip — Seattle, Portland",
+  "Columbia Plateau": "Interior Northwest dry-farming plateau",
+  "Rocky Mountains": "High-country spine of the interior West",
+  "Northern Great Plains": "Northern ranch-and-wheat country",
+  "Northwoods": "Lake Superior/Minnesota northwoods",
+  "Upper Midwest": "Dairy belt — MN, WI, northern Iowa",
+  "Great Lakes": "Manufacturing belt around the lakes",
+  "New England": "The six-state Northeast",
+  "Upstate NY": "New York State outside the metro area",
+  "NYC Metro": "Five boroughs plus the inner commuter ring",
+  "Mid-Atlantic": "Philadelphia–Baltimore–Washington corridor",
+  "Chesapeake": "Counties fronting Chesapeake Bay",
+  "Upper Appalachia": "Northern mountain counties — PA, WV, eastern OH",
+  "Ohio River Valley": "Ohio River counties of OH, IN, KY",
+  "Lower Midwest": "Prairie-heartland IL, IN, IA",
+  "Great Basin": "Nevada–Utah high desert",
+  "Norcal": "Northern California outside the Bay",
+  "Bay Area": "San Francisco Bay metro ring",
+  "Central Valley": "California's farm-belt interior",
+  "Socal": "Southern California coast — LA to San Diego",
+  "Southwest": "AZ/NM high desert plus Las Vegas",
+  "Southern Great Plains": "High plains of TX, OK, KS",
+  "Texas Heartland": "Central and eastern Texas",
+  "Rio Grande": "Texas–Mexico border counties",
+  "The Ozarks": "Missouri–Arkansas highlands",
+  "Upland South": "Interior hill South — TN, northern AL/GA",
+  "Lower Appalachia": "Southern mountains — VA, TN, NC, KY",
+  "Mid-Atlantic South": "Virginia–Carolina Piedmont and Atlantic plain",
+  "Deep South": "Black Belt and Gulf-side plantation belt",
+  "Gulf Coast": "Gulf shoreline counties, TX to FL",
+  "Cajun/Acadiana": "Francophone south Louisiana",
+  "Lowcountry": "SC/GA coastal sea islands",
+  "Central Florida": "Orlando and interior Florida",
+  "South Florida": "Miami metro tip",
+};
+
 const basemap = "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json";
 
 let map, summary, currentMode = "entropy", conus = false;
@@ -106,6 +145,11 @@ function addRegionLayers(geojson, labels, firstSymbol) {
   map.addLayer({ id: "regions-line", type: "line", source: "regions",
     paint: { "line-color": ["get", "border"], "line-width": 2.8,
       "line-opacity": 1.0 } }, firstSymbol);
+  // Whole-region highlight on hover — makes multi-part regions/enclaves legible
+  map.addLayer({ id: "regions-hl", type: "line", source: "regions",
+    paint: { "line-color": "#111318", "line-width": 5.5,
+      "line-opacity": 0.9 },
+    filter: ["==", ["get", "name"], ""] }, firstSymbol);
   map.addLayer({ id: "regions-label", type: "symbol", source: "regions-labels",
     layout: { "text-field": ["get", "name"], "text-size": 10,
       "text-font": ["Open Sans Bold"], "text-transform": "uppercase",
@@ -115,11 +159,19 @@ function addRegionLayers(geojson, labels, firstSymbol) {
   const tb = document.getElementById("regions-toggle");
   const setVis = on => {
     tb.setAttribute("aria-pressed", String(on));
-    ["regions-fill", "regions-casing", "regions-line", "regions-label"].forEach(
+    ["regions-fill", "regions-casing", "regions-line", "regions-hl", "regions-label"].forEach(
       l => map.setLayoutProperty(l, "visibility", on ? "visible" : "none"));
   };
   setVis(true);
   tb.onclick = () => setVis(tb.getAttribute("aria-pressed") !== "true");
+
+  // Hovering any part of a region outlines its full extent.
+  map.on("mousemove", "regions-fill", e => {
+    const name = e.features?.[0]?.properties?.name;
+    if (name) map.setFilter("regions-hl", ["==", ["get", "name"], name]);
+  });
+  map.on("mouseleave", "regions-fill",
+    () => map.setFilter("regions-hl", ["==", ["get", "name"], ""]));
 }
 
 function addPilotLayers(firstSymbol) {
@@ -218,7 +270,7 @@ function memberBars(p) {
 }
 
 const regionLine = r => r
-  ? `<div class="tc-muted">Reference region: <b>${r}</b> (approx. trace)</div>` : "";
+  ? `<div class="tc-muted">Reference region: <b>${r}</b>${REGION_DESCS[r] ? ` — ${REGION_DESCS[r]}` : ""} (approx. trace)</div>` : "";
 
 function renderTractCard(p, region) {
   const el = document.getElementById("tract-card");
