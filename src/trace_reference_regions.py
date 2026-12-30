@@ -169,6 +169,21 @@ def main():
     co["px_x"], co["px_y"] = cen_xy[:, 0], cen_xy[:, 1]
 
     CA_TRIO = {"Norcal", "Central Valley", "Socal"}
+    # Fills within ~35 RGB of each other — JPEG noise splits votes arbitrarily
+    # between them (a San Antonio county once landed in 'Lower Appalachia').
+    # Members of each group are geographically disjoint, so always let the
+    # nearest seed decide inside a group.
+    CONFUSION = [
+        {"Rio Grande", "Central Florida", "The Ozarks", "Lower Appalachia",
+         "Upland South"},
+        {"Texas Heartland", "Mid-Atlantic South", "Gulf Coast"},
+        {"Upstate NY", "Upper Appalachia", "Mid-Atlantic"},
+        {"Columbia Plateau", "Rocky Mountains", "Great Lakes", "Upper Midwest"},
+        {"Northern Great Plains", "Great Basin"},
+        {"Northwoods", "Lower Midwest"},
+        {"New England", "Chesapeake"},
+        {"Cajun/Acadiana", "Lowcountry"},
+    ]
 
     def resolve(cands, st, lon, lat, x, y):
         if len(cands) == 1:
@@ -193,8 +208,9 @@ def main():
                 best, bd = n, d
         return best
 
-    def county_votes(geom, step=2):
-        masks = []
+    def county_pixels(geom, step=2):
+        """Image-pixel coords (yi, xi) inside the county's projected footprint."""
+        ys_, xs_ = [], []
         polys = [geom] if geom.geom_type == "Polygon" else list(geom.geoms)
         for poly in polys:
             xs, ys = poly.exterior.coords.xy
@@ -210,21 +226,21 @@ def main():
             inside = path.contains_points(pts).reshape(gx.shape)
             yi, xi = np.where(inside)
             yi = np.clip(yi + ymin, 0, H - 1); xi = np.clip(xi + xmin, 0, W - 1)
-            masks.append(cls[yi, xi])
-        return np.concatenate(masks) if masks else np.array([-1])
+            ys_.append(yi); xs_.append(xi)
+        if not ys_:
+            return None, None
+        return np.concatenate(ys_), np.concatenate(xs_)
 
     def centroid_disk(x, y, r=6):
         """Fallback for counties too small/thin for the raster grid (Manhattan,
-        South FL tip, Chesapeake strip): votes from a disk around the centroid."""
+        South FL tip, Chesapeake strip): pixels in a disk around the centroid."""
         yy, xx = np.ogrid[:H, :W]
         m = (yy - int(round(y))) ** 2 + (xx - int(round(x))) ** 2 <= r * r
-        return cls[m]
+        yi, xi = np.where(m)
+        return yi, xi
 
     def assign(votes, st, lon, lat, x, y):
         v = votes[votes >= 0]
-        if len(v) < 25:
-            v = np.concatenate([v, centroid_disk(x, y, r=9)])
-            v = v[v >= 0]
         if not len(v):
             return None
         counts = np.bincount(v, minlength=len(names))
@@ -232,24 +248,69 @@ def main():
         # runner-up colors similar enough to confuse under JPEG noise become
         # candidates; resolve by rule, else nearest seed in pixel space
         cands = [names[j]]
-        for k in np.argsort(counts)[::-1][1:]:
-            if counts[k] < counts[j] * 0.25:
+        # Confusion groups: fills near-identical at JPEG fidelity — the true
+        # region is always in the group, so always let geography pick.
+        for grp in CONFUSION:
+            if names[j] in grp:
+                cands = list(grp)
                 break
-            if np.linalg.norm(cols[j] - cols[k]) < 45:
-                cands.append(names[k])
+        if len(cands) == 1:
+            for k in np.argsort(counts)[::-1][1:]:
+                if counts[k] < counts[j] * 0.25:
+                    break
+                if np.linalg.norm(cols[j] - cols[k]) < 45:
+                    cands.append(names[k])
         return resolve(cands, st, lon, lat, x, y)
 
-    votes_list = [county_votes(g) for g in co.geometry]
+    pts_list = [county_pixels(g) for g in co.geometry]
+    votes_list = []
+    for k, ((yi, xi), x, y) in enumerate(
+            zip(pts_list, co.px_x, co.px_y)):
+        if yi is None or len(yi) < 25:
+            dy, dx = centroid_disk(x, y, 9)
+            yi = dy if yi is None else np.concatenate([yi, dy])
+            xi = dx if xi is None else np.concatenate([xi, dx])
+            pts_list[k] = (yi, xi)
+        votes_list.append(cls[yi, xi])
     co["region"] = [assign(v, st, c.x, c.y, x, y)
                     for v, st, c, x, y in zip(
                         votes_list, co.STATEFP, co.cen, co.px_x, co.px_y)]
 
+    # Boundary-ring check: paint just OUTSIDE a county is uncontaminated by
+    # its own votes. If the assigned color is nearly absent from the ring
+    # banding the county, the vote came from a look-alike fill — adopt the
+    # ring's dominant region, or drop to unassigned for the neighbor fill.
+    from scipy.ndimage import distance_transform_edt, binary_dilation
+    edt = {n: distance_transform_edt(cls != i) for i, n in enumerate(names)}
+    nidx = {n: i for i, n in enumerate(names)}
+    reflips = 0
+    for pos, (i, r) in enumerate(co.iterrows()):
+        n = r.region
+        if pd.isna(n):
+            continue
+        yi, xi = pts_list[pos]
+        if yi is None:
+            continue
+        foot = np.zeros((H, W), bool)
+        foot[yi, xi] = True
+        core = binary_dilation(foot, iterations=3)  # fuse the sample grid
+        ring = binary_dilation(core, iterations=5) & ~core
+        rcls = cls[ring]
+        rcls = rcls[rcls >= 0]
+        if len(rcls) < 50:
+            continue
+        cnt = np.bincount(rcls, minlength=len(names))
+        if cnt[nidx[n]] / len(rcls) < 0.08:
+            j = int(cnt.argmax())
+            co.loc[i, "region"] = names[j] if cnt[j] / len(rcls) > 0.40 else pd.NA
+            reflips += 1
+    print(f"ring reassignments: {reflips}")
+
     # Thin strips a raster can't reliably land on: Chesapeake covers a narrow
     # band along the Bay — assign MD/DE/VA counties by vote share OR proximity
     # of their projected centroid to the teal fill.
-    from scipy.ndimage import distance_transform_edt
     ches_i = names.index("Chesapeake")
-    ches_dist = distance_transform_edt(cls != ches_i)
+    ches_dist = edt["Chesapeake"]
     co["ches_frac"] = [float((v[v >= 0] == ches_i).mean()) if (v >= 0).any() else 0.0
                        for v in votes_list]
     co["ches_d"] = [ches_dist[int(round(y)), int(round(x))]
