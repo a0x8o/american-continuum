@@ -17,7 +17,7 @@
 { "type": "Feature", "properties": { "name": "Lowcountry" }, "geometry": { "type": "Point", "coordinates": [ -81.34625203060088, 32.20256 ] } },
 { "type": "Feature", "properties": { "name": "Lower Appalachia" }, "geometry": { "type": "Point", "coordinates": [ -81.32092, 36.59445 ] } },
 { "type": "Feature", "properties": { "name": "Lower Midwest" }, "geometry": { "type": "Point", "coordinates": [ -91.86334, 39.94013 ] } },
-{ "type": "Feature", "properties": { "name": "Mid-Atlantic" }, "geometry": { "type": "Point", "coordinates": [ -74.65672, 39.85969 ] } },
+{ "type": "Feature", "properties": { "name": "Mid-Atlantic" }, "geometry": { "type": "Point", "coordinates": [ -77.002062445370655, 39.38838 ] } },
 { "type": "Feature", "properties": { "name": "Mid-Atlantic South" }, "geometry": { "type": "Point", "coordinates": [ -78.868113635715289, 35.445715 ] } },
 { "type": "Feature", "properties": { "name": "NYC Metro" }, "geometry": { "type": "Point", "coordinates": [ -73.199628145052458, 41.64304 ] } },
 { "type": "Feature", "properties": { "name": "New England" }, "geometry": { "type": "Point", "coordinates": [ -71.147279688376585, 44.383005 ] } },
@@ -34,7 +34,7 @@
 { "type": "Feature", "properties": { "name": "Texas Heartland" }, "geometry": { "type": "Point", "coordinates": [ -96.16174944368035, 31.025065 ] } },
 { "type": "Feature", "properties": { "name": "The Ozarks" }, "geometry": { "type": "Point", "coordinates": [ -93.56203, 36.6389 ] } },
 { "type": "Feature", "properties": { "name": "Upland South" }, "geometry": { "type": "Point", "coordinates": [ -86.60259, 37.14906 ] } },
-{ "type": "Feature", "properties": { "name": "Upper Appalachia" }, "geometry": { "type": "Point", "coordinates": [ -77.687156618939156, 40.27286 ] } },
+{ "type": "Feature", "properties": { "name": "Upper Appalachia" }, "geometry": { "type": "Point", "coordinates": [ -77.92881, 40.33166 ] } },
 { "type": "Feature", "properties": { "name": "Upper Midwest" }, "geometry": { "type": "Point", "coordinates": [ -95.870580071773929, 45.666785 ] } },
 { "type": "Feature", "properties": { "name": "Upstate NY" }, "geometry": { "type": "Point", "coordinates": [ -75.112626363342514, 43.230615 ] } }
 ]

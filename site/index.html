@@ -166,10 +166,13 @@
     It is a comparison aid, not the original dataset. Hovering a region
     outlines its full extent, including any detached enclaves, and the hover
     card gives a one-line geographic description of each region. The source's
-    regions are coarse cultural blobs that don't follow metro boundaries &mdash;
-    for instance, it paints the Washington&ndash;Baltimore corridor inside
-    "Upper Appalachia" and interior Virginia in "Lower Appalachia" &mdash; and
-    the overlay reproduces that taxonomy faithfully rather than adjusting it.</p>
+    regions are coarse cultural blobs that don't follow metro boundaries; the
+    overlay makes one deliberate departure &mdash; the
+    Washington&ndash;Baltimore&ndash;Philadelphia corridor and Delaware, which
+    the source paints inside the Appalachia blobs, are relabeled
+    "Mid-Atlantic" (the Washington and Baltimore metro areas, the Maryland
+    coastal plain and northern Virginia). Interior Virginia's "Lower
+    Appalachia" tag is the source's own.</p>
     <p class="repo-line"><a id="repo-link" href="#" rel="noopener">Project repository &rarr;</a></p>
   </section>
 
@@ -184,6 +187,6 @@
 
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script src="https://unpkg.com/pmtiles@4.3.0/dist/pmtiles.js"></script>
-<script src="app.js?v=11"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>

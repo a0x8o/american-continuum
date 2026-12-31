@@ -15,7 +15,7 @@ GEOID,NAMELSAD,region
 06091,Sierra County,Norcal
 08067,La Plata County,Rocky Mountains
 12007,Bradford County,Deep South
-10003,New Castle County,Upper Appalachia
+10003,New Castle County,Mid-Atlantic
 09190,Western Connecticut Planning Region,NYC Metro
 12009,Brevard County,Central Florida
 12131,Walton County,Gulf Coast
@@ -59,10 +59,10 @@ GEOID,NAMELSAD,region
 22115,Vernon Parish,Deep South
 01087,Macon County,Deep South
 01041,Crenshaw County,Deep South
-24005,Baltimore County,Upper Appalachia
+24005,Baltimore County,Mid-Atlantic
 24019,Dorchester County,Chesapeake
-24017,Charles County,Upper Appalachia
-24015,Cecil County,Upper Appalachia
+24017,Charles County,Mid-Atlantic
+24015,Cecil County,Mid-Atlantic
 25001,Barnstable County,New England
 25017,Middlesex County,New England
 26103,Marquette County,Northwoods
@@ -129,7 +129,7 @@ GEOID,NAMELSAD,region
 51133,Northumberland County,Chesapeake
 51193,Westmoreland County,Lower Appalachia
 51073,Gloucester County,Mid-Atlantic South
-51107,Loudoun County,Upper Appalachia
+51107,Loudoun County,Mid-Atlantic
 51143,Pittsylvania County,Lower Appalachia
 51083,Halifax County,Lower Appalachia
 53053,Pierce County,Cascadia
@@ -137,8 +137,8 @@ GEOID,NAMELSAD,region
 53005,Benton County,Columbia Plateau
 54047,McDowell County,Lower Appalachia
 54099,Wayne County,Lower Appalachia
-54037,Jefferson County,Upper Appalachia
-54003,Berkeley County,Upper Appalachia
+54037,Jefferson County,Mid-Atlantic
+54003,Berkeley County,Mid-Atlantic
 55003,Ashland County,Northwoods
 55051,Iron County,Northwoods
 56039,Teton County,Rocky Mountains
@@ -268,11 +268,11 @@ GEOID,NAMELSAD,region
 49055,Wayne County,Southwest
 51109,Louisa County,Lower Appalachia
 51023,Botetourt County,Lower Appalachia
-51061,Fauquier County,Upper Appalachia
+51061,Fauquier County,Mid-Atlantic
 51009,Amherst County,Lower Appalachia
 51161,Roanoke County,Lower Appalachia
 51175,Southampton County,Mid-Atlantic South
-51113,Madison County,Lower Appalachia
+51113,Madison County,Mid-Atlantic
 53017,Douglas County,Columbia Plateau
 54039,Kanawha County,Lower Appalachia
 54109,Wyoming County,Lower Appalachia
@@ -347,11 +347,11 @@ GEOID,NAMELSAD,region
 23029,Washington County,New England
 23003,Aroostook County,New England
 24041,Talbot County,Chesapeake
-24037,St. Mary's County,Upper Appalachia
+24037,St. Mary's County,Mid-Atlantic
 24039,Somerset County,Chesapeake
 01131,Wilcox County,Deep South
 24011,Caroline County,Chesapeake
-24033,Prince George's County,Upper Appalachia
+24033,Prince George's County,Mid-Atlantic
 24001,Allegany County,Upper Appalachia
 01065,Hale County,Deep South
 36063,Niagara County,Great Lakes
@@ -382,10 +382,10 @@ GEOID,NAMELSAD,region
 41051,Multnomah County,Cascadia
 41021,Gilliam County,Columbia Plateau
 42133,York County,Upper Appalachia
-42017,Bucks County,Upper Appalachia
+42017,Bucks County,Mid-Atlantic
 42049,Erie County,Great Lakes
 42127,Wayne County,Upper Appalachia
-42029,Chester County,Upper Appalachia
+42029,Chester County,Mid-Atlantic
 42089,Monroe County,Upper Appalachia
 45045,Greenville County,Mid-Atlantic South
 45025,Chesterfield County,Mid-Atlantic South
@@ -494,12 +494,12 @@ GEOID,NAMELSAD,region
 51191,Washington County,Lower Appalachia
 51051,Dickenson County,Lower Appalachia
 51131,Northampton County,Chesapeake
-51179,Stafford County,Lower Appalachia
+51179,Stafford County,Mid-Atlantic
 51103,Lancaster County,Chesapeake
 51159,Richmond County,Chesapeake
 51015,Augusta County,Lower Appalachia
 51181,Surry County,Mid-Atlantic South
-51059,Fairfax County,Upper Appalachia
+51059,Fairfax County,Mid-Atlantic
 51069,Frederick County,Upper Appalachia
 53057,Skagit County,Cascadia
 53055,San Juan County,
@@ -655,7 +655,7 @@ GEOID,NAMELSAD,region
 22125,West Feliciana Parish,Gulf Coast
 22091,St. Helena Parish,Gulf Coast
 22025,Catahoula Parish,Deep South
-24027,Howard County,Upper Appalachia
+24027,Howard County,Mid-Atlantic
 26051,Gladwin County,Great Lakes
 27061,Itasca County,Northwoods
 27171,Wright County,Upper Midwest
@@ -719,11 +719,11 @@ GEOID,NAMELSAD,region
 48269,King County,Southern Great Plains
 48345,Motley County,Southern Great Plains
 51111,Lunenburg County,Mid-Atlantic South
-51177,Spotsylvania County,Lower Appalachia
+51177,Spotsylvania County,Mid-Atlantic
 51087,Henrico County,Mid-Atlantic South
 51101,King William County,Lower Appalachia
 51155,Pulaski County,Lower Appalachia
-51187,Warren County,Upper Appalachia
+51187,Warren County,Mid-Atlantic
 51137,Orange County,Lower Appalachia
 51067,Franklin County,Lower Appalachia
 51139,Page County,Upper Appalachia
@@ -802,7 +802,7 @@ GEOID,NAMELSAD,region
 22119,Webster Parish,Deep South
 23015,Lincoln County,New England
 01035,Conecuh County,Deep South
-24009,Calvert County,Upper Appalachia
+24009,Calvert County,Mid-Atlantic
 24043,Washington County,Upper Appalachia
 26055,Grand Traverse County,Northwoods
 26013,Baraga County,Northwoods
@@ -856,9 +856,9 @@ GEOID,NAMELSAD,region
 22017,Caddo Parish,Deep South
 23027,Waldo County,New England
 23017,Oxford County,New England
-24025,Harford County,Upper Appalachia
+24025,Harford County,Mid-Atlantic
 24047,Worcester County,Chesapeake
-24003,Anne Arundel County,Upper Appalachia
+24003,Anne Arundel County,Mid-Atlantic
 24023,Garrett County,Upper Appalachia
 37029,Camden County,Mid-Atlantic South
 37161,Rutherford County,Lower Appalachia
@@ -866,7 +866,7 @@ GEOID,NAMELSAD,region
 39161,Van Wert County,Ohio River Valley
 41019,Douglas County,Cascadia
 42111,Somerset County,Upper Appalachia
-42045,Delaware County,Upper Appalachia
+42045,Delaware County,Mid-Atlantic
 42103,Pike County,Upper Appalachia
 45019,Charleston County,Lowcountry
 45003,Aiken County,Mid-Atlantic South
@@ -976,7 +976,7 @@ GEOID,NAMELSAD,region
 36013,Chautauqua County,Great Lakes
 46095,Mellette County,Northern Great Plains
 23013,Knox County,New England
-24013,Carroll County,Upper Appalachia
+24013,Carroll County,Mid-Atlantic
 21093,Hardin County,Upland South
 27031,Cook County,Northwoods
 34011,Cumberland County,Mid-Atlantic
@@ -1018,7 +1018,7 @@ GEOID,NAMELSAD,region
 48403,Sabine County,Deep South
 48315,Marion County,Texas Heartland
 49033,Rich County,Rocky Mountains
-51153,Prince William County,Upper Appalachia
+51153,Prince William County,Mid-Atlantic
 51171,Shenandoah County,Upper Appalachia
 53031,Jefferson County,Cascadia
 53011,Clark County,Cascadia
@@ -1102,8 +1102,8 @@ GEOID,NAMELSAD,region
 48463,Uvalde County,Rio Grande
 48311,McMullen County,Rio Grande
 51085,Hanover County,Lower Appalachia
-51047,Culpeper County,Lower Appalachia
-10001,Kent County,Upper Appalachia
+51047,Culpeper County,Mid-Atlantic
+10001,Kent County,Mid-Atlantic
 13179,Liberty County,Lowcountry
 04012,La Paz County,Southwest
 06071,San Bernardino County,Socal
@@ -1143,7 +1143,7 @@ GEOID,NAMELSAD,region
 01051,Elmore County,Deep South
 46123,Tripp County,Northern Great Plains
 22065,Madison Parish,Deep South
-24031,Montgomery County,Upper Appalachia
+24031,Montgomery County,Mid-Atlantic
 28149,Warren County,Deep South
 37013,Beaufort County,Mid-Atlantic South
 38087,Slope County,Northern Great Plains
@@ -1193,7 +1193,7 @@ GEOID,NAMELSAD,region
 06051,Mono County,Great Basin
 22101,St. Mary Parish,Gulf Coast
 22037,East Feliciana Parish,Gulf Coast
-24035,Queen Anne's County,Upper Appalachia
+24035,Queen Anne's County,Mid-Atlantic
 37095,Hyde County,Mid-Atlantic South
 37173,Swain County,Lower Appalachia
 42101,Philadelphia County,Mid-Atlantic
@@ -1213,7 +1213,7 @@ GEOID,NAMELSAD,region
 49035,Salt Lake County,Great Basin
 51790,Staunton city,Lower Appalachia
 60020,Manu'a District,
-11001,District of Columbia,Upper Appalachia
+11001,District of Columbia,Mid-Atlantic
 12039,Gadsden County,Gulf Coast
 17031,Cook County,Great Lakes
 06015,Del Norte County,Norcal
@@ -1356,11 +1356,11 @@ GEOID,NAMELSAD,region
 48215,Hidalgo County,Rio Grande
 05029,Conway County,Deep South
 51019,Bedford County,Lower Appalachia
-51685,Manassas Park city,Upper Appalachia
+51685,Manassas Park city,Mid-Atlantic
 54067,Nicholas County,Lower Appalachia
 16079,Shoshone County,Rocky Mountains
 06077,San Joaquin County,Central Valley
-24029,Kent County,Upper Appalachia
+24029,Kent County,Mid-Atlantic
 34003,Bergen County,NYC Metro
 39073,Hocking County,Upper Appalachia
 06027,Inyo County,Great Basin
@@ -1854,7 +1854,7 @@ GEOID,NAMELSAD,region
 47153,Sequatchie County,Lower Appalachia
 21137,Lincoln County,Upland South
 21021,Boyle County,Upland South
-51043,Clarke County,Upper Appalachia
+51043,Clarke County,Mid-Atlantic
 53013,Columbia County,Columbia Plateau
 35028,Los Alamos County,Southwest
 36001,Albany County,Upstate NY
@@ -2014,7 +2014,7 @@ GEOID,NAMELSAD,region
 20121,Miami County,Lower Midwest
 22027,Claiborne Parish,Deep South
 22019,Calcasieu Parish,Cajun/Acadiana
-24021,Frederick County,Upper Appalachia
+24021,Frederick County,Mid-Atlantic
 26153,Schoolcraft County,Northwoods
 26009,Antrim County,Northwoods
 17167,Sangamon County,Lower Midwest
@@ -2178,8 +2178,8 @@ GEOID,NAMELSAD,region
 28003,Alcorn County,Deep South
 28011,Bolivar County,Deep South
 51750,Radford city,Lower Appalachia
-51630,Fredericksburg city,Lower Appalachia
-51157,Rappahannock County,Lower Appalachia
+51630,Fredericksburg city,Mid-Atlantic
+51157,Rappahannock County,Mid-Atlantic
 51670,Hopewell city,Mid-Atlantic South
 51640,Galax city,Lower Appalachia
 13275,Thomas County,Deep South
@@ -2264,7 +2264,7 @@ GEOID,NAMELSAD,region
 17011,Bureau County,Lower Midwest
 20191,Sumner County,Southern Great Plains
 01133,Winston County,Deep South
-24510,Baltimore city,Upper Appalachia
+24510,Baltimore city,Mid-Atlantic
 48027,Bell County,Texas Heartland
 48021,Bastrop County,Texas Heartland
 48441,Taylor County,Southern Great Plains
@@ -2466,7 +2466,7 @@ GEOID,NAMELSAD,region
 31143,Polk County,Northern Great Plains
 31173,Thurston County,Lower Midwest
 31085,Hayes County,Northern Great Plains
-51683,Manassas city,Upper Appalachia
+51683,Manassas city,Mid-Atlantic
 51049,Cumberland County,Mid-Atlantic South
 51540,Charlottesville city,Lower Appalachia
 39069,Henry County,Great Lakes
@@ -2482,7 +2482,7 @@ GEOID,NAMELSAD,region
 51036,Charles City County,Mid-Atlantic South
 51045,Craig County,Lower Appalachia
 51595,Emporia city,Mid-Atlantic South
-51600,Fairfax city,Upper Appalachia
+51600,Fairfax city,Mid-Atlantic
 51678,Lexington city,Lower Appalachia
 39097,Madison County,Ohio River Valley
 39005,Ashland County,Great Lakes
@@ -2609,7 +2609,7 @@ GEOID,NAMELSAD,region
 48265,Kerr County,Southern Great Plains
 48251,Johnson County,Texas Heartland
 48035,Bosque County,Texas Heartland
-42107,Schuylkill County,Upper Appalachia
+42107,Schuylkill County,Mid-Atlantic
 46029,Codington County,Upper Midwest
 47083,Houston County,Upland South
 48081,Coke County,Southern Great Plains
@@ -2708,7 +2708,7 @@ GEOID,NAMELSAD,region
 37077,Granville County,Mid-Atlantic South
 40151,Woods County,Southern Great Plains
 51550,Chesapeake city,Chesapeake
-51510,Alexandria city,Upper Appalachia
+51510,Alexandria city,Mid-Atlantic
 53051,Pend Oreille County,Columbia Plateau
 56041,Uinta County,Rocky Mountains
 17141,Ogle County,Lower Midwest
@@ -2955,7 +2955,7 @@ GEOID,NAMELSAD,region
 41009,Columbia County,Cascadia
 53069,Wahkiakum County,Cascadia
 50023,Washington County,New England
-51610,Falls Church city,Upper Appalachia
+51610,Falls Church city,Mid-Atlantic
 41011,Coos County,Cascadia
 46109,Roberts County,Upper Midwest
 12035,Flagler County,Central Florida
@@ -2994,7 +2994,7 @@ GEOID,NAMELSAD,region
 29045,Clark County,Lower Midwest
 38019,Cavalier County,Upper Midwest
 49009,Daggett County,Rocky Mountains
-51013,Arlington County,Upper Appalachia
+51013,Arlington County,Mid-Atlantic
 39051,Fulton County,Great Lakes
 40045,Ellis County,Southern Great Plains
 13095,Dougherty County,Deep South

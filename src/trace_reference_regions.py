@@ -369,6 +369,33 @@ def main():
             nb = co[co.touches(r.geometry) & co.region.notna()].region
             if len(nb):
                 co.loc[i, "region"] = nb.mode().iloc[0]
+    # Editorial departure from the source: its coarse blobs paint the
+    # Boston-Washington corridor as Appalachia — DC, Baltimore, central MD,
+    # northern Virginia, the PA Philly suburbs and Delaware all land in
+    # "Upper Appalachia". Those are the Mid-Atlantic megaregion by any
+    # common usage, so reassign them; genuinely Appalachian counties the
+    # source also paints (MD panhandle, Shenandoah Valley, WV interior,
+    # Susquehanna PA) keep the painted label. Applied last so no pass can
+    # undo it.
+    MIDATL = ["11001",
+              # Baltimore + Washington metros, MD coastal plain
+              "24510", "24005", "24003", "24013", "24025", "24027",
+              "24035", "24031", "24033", "24021", "24009", "24017",
+              "24037", "24015", "24029",
+              # Washington MSA, VA side
+              "51013", "51059", "51600", "51610", "51510", "51107",
+              "51153", "51683", "51685", "51179", "51177", "51630",
+              "51061", "51043", "51187", "51047", "51113", "51157",
+              # WV eastern panhandle (DC commuter shed)
+              "54037", "54003",
+              # Philadelphia MSA, PA side
+              "42017", "42029", "42045", "42107",
+              # Delaware
+              "10003", "10001"]
+    hit = co.GEOID.isin(MIDATL)
+    print(f"editorial: {hit.sum()} corridor counties -> Mid-Atlantic")
+    co.loc[hit, "region"] = "Mid-Atlantic"
+
     print(co.region.value_counts(dropna=False).to_string())
     print(f"unassigned counties: {co.region.isna().sum()}")
     co[["GEOID", "NAMELSAD", "region"]].to_csv(
