@@ -7,3 +7,7 @@ data/processed/conus/tracts.csv
 __pycache__/
 *.pyc
 .DS_Store
+# debug screenshots from local troubleshooting
+img/*contrast*.png
+img/highlighted-regions*.png
+img/poor-contrast-maps.png
